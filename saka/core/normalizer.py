@@ -1,10 +1,11 @@
 import asyncio
 from typing import Dict
 from functools import lru_cache
-from ..dict.slang_dict import get_slang_dict
+from ..dict.slang_dict import get_slang_dict_cached
 
-# Load slang dictionary into memory
-_SLANG_DICT: Dict[str, str] = get_slang_dict()
+def _slang() -> Dict[str, str]:
+    # Dibangun saat normalisasi pertama kali (lazy), bukan saat import paket
+    return get_slang_dict_cached()
 
 @lru_cache(maxsize=10000)
 def normalize(text: str) -> str:
@@ -24,11 +25,12 @@ def normalize(text: str) -> str:
     
     tokens = tokenize(text)
     normalized_tokens = []
-    
+    slang = _slang()
+
     for token in tokens:
         lower_token = token.lower()
-        if lower_token in _SLANG_DICT:
-            mapped_val = _SLANG_DICT[lower_token]
+        if lower_token in slang:
+            mapped_val = slang[lower_token]
             # Preserve original casing
             if token.isupper():
                 normalized_tokens.append(mapped_val.upper())

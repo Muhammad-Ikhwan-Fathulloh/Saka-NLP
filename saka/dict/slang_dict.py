@@ -1,8 +1,17 @@
-import json
 import os
 import re
-import glob
+from functools import lru_cache
 from typing import Dict, Optional, Set
+from ..utils.dict_loader import load_dict
+
+# Pola dikompilasi sekali (sebelumnya dikompilasi ulang untuk setiap entri kamus)
+_WORD_RE = re.compile(r'^[a-z\-]+$')
+_SPECIAL_CHARS_RE = re.compile(r'[êéèëôóòöûúùüâáàäîíìï]')
+_NUMBERING_RE = re.compile(r'^\d+\s+')
+_PAREN_RE = re.compile(r'\([^)]*\)')
+_ABBREV_RE = re.compile(r'\b\w{1,4}\.\s*')
+_ALPHA_SPACE_RE = re.compile(r'^[a-z\s\-]+$')
+_SPLIT_SEMI_COMMA_RE = re.compile(r'[;,]')
 
 def _build_indonesian_wordset(current_dir: str) -> Set[str]:
     """
@@ -45,36 +54,24 @@ def _build_indonesian_wordset(current_dir: str) -> Set[str]:
     }
     
     # Collect arti values from clean regional dicts (NOT jawa - too noisy)
-    clean_dicts = ['bali_dict.json', 'minang_dict.json', 'sunda_dict.json']
-    for dict_file in clean_dicts:
-        dict_path = os.path.join(current_dir, dict_file)
-        try:
-            with open(dict_path, 'r', encoding='utf-8') as f:
-                data = json.load(f)
-                for info in data.values():
-                    if isinstance(info, dict) and 'arti' in info and info['arti']:
-                        raw = info['arti']
-                        parts = re.split(r'[;,]', raw)
-                        for part in parts:
-                            word = part.strip().lower()
-                            if word and re.match(r'^[a-z\-]+$', word) and len(word) >= 2:
-                                indo_words.add(word)
-        except Exception:
-            pass
-    
+    # load_dict memakai cache bersama, sehingga file ini tidak diparse ulang
+    for dict_file in ('bali_dict.json', 'minang_dict.json', 'sunda_dict.json'):
+        for info in load_dict(dict_file).values():
+            if isinstance(info, dict) and 'arti' in info and info['arti']:
+                for part in _SPLIT_SEMI_COMMA_RE.split(info['arti']):
+                    word = part.strip().lower()
+                    if word and _WORD_RE.match(word) and len(word) >= 2:
+                        indo_words.add(word)
+
     # Also collect all values from slang.json
-    slang_path = os.path.join(current_dir, 'slang.json')
-    try:
-        with open(slang_path, 'r', encoding='utf-8') as f:
-            slang_data = json.load(f)
-            for value in slang_data.values():
-                for word in value.lower().split():
-                    clean = word.strip('.,;:!?()[]')
-                    if clean and re.match(r'^[a-z\-]+$', clean) and len(clean) >= 2:
-                        indo_words.add(clean)
-    except Exception:
-        pass
-    
+    for value in load_dict('slang.json').values():
+        if not isinstance(value, str):
+            continue
+        for word in value.lower().split():
+            clean = word.strip('.,;:!?()[]')
+            if clean and _WORD_RE.match(clean) and len(clean) >= 2:
+                indo_words.add(clean)
+
     return indo_words
 
 
@@ -88,24 +85,24 @@ def _clean_arti(raw_arti: str, indo_words: Set[str]) -> Optional[str]:
     
     # Step 1: Take the first meaning (before ';')
     arti = raw_arti.split(';')[0].strip()
-    
+
     # Step 2: Take the first part before ',' to get the primary translation
     arti = arti.split(',')[0].strip()
-    
+
     # Step 3: Remove leading numbering like "1 ", "2 "
-    arti = re.sub(r'^\d+\s+', '', arti).strip()
-    
+    arti = _NUMBERING_RE.sub('', arti).strip()
+
     # Step 4: Remove content in parentheses
-    arti = re.sub(r'\([^)]*\)', '', arti).strip()
-    
+    arti = _PAREN_RE.sub('', arti).strip()
+
     # Step 5: Remove common dictionary abbreviation markers
-    arti = re.sub(r'\b\w{1,4}\.\s*', '', arti).strip()
-    
+    arti = _ABBREV_RE.sub('', arti).strip()
+
     # Step 6: Remove trailing/leading punctuation
     arti = arti.strip('.,;:!? -')
-    
+
     # Step 7: Skip if the result contains special regional characters
-    if re.search(r'[êéèëôóòöûúùüâáàäîíìï]', arti):
+    if _SPECIAL_CHARS_RE.search(arti):
         return None
     
     # Step 8: Skip if the result is too long (more than 3 words)
@@ -120,7 +117,7 @@ def _clean_arti(raw_arti: str, indo_words: Set[str]) -> Optional[str]:
     result = arti.lower()
     
     # Step 10: Only alphabetic characters allowed
-    if not re.match(r'^[a-z\s\-]+$', result):
+    if not _ALPHA_SPACE_RE.match(result):
         return None
     
     # Step 11: Verify ALL words in the result are known Indonesian words
@@ -175,27 +172,26 @@ def get_slang_dict() -> Dict[str, str]:
     """
     Returns a dictionary of common Indonesian slang words mapped to standard words,
     including words from available regional dictionaries.
+
+    Hasil dibangun ulang setiap pemanggilan (mutable, milik pemanggil).
+    Untuk pemakaian berulang gunakan get_slang_dict_cached().
     """
     current_dir = os.path.dirname(__file__)
-    json_path = os.path.join(current_dir, 'slang.json')
-    slang_dict = {}
-    
-    try:
-        with open(json_path, 'r', encoding='utf-8') as f:
-            slang_dict = json.load(f)
-            # Remove problematic slang words before regional dicts load
-            if 'teh' in slang_dict and slang_dict['teh'] == 'kakak perempuan':
-                del slang_dict['teh']
-            if 'ka' in slang_dict and slang_dict['ka'] == 'kakak':
-                del slang_dict['ka']
-    except FileNotFoundError:
-        print(f"Warning: Slang dictionary not found at {json_path}. Normalization might not work.")
-    
+    # Salin: slang.json bersama di cache, dan kita memodifikasi hasilnya di bawah
+    slang_dict = dict(load_dict('slang.json'))
+    if not slang_dict:
+        print(f"Warning: Slang dictionary not found at {os.path.join(current_dir, 'slang.json')}. Normalization might not work.")
+    # Remove problematic slang words before regional dicts load
+    if slang_dict.get('teh') == 'kakak perempuan':
+        del slang_dict['teh']
+    if slang_dict.get('ka') == 'kakak':
+        del slang_dict['ka']
+
     # Build comprehensive Indonesian word set for validation
     indo_words = _build_indonesian_wordset(current_dir)
-    
+
     # Load regional dictionaries and integrate them
-    # Priority: minang, bali, sunda, batak first, jawa last. 
+    # Priority: minang, bali, sunda, batak first, jawa last.
     # Do NOT overwrite existing words to prevent noisy dicts from destroying good translations.
     regional_files = [
         'minang_dict.json',
@@ -204,30 +200,22 @@ def get_slang_dict() -> Dict[str, str]:
         'batak_dict.json',
         'jawa_dict.json'
     ]
-    
+
     for dict_file in regional_files:
-        reg_file = os.path.join(current_dir, dict_file)
-        if not os.path.exists(reg_file):
-            continue
-            
-        try:
-            with open(reg_file, 'r', encoding='utf-8') as f:
-                reg_data = json.load(f)
-                for word, info in reg_data.items():
-                    if isinstance(info, dict) and 'arti' in info:
-                        # Only protect core Indonesian words from being overwritten
-                        if word.lower() in _PROTECTED_INDONESIAN:
-                            continue
-                        cleaned = _clean_arti(info['arti'], indo_words)
-                        if cleaned:
-                            # We keep the first translation we find (highest priority dict first)
-                            # Or if it's already in slang.json, we don't overwrite it either unless
-                            # we specifically want regional to win. Let's let slang.json win
-                            # for common internet slang, but for 'teh' we might have an issue.
-                            # For now, do NOT overwrite.
-                            if word not in slang_dict:
-                                slang_dict[word] = cleaned
-        except Exception as e:
-            print(f"Warning: Failed to load regional dictionary {reg_file}: {e}")
-            
+        for word, info in load_dict(dict_file).items():
+            if isinstance(info, dict) and 'arti' in info:
+                # Only protect core Indonesian words from being overwritten
+                if word.lower() in _PROTECTED_INDONESIAN:
+                    continue
+                cleaned = _clean_arti(info['arti'], indo_words)
+                # First translation wins (highest priority dict first); slang.json is never overwritten
+                if cleaned and word not in slang_dict:
+                    slang_dict[word] = cleaned
+
     return slang_dict
+
+
+@lru_cache(maxsize=None)
+def get_slang_dict_cached() -> Dict[str, str]:
+    """Versi cache dari get_slang_dict. Hasilnya dibagi: jangan dimodifikasi."""
+    return get_slang_dict()

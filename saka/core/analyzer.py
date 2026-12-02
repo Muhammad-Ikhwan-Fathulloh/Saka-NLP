@@ -1,67 +1,50 @@
-from typing import Dict, Any, List
-import json
-import os
+from typing import Dict, Any, List, Tuple
 from functools import lru_cache
+from ..utils.dict_loader import load_dict
 
-# Load regional dictionaries
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-try:
-    with open(os.path.join(BASE_DIR, 'dict', 'sunda_dict.json'), 'r', encoding='utf-8') as f:
-        _SUNDA_DICT = json.load(f)
-except Exception:
-    _SUNDA_DICT = {}
+# Kamus daerah dimuat secara lazy (saat pertama kali dicek), bukan saat import paket
+_REGIONAL_FILES: Tuple[Tuple[str, str], ...] = (
+    ('sunda', 'sunda_dict.json'),
+    ('jawa', 'jawa_dict.json'),
+    ('bali', 'bali_dict.json'),
+    ('minang', 'minang_dict.json'),
+    ('batak', 'batak_dict.json'),
+)
 
-try:
-    with open(os.path.join(BASE_DIR, 'dict', 'jawa_dict.json'), 'r', encoding='utf-8') as f:
-        _JAWA_DICT = json.load(f)
-except Exception:
-    _JAWA_DICT = {}
+@lru_cache(maxsize=None)
+def _regional_dicts() -> Tuple[Tuple[str, Dict[str, Any]], ...]:
+    return tuple((lang, load_dict(fname)) for lang, fname in _REGIONAL_FILES)
 
-try:
-    with open(os.path.join(BASE_DIR, 'dict', 'bali_dict.json'), 'r', encoding='utf-8') as f:
-        _BALI_DICT = json.load(f)
-except Exception:
-    _BALI_DICT = {}
+@lru_cache(maxsize=None)
+def _compound_prefixes() -> Dict[str, str]:
+    """Meratakan semua pola compound dari compounds.json ke satu dict."""
+    flat: Dict[str, str] = {}
+    for lang_patterns in load_dict('compounds.json').values():
+        if not isinstance(lang_patterns, dict):
+            continue
+        for k, v in lang_patterns.items():
+            # Handle both simple string and structured object {"replacement": "..."}
+            flat[k] = v['replacement'] if isinstance(v, dict) else v
+    return flat
 
-try:
-    with open(os.path.join(BASE_DIR, 'dict', 'minang_dict.json'), 'r', encoding='utf-8') as f:
-        _MINANG_DICT = json.load(f)
-except Exception:
-    _MINANG_DICT = {}
+_LEGACY_ATTRS = {
+    '_SUNDA_DICT': 'sunda_dict.json',
+    '_JAWA_DICT': 'jawa_dict.json',
+    '_BALI_DICT': 'bali_dict.json',
+    '_MINANG_DICT': 'minang_dict.json',
+    '_BATAK_DICT': 'batak_dict.json',
+}
 
-try:
-    with open(os.path.join(BASE_DIR, 'dict', 'batak_dict.json'), 'r', encoding='utf-8') as f:
-        _raw = json.load(f)
-        # Strip the _meta entry — it's not a word
-        _BATAK_DICT = {k: v for k, v in _raw.items() if k != '_meta'}
-except Exception:
-    _BATAK_DICT = {}
-
-try:
-    with open(os.path.join(BASE_DIR, 'dict', 'compounds.json'), 'r', encoding='utf-8') as f:
-        _COMPOUNDS_DATA = json.load(f)
-        # Flatten all patterns into a single dictionary for general lookup
-        _COMPOUND_PREFIXES = {}
-        for lang_patterns in _COMPOUNDS_DATA.values():
-            for k, v in lang_patterns.items():
-                # Handle both simple string and structured object {"replacement": "..."}
-                _COMPOUND_PREFIXES[k] = v['replacement'] if isinstance(v, dict) else v
-except Exception:
-    _COMPOUND_PREFIXES = {}
+def __getattr__(name: str):
+    # Kompatibilitas: nama modul lama (mis. _BATAK_DICT) tetap bisa diimpor, tanpa memuat saat import
+    if name in _LEGACY_ATTRS:
+        return load_dict(_LEGACY_ATTRS[name])
+    if name == '_COMPOUND_PREFIXES':
+        return _compound_prefixes()
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
 
 def check_dict(w: str) -> List[str]:
-    langs = []
-    if w in _SUNDA_DICT:
-        langs.append('sunda')
-    if w in _JAWA_DICT:
-        langs.append('jawa')
-    if w in _BALI_DICT:
-        langs.append('bali')
-    if w in _MINANG_DICT:
-        langs.append('minang')
-    if w in _BATAK_DICT:
-        langs.append('batak')
-    return langs
+    return [lang for lang, d in _regional_dicts() if w in d]
 
 @lru_cache(maxsize=10000)
 def analyze(word: str) -> Dict[str, Any]:
@@ -170,7 +153,7 @@ def analyze(word: str) -> Dict[str, Any]:
     # 4. Handle Compound Words (Kata Majemuk Serangkai)
     # Check if the fallback root needs to be split
     if not regional_matches:
-        for cp, replacement in _COMPOUND_PREFIXES.items():
+        for cp, replacement in _compound_prefixes().items():
             if word.startswith(cp) and len(word) >= len(cp) + 3:
                 if cp == "sebar" and word == "sebarang":
                     continue

@@ -1,5 +1,3 @@
-import requests
-from bs4 import BeautifulSoup
 from typing import Dict, Any, List, Optional
 
 class KBBIException(Exception):
@@ -10,6 +8,10 @@ def query_kbbi(word: str, cookies: Optional[Dict[str, str]] = None) -> Dict[str,
     Queries the unofficial but popular kbbi.web.id dictionary for a given word.
     Note: Requires an active internet connection.
     """
+    # requests & bs4 di-import saat dibutuhkan saja, agar `import saka` tidak ikut memuatnya
+    import requests
+    from bs4 import BeautifulSoup
+
     url = f"https://kbbi.web.id/{word}"
     headers = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36'

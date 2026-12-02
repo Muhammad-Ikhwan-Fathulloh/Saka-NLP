@@ -1,31 +1,38 @@
+import re
 import emoji
-from emot.core import emot
 
-# Initialize emot
-_EMOT_OBJ = emot()
+# emot membangun banyak pola regex saat diinisialisasi (± 1–2 detik), jadi dibuat lazy
+_EMOT_OBJ = None
+
+def _emot():
+    global _EMOT_OBJ
+    if _EMOT_OBJ is None:
+        from emot.core import emot
+        _EMOT_OBJ = emot()
+    return _EMOT_OBJ
+
+# Pola :alias: hasil demojize (dikompilasi sekali)
+_ALIAS_RE = re.compile(r':([a-z0-9_]+):')
 
 def demojize(text: str) -> str:
     """
     Converts Unicode emojis to Indonesian text aliases.
     Example: ❤️ -> cinta
     """
-    # Use emoji library to demojize with 'id' language
-    demojized = emoji.demojize(text, language='id')
-    
+    # Emoji selalu non-ASCII (kecuali keycap yang tetap butuh U+FE0F), jadi teks ASCII
+    # dilewati: emoji.demojize adalah bagian paling mahal dari pipeline normalisasi.
+    demojized = emoji.demojize(text, language='id') if not text.isascii() else text
+
     # Remove colons from the output (e.g., :jempol_ke_atas: -> jempol_ke_atas)
     # and replace underscores with spaces
-    import re
-    # Match patterns like :alias:
-    result = re.sub(r':([a-z0-9_]+):', lambda m: m.group(1).replace('_', ' '), demojized)
-    
-    return result
+    return _ALIAS_RE.sub(lambda m: m.group(1).replace('_', ' '), demojized)
 
 def replace_emoticons(text: str) -> str:
     """
     Converts standard emoticons to text.
     Example: :) -> smiley
     """
-    results = _EMOT_OBJ.emoticons(text)
+    results = _emot().emoticons(text)
     if not results or not results.get('flag'):
         return text
         

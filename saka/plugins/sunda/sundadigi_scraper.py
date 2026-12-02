@@ -1,32 +1,26 @@
-import requests
 import base64
 from typing import Dict, Any, List
+from ...utils.dict_loader import load_dict
 
 class SundaDigiException(Exception):
     pass
-
-import os
-import json
-
-_DICT_PATH = os.path.join(os.path.dirname(__file__), '..', '..', 'dict', 'sunda_dict.json')
-_SUNDA_DICT = {}
-if os.path.exists(_DICT_PATH):
-    with open(_DICT_PATH, 'r', encoding='utf-8') as f:
-        _SUNDA_DICT = json.load(f)
 
 def query_sundadigi(word: str) -> Dict[str, Any]:
     """
     Queries the Sunda dictionary. Uses an offline dataset if available.
     Falls back to Meilisearch API of SundaDigi.
     """
+    import requests
+
+    sunda_dict = load_dict('sunda_dict.json')
     word_lower = word.lower()
-    
-    if word_lower in _SUNDA_DICT:
+
+    if word_lower in sunda_dict:
         return {
             "query": word,
             "status": "found",
             "source": "offline_sunda_database",
-            "definitions": [_SUNDA_DICT[word_lower]]
+            "definitions": [sunda_dict[word_lower]]
         }
         
     # Obfuscated Public Search Token & Endpoint

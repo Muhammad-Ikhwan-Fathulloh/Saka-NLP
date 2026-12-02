@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "description": "Pasangan kata kunci bahasa halus (krama/alus) dan kasar (ngoko/kasar) untuk kata Indonesia yang sering muncul. Dipakai oleh dict_translate sebagai prioritas di atas kamus umum, karena kamus umum tidak selalu memberi tanda tingkat tutur.",
+    "keys": "halus = bahasa sopan/krama, netral = bahasa umum, kasar = bahasa ngoko/akrab. Entri yang tidak ada akan memakai hasil peringkat otomatis dari kamus (field keterangan).",
+    "status": "kurasi awal; perlu verifikasi penutur asli sebelum dipakai untuk konten resmi"
+  },
+  "jawa": {
+    "saya": {"halus": "kula", "netral": "kula", "kasar": "aku"},
+    "kamu": {"halus": "panjenengan", "netral": "sampeyan", "kasar": "kowe"},
+    "makan": {"halus": "dhahar", "netral": "neda", "kasar": "mangan"},
+    "makanan": {"halus": "dhaharan", "netral": "dhaharan", "kasar": "panganan"},
+    "tidur": {"halus": "tilem", "netral": "sare", "kasar": "turu"},
+    "rumah": {"halus": "dalem", "netral": "griya", "kasar": "omah"},
+    "melihat": {"halus": "mirsa", "netral": "mirsani", "kasar": "ndeleng"},
+    "pergi": {"halus": "tindak", "netral": "kesah", "kasar": "lunga"},
+    "datang": {"halus": "rawuh", "netral": "dhateng", "kasar": "teka"},
+    "bicara": {"halus": "ngendika", "netral": "criyos", "kasar": "ngomong"},
+    "minum": {"halus": "ngunjuk", "netral": "ngunjuk", "kasar": "ngombe"},
+    "nama": {"halus": "asma", "netral": "asma", "kasar": "jeneng"},
+    "mati": {"halus": "seda", "netral": "pejah", "kasar": "mati"},
+    "ya": {"halus": "inggih", "netral": "inggih", "kasar": "yo"},
+    "tidak": {"halus": "boten", "netral": "boten", "kasar": "ora"},
+    "apa": {"halus": "menapa", "netral": "menapa", "kasar": "apa"},
+    "terima kasih": {"halus": "matur nuwun", "netral": "matur nuwun", "kasar": "suwun"}
+  },
+  "sunda": {
+    "saya": {"halus": "abdi", "netral": "kuring", "kasar": "aing"},
+    "kamu": {"halus": "anjeun", "netral": "anjeun", "kasar": "maneh"},
+    "makan": {"halus": "tuang", "netral": "dahar", "kasar": "dahar"},
+    "tidur": {"halus": "kulem", "netral": "sare", "kasar": "sare"},
+    "rumah": {"halus": "bumi", "netral": "imah", "kasar": "imah"},
+    "melihat": {"halus": "ningali", "netral": "tingali", "kasar": "tingali"},
+    "bicara": {"halus": "nyarios", "netral": "ngomong", "kasar": "ngomong"},
+    "terima kasih": {"halus": "hatur nuhun", "netral": "nuhun", "kasar": "nuhun"}
+  }
+}

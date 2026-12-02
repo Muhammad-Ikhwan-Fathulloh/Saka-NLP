@@ -1,29 +1,24 @@
-import os
-import json
-import requests
-from bs4 import BeautifulSoup
 from typing import Dict, Any, List
+from ...utils.dict_loader import load_dict
 
 class BasaBaliException(Exception):
     pass
-
-_DICT_PATH = os.path.join(os.path.dirname(__file__), '..', '..', 'dict', 'bali_dict.json')
-_BALI_DICT = {}
-if os.path.exists(_DICT_PATH):
-    with open(_DICT_PATH, 'r', encoding='utf-8') as f:
-        _BALI_DICT = json.load(f)
 
 def query_basabali(word: str, use_online: bool = True) -> Dict[str, Any]:
     """
     Queries the Balinese dictionary. Primary uses the offline bali_dict dataset.
     Optionally attempts to scrape dictionary.basabali.org if the word is not found locally.
     """
+    import requests
+    from bs4 import BeautifulSoup
+    bali_dict = load_dict('bali_dict.json')
+
     word_lower = word.lower().capitalize() # BASAbali often uses Capitalized titles
     word_key = word.lower()
-    
+
     # Check Offline First
-    if word_key in _BALI_DICT:
-        entry = _BALI_DICT[word_key]
+    if word_key in bali_dict:
+        entry = bali_dict[word_key]
         return {
             "query": word,
             "status": "found",
@@ -92,7 +87,7 @@ def query_basabali(word: str, use_online: bool = True) -> Dict[str, Any]:
 
     # Try fuzzy offline as last resort
     matches = []
-    for k, v in _BALI_DICT.items():
+    for k, v in bali_dict.items():
         if isinstance(v, dict):
             arti_v = v.get("arti", "").lower()
             ket_v = v.get("keterangan", "").lower()
