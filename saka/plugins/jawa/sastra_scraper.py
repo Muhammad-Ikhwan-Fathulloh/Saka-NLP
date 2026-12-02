@@ -1,37 +1,29 @@
-import os
-import json
-import requests
-from bs4 import BeautifulSoup
 from typing import Dict, Any, List
+from ...utils.dict_loader import load_dict
 
 class SastraException(Exception):
     pass
-
-_DICT_PATH = os.path.join(os.path.dirname(__file__), '..', '..', 'dict', 'jawa_dict.json')
-_JAWA_DICT = {}
-if os.path.exists(_DICT_PATH):
-    with open(_DICT_PATH, 'r', encoding='utf-8') as f:
-        _JAWA_DICT = json.load(f)
 
 def query_sastra(word: str, use_online: bool = False) -> Dict[str, Any]:
     """
     Queries the Javanese dictionary. Primary uses the offline sastra-jawa dataset.
     Optionally attempts to scrape sastra.org if the word is not found locally.
     """
+    jawa_dict = load_dict('jawa_dict.json')
     word_lower = word.lower()
-    
+
     # Check Offline First
-    if word_lower in _JAWA_DICT:
+    if word_lower in jawa_dict:
         return {
             "query": word,
             "status": "found",
             "source": "offline_sastra_database",
-            "definitions": [_JAWA_DICT[word_lower]]
+            "definitions": [jawa_dict[word_lower]]
         }
-    
+
     # Try searching keys that contain the word
     matches = []
-    for k, v in _JAWA_DICT.items():
+    for k, v in jawa_dict.items():
         if isinstance(v, dict):
             arti_v = v.get("arti", "").lower()
             ket_v = v.get("keterangan", "").lower()
@@ -56,6 +48,8 @@ def query_sastra(word: str, use_online: bool = False) -> Dict[str, Any]:
     # Attempt Online (Sastra.org) if requested
     if use_online:
         url = f"https://www.sastra.org/katalog?q={word}"
+        import requests
+        from bs4 import BeautifulSoup
         try:
             headers = {'User-Agent': 'Mozilla/5.0'}
             response = requests.get(url, headers=headers, timeout=5)

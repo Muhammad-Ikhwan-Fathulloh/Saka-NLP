@@ -33,13 +33,15 @@ class Agent:
         """Utility to format data using the built-in formatter."""
         return OutputFormatter.format(data, format_type)
 
-    def translate_to(self, text: str, target_lang: str) -> str:
-        """Utilitas untuk menghasilkan prompt terjemahan ke bahasa daerah (contoh: sunda, jawa, bali, dll)."""
+    def translate_to(self, text: str, target_lang: str, register: str = "halus") -> str:
+        """Utilitas untuk menghasilkan prompt terjemahan ke bahasa daerah (contoh: sunda, jawa, bali, dll).
+        register: 'halus' (default), 'netral', atau 'kasar'."""
         return build_prompt(
             role="Penerjemah Bahasa Daerah",
             task=f"Terjemahkan teks berikut dengan natural ke dalam bahasa: {target_lang}",
             input_data=text,
             output_language=target_lang,
+            register=register,
             optimize_text=True
         )
 

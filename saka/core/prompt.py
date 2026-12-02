@@ -3,6 +3,17 @@ from typing import Optional, Any, Union, List, Dict
 from .normalizer import normalize, async_normalize
 from .tokenizer import tokenize, async_tokenize, get_token_count
 
+_LIST_ITEM_RE = re.compile(r"^(?:[-*]|\d+\.)\s+(.+)$")
+_JSON_FENCE_RE = re.compile(r"```(?:json)?\s*(\{.*\}|\[.*\])\s*```", re.DOTALL)
+_JSON_RAW_RE = re.compile(r"(\{.*\}|\[.*\])", re.DOTALL)
+
+# Instruksi tingkat tutur untuk output bahasa daerah (lihat saka.core.translator.REGISTERS)
+REGISTER_INSTRUCTIONS = {
+    "halus": "Gunakan tingkat tutur HALUS (sopan, krama/alus) dan hindari kata kasar.",
+    "netral": "Gunakan tingkat tutur NETRAL (umum, tidak terlalu formal dan tidak kasar).",
+    "kasar": "Gunakan tingkat tutur KASAR (ngoko/akrab) sesuai gaya bicara santai.",
+}
+
 class PromptTemplate:
     def __init__(self, template: str): self.template = template
     def render(self, **kwargs) -> str:
@@ -44,6 +55,8 @@ def build_prompt(**kwargs) -> Union[str, Dict[str, Any]]:
     
     if kwargs.get('output_language'):
         add("output language", f"Hasilkan atau terjemahkan output ke dalam bahasa daerah: {kwargs.get('output_language')}")
+        if kwargs.get('register'):
+            add("register", REGISTER_INSTRUCTIONS.get(kwargs['register'].lower().strip(), kwargs['register']))
     
     if not kwargs.get('output_contract'):
         ind = kwargs.get('output_indicator', 'Teks').strip()
@@ -69,13 +82,19 @@ async def async_build_prompt(**kwargs) -> str:
 def parse_llm_output(text: str, format_type: str = "json") -> Any:
     if format_type.lower() == "json":
         text = text.strip()
-        match = re.search(r"```(?:json)?\s*(\{.*\}|\[.*\])\s*```", text, re.DOTALL)
+        match = _JSON_FENCE_RE.search(text)
         if match: text = match.group(1)
         else:
-            match_raw = re.search(r"(\{.*\}|\[.*\])", text, re.DOTALL)
+            match_raw = _JSON_RAW_RE.search(text)
             if match_raw: text = match_raw.group(1)
         try: return json.loads(text)
         except: return None
     elif format_type.lower() == "list":
-        return [re.match(r"^(?:[-*]|\d+\.)\s+(.+)$", l.strip()).group(1) for l in text.split('\n') if re.match(r"^(?:[-*]|\d+\.)\s+(.+)$", l.strip())]
+        # Satu pencocokan per baris (sebelumnya dua kali per baris)
+        items = []
+        for line in text.split('\n'):
+            m = _LIST_ITEM_RE.match(line.strip())
+            if m:
+                items.append(m.group(1))
+        return items
     return text
