@@ -1,1 +1,3419 @@
-{}
+{
+  "_meta": {
+    "sumber": "Disusun sendiri oleh proyek Saka-NLP (folder kamus/), tidak disalin dari kamus mana pun.",
+    "lisensi": "MIT",
+    "status": "draf; belum ditinjau penutur asli"
+  },
+  "ahu": {
+    "arti": "saya, aku",
+    "keterangan": ""
+  },
+  "ho": {
+    "arti": "kamu",
+    "keterangan": ""
+  },
+  "hamu": {
+    "arti": "anda, kalian",
+    "keterangan": ""
+  },
+  "ibana": {
+    "arti": "dia, ia",
+    "keterangan": ""
+  },
+  "hita": {
+    "arti": "kita",
+    "keterangan": ""
+  },
+  "hami": {
+    "arti": "kami",
+    "keterangan": ""
+  },
+  "nasida": {
+    "arti": "mereka",
+    "keterangan": ""
+  },
+  "on": {
+    "arti": "ini",
+    "keterangan": ""
+  },
+  "i": {
+    "arti": "itu",
+    "keterangan": ""
+  },
+  "dison": {
+    "arti": "sini",
+    "keterangan": ""
+  },
+  "disan": {
+    "arti": "situ",
+    "keterangan": ""
+  },
+  "disi": {
+    "arti": "sana",
+    "keterangan": ""
+  },
+  "songon on": {
+    "arti": "begini",
+    "keterangan": ""
+  },
+  "songon i": {
+    "arti": "begitu",
+    "keterangan": ""
+  },
+  "aha": {
+    "arti": "apa",
+    "keterangan": ""
+  },
+  "ise": {
+    "arti": "siapa",
+    "keterangan": ""
+  },
+  "andigan": {
+    "arti": "kapan",
+    "keterangan": ""
+  },
+  "dia": {
+    "arti": "mana",
+    "keterangan": ""
+  },
+  "didia": {
+    "arti": "di mana",
+    "keterangan": ""
+  },
+  "songon dia": {
+    "arti": "bagaimana",
+    "keterangan": ""
+  },
+  "boasa": {
+    "arti": "mengapa, kenapa",
+    "keterangan": ""
+  },
+  "piga": {
+    "arti": "berapa",
+    "keterangan": ""
+  },
+  "ndang": {
+    "arti": "tidak",
+    "keterangan": ""
+  },
+  "dang": {
+    "arti": "bukan",
+    "keterangan": ""
+  },
+  "unang": {
+    "arti": "jangan",
+    "keterangan": ""
+  },
+  "olo": {
+    "arti": "ya, iya, mau, ingin",
+    "keterangan": ""
+  },
+  "nunga": {
+    "arti": "sudah, telah",
+    "keterangan": ""
+  },
+  "ndang dope": {
+    "arti": "belum",
+    "keterangan": ""
+  },
+  "naeng": {
+    "arti": "akan, mau, ingin",
+    "keterangan": ""
+  },
+  "hea": {
+    "arti": "pernah",
+    "keterangan": ""
+  },
+  "tongtong": {
+    "arti": "selalu",
+    "keterangan": ""
+  },
+  "jotjot": {
+    "arti": "sering, kerap",
+    "keterangan": ""
+  },
+  "sipata": {
+    "arti": "kadang-kadang",
+    "keterangan": ""
+  },
+  "muse": {
+    "arti": "lagi",
+    "keterangan": ""
+  },
+  "dohot": {
+    "arti": "dan, dengan",
+    "keterangan": ""
+  },
+  "manang": {
+    "arti": "atau",
+    "keterangan": ""
+  },
+  "alai": {
+    "arti": "tetapi, tapi",
+    "keterangan": ""
+  },
+  "ala": {
+    "arti": "karena, sebab",
+    "keterangan": ""
+  },
+  "molo": {
+    "arti": "kalau, jika, bila",
+    "keterangan": ""
+  },
+  "asa": {
+    "arti": "supaya, agar",
+    "keterangan": ""
+  },
+  "tu": {
+    "arti": "untuk, bagi, ke",
+    "keterangan": ""
+  },
+  "sian": {
+    "arti": "dari",
+    "keterangan": ""
+  },
+  "di": {
+    "arti": "di",
+    "keterangan": ""
+  },
+  "na": {
+    "arti": "yang",
+    "keterangan": ""
+  },
+  "songon": {
+    "arti": "seperti",
+    "keterangan": ""
+  },
+  "sahat": {
+    "arti": "sampai, hingga",
+    "keterangan": ""
+  },
+  "taringot": {
+    "arti": "tentang",
+    "keterangan": ""
+  },
+  "pe": {
+    "arti": "juga",
+    "keterangan": ""
+  },
+  "holan": {
+    "arti": "hanya, cuma",
+    "keterangan": ""
+  },
+  "situtu": {
+    "arti": "sangat, sekali",
+    "keterangan": ""
+  },
+  "lobi": {
+    "arti": "lebih",
+    "keterangan": ""
+  },
+  "hurang": {
+    "arti": "kurang",
+    "keterangan": ""
+  },
+  "ra": {
+    "arti": "mungkin",
+    "keterangan": ""
+  },
+  "godang": {
+    "arti": "banyak",
+    "keterangan": ""
+  },
+  "otik": {
+    "arti": "sedikit",
+    "keterangan": ""
+  },
+  "saluhutna": {
+    "arti": "semua, seluruh, semuanya",
+    "keterangan": ""
+  },
+  "ganup": {
+    "arti": "setiap, tiap",
+    "keterangan": ""
+  },
+  "asing": {
+    "arti": "lain",
+    "keterangan": ""
+  },
+  "dos": {
+    "arti": "sama",
+    "keterangan": ""
+  },
+  "balga": {
+    "arti": "besar",
+    "keterangan": ""
+  },
+  "metmet": {
+    "arti": "kecil",
+    "keterangan": ""
+  },
+  "gelleng": {
+    "arti": "kecil",
+    "keterangan": ""
+  },
+  "ganjang": {
+    "arti": "panjang",
+    "keterangan": ""
+  },
+  "jempek": {
+    "arti": "pendek",
+    "keterangan": ""
+  },
+  "timbo": {
+    "arti": "tinggi",
+    "keterangan": ""
+  },
+  "toru": {
+    "arti": "rendah, bawah",
+    "keterangan": ""
+  },
+  "bidang": {
+    "arti": "lebar, luas",
+    "keterangan": ""
+  },
+  "sompit": {
+    "arti": "sempit",
+    "keterangan": ""
+  },
+  "hapal": {
+    "arti": "tebal",
+    "keterangan": ""
+  },
+  "nipis": {
+    "arti": "tipis",
+    "keterangan": ""
+  },
+  "dao": {
+    "arti": "jauh",
+    "keterangan": ""
+  },
+  "jonok": {
+    "arti": "dekat",
+    "keterangan": ""
+  },
+  "bagas": {
+    "arti": "dalam, rumah",
+    "keterangan": ""
+  },
+  "ruar": {
+    "arti": "luar, keluar",
+    "keterangan": ""
+  },
+  "ginjang": {
+    "arti": "atas",
+    "keterangan": ""
+  },
+  "jolo": {
+    "arti": "depan",
+    "keterangan": ""
+  },
+  "pudi": {
+    "arti": "belakang",
+    "keterangan": ""
+  },
+  "siamun": {
+    "arti": "kanan",
+    "keterangan": ""
+  },
+  "hambirang": {
+    "arti": "kiri",
+    "keterangan": ""
+  },
+  "tonga": {
+    "arti": "tengah",
+    "keterangan": ""
+  },
+  "lambung": {
+    "arti": "samping",
+    "keterangan": ""
+  },
+  "imbaru": {
+    "arti": "baru",
+    "keterangan": ""
+  },
+  "leleng": {
+    "arti": "lama",
+    "keterangan": ""
+  },
+  "matua": {
+    "arti": "tua",
+    "keterangan": ""
+  },
+  "poso": {
+    "arti": "muda",
+    "keterangan": ""
+  },
+  "denggan": {
+    "arti": "bagus",
+    "keterangan": ""
+  },
+  "burju": {
+    "arti": "baik",
+    "keterangan": ""
+  },
+  "roa": {
+    "arti": "jelek, buruk",
+    "keterangan": ""
+  },
+  "uli": {
+    "arti": "cantik",
+    "keterangan": ""
+  },
+  "mohop": {
+    "arti": "panas",
+    "keterangan": ""
+  },
+  "ngali": {
+    "arti": "dingin",
+    "keterangan": ""
+  },
+  "maraek": {
+    "arti": "basah",
+    "keterangan": ""
+  },
+  "mahiang": {
+    "arti": "kering",
+    "keterangan": ""
+  },
+  "pir": {
+    "arti": "keras",
+    "keterangan": ""
+  },
+  "lambok": {
+    "arti": "lunak, lembut",
+    "keterangan": ""
+  },
+  "borat": {
+    "arti": "berat",
+    "keterangan": ""
+  },
+  "neang": {
+    "arti": "ringan",
+    "keterangan": ""
+  },
+  "hatop": {
+    "arti": "cepat",
+    "keterangan": ""
+  },
+  "lambat": {
+    "arti": "pelan, lambat",
+    "keterangan": ""
+  },
+  "gogo": {
+    "arti": "kuat",
+    "keterangan": ""
+  },
+  "gale": {
+    "arti": "lemah",
+    "keterangan": ""
+  },
+  "ias": {
+    "arti": "bersih",
+    "keterangan": ""
+  },
+  "rotak": {
+    "arti": "kotor",
+    "keterangan": ""
+  },
+  "gok": {
+    "arti": "penuh",
+    "keterangan": ""
+  },
+  "tiur": {
+    "arti": "terang",
+    "keterangan": ""
+  },
+  "golap": {
+    "arti": "gelap",
+    "keterangan": ""
+  },
+  "arga": {
+    "arti": "mahal, harga",
+    "keterangan": ""
+  },
+  "mura": {
+    "arti": "murah, mudah, gampang",
+    "keterangan": ""
+  },
+  "maol": {
+    "arti": "sulit, susah",
+    "keterangan": ""
+  },
+  "tutu": {
+    "arti": "benar, betul",
+    "keterangan": ""
+  },
+  "sala": {
+    "arti": "salah",
+    "keterangan": ""
+  },
+  "mora": {
+    "arti": "kaya",
+    "keterangan": ""
+  },
+  "pogos": {
+    "arti": "miskin",
+    "keterangan": ""
+  },
+  "pistar": {
+    "arti": "pintar, pandai",
+    "keterangan": ""
+  },
+  "oto": {
+    "arti": "bodoh",
+    "keterangan": ""
+  },
+  "ringgas": {
+    "arti": "rajin",
+    "keterangan": ""
+  },
+  "losok": {
+    "arti": "malas",
+    "keterangan": ""
+  },
+  "barani": {
+    "arti": "berani",
+    "keterangan": ""
+  },
+  "mabiar": {
+    "arti": "takut",
+    "keterangan": ""
+  },
+  "maila": {
+    "arti": "malu",
+    "keterangan": ""
+  },
+  "las roha": {
+    "arti": "senang, gembira",
+    "keterangan": ""
+  },
+  "lungun": {
+    "arti": "sedih, sepi, sunyi",
+    "keterangan": ""
+  },
+  "muruk": {
+    "arti": "marah",
+    "keterangan": ""
+  },
+  "loja": {
+    "arti": "capek, lelah",
+    "keterangan": ""
+  },
+  "male": {
+    "arti": "lapar",
+    "keterangan": ""
+  },
+  "mauas": {
+    "arti": "haus",
+    "keterangan": ""
+  },
+  "bosur": {
+    "arti": "kenyang",
+    "keterangan": ""
+  },
+  "marsahit": {
+    "arti": "sakit",
+    "keterangan": ""
+  },
+  "malum": {
+    "arti": "sehat, sembuh",
+    "keterangan": ""
+  },
+  "tabo": {
+    "arti": "enak, lezat",
+    "keterangan": ""
+  },
+  "tonggi": {
+    "arti": "manis",
+    "keterangan": ""
+  },
+  "ansim": {
+    "arti": "asin",
+    "keterangan": ""
+  },
+  "asom": {
+    "arti": "asam",
+    "keterangan": ""
+  },
+  "paet": {
+    "arti": "pahit",
+    "keterangan": ""
+  },
+  "siak": {
+    "arti": "pedas",
+    "keterangan": ""
+  },
+  "rara": {
+    "arti": "merah",
+    "keterangan": ""
+  },
+  "bontar": {
+    "arti": "putih",
+    "keterangan": ""
+  },
+  "birong": {
+    "arti": "hitam",
+    "keterangan": ""
+  },
+  "gorsing": {
+    "arti": "kuning",
+    "keterangan": ""
+  },
+  "sada": {
+    "arti": "satu",
+    "keterangan": ""
+  },
+  "dua": {
+    "arti": "dua",
+    "keterangan": ""
+  },
+  "tolu": {
+    "arti": "tiga",
+    "keterangan": ""
+  },
+  "opat": {
+    "arti": "empat",
+    "keterangan": ""
+  },
+  "lima": {
+    "arti": "lima",
+    "keterangan": ""
+  },
+  "onom": {
+    "arti": "enam",
+    "keterangan": ""
+  },
+  "pitu": {
+    "arti": "tujuh",
+    "keterangan": ""
+  },
+  "ualu": {
+    "arti": "delapan",
+    "keterangan": ""
+  },
+  "sia": {
+    "arti": "sembilan",
+    "keterangan": ""
+  },
+  "sampulu": {
+    "arti": "sepuluh",
+    "keterangan": ""
+  },
+  "sampulu sada": {
+    "arti": "sebelas",
+    "keterangan": ""
+  },
+  "saratus": {
+    "arti": "seratus",
+    "keterangan": ""
+  },
+  "saribu": {
+    "arti": "seribu",
+    "keterangan": ""
+  },
+  "satonga": {
+    "arti": "setengah, separuh",
+    "keterangan": ""
+  },
+  "parjolo": {
+    "arti": "pertama",
+    "keterangan": ""
+  },
+  "mangan": {
+    "arti": "makan, memakan",
+    "keterangan": ""
+  },
+  "minum": {
+    "arti": "minum, meminum",
+    "keterangan": ""
+  },
+  "modom": {
+    "arti": "tidur",
+    "keterangan": ""
+  },
+  "dungo": {
+    "arti": "bangun",
+    "keterangan": ""
+  },
+  "lao": {
+    "arti": "pergi, berangkat",
+    "keterangan": ""
+  },
+  "ro": {
+    "arti": "datang, tiba",
+    "keterangan": ""
+  },
+  "mulak": {
+    "arti": "pulang, kembali",
+    "keterangan": ""
+  },
+  "masuk": {
+    "arti": "masuk",
+    "keterangan": ""
+  },
+  "nangkok": {
+    "arti": "naik",
+    "keterangan": ""
+  },
+  "tuat": {
+    "arti": "turun",
+    "keterangan": ""
+  },
+  "mardalan": {
+    "arti": "berjalan",
+    "keterangan": ""
+  },
+  "marlojong": {
+    "arti": "berlari, lari",
+    "keterangan": ""
+  },
+  "hundul": {
+    "arti": "duduk",
+    "keterangan": ""
+  },
+  "jongjong": {
+    "arti": "berdiri",
+    "keterangan": ""
+  },
+  "so": {
+    "arti": "berhenti, henti",
+    "keterangan": ""
+  },
+  "tading": {
+    "arti": "tinggal",
+    "keterangan": ""
+  },
+  "paima": {
+    "arti": "tunggu, menunggu",
+    "keterangan": ""
+  },
+  "ida": {
+    "arti": "lihat, melihat",
+    "keterangan": ""
+  },
+  "marnida": {
+    "arti": "lihat, melihat",
+    "keterangan": ""
+  },
+  "manangihon": {
+    "arti": "dengar, mendengar",
+    "keterangan": ""
+  },
+  "uap": {
+    "arti": "cium bau, bau",
+    "keterangan": ""
+  },
+  "manghatai": {
+    "arti": "bicara, berbicara, berkata",
+    "keterangan": ""
+  },
+  "makkatai": {
+    "arti": "bicara, berbicara, berkata",
+    "keterangan": ""
+  },
+  "marturi": {
+    "arti": "cerita, bercerita",
+    "keterangan": ""
+  },
+  "manungkun": {
+    "arti": "tanya, bertanya, menanyakan",
+    "keterangan": ""
+  },
+  "mangalusi": {
+    "arti": "jawab, menjawab",
+    "keterangan": ""
+  },
+  "manjou": {
+    "arti": "panggil, memanggil",
+    "keterangan": ""
+  },
+  "marsoara": {
+    "arti": "teriak, berteriak",
+    "keterangan": ""
+  },
+  "marende": {
+    "arti": "nyanyi, bernyanyi",
+    "keterangan": ""
+  },
+  "manortor": {
+    "arti": "menari",
+    "keterangan": ""
+  },
+  "manjaha": {
+    "arti": "baca, membaca",
+    "keterangan": ""
+  },
+  "manurat": {
+    "arti": "tulis, menulis",
+    "keterangan": ""
+  },
+  "marsiajar": {
+    "arti": "belajar",
+    "keterangan": ""
+  },
+  "mangajari": {
+    "arti": "mengajar",
+    "keterangan": ""
+  },
+  "mangetong": {
+    "arti": "hitung, menghitung",
+    "keterangan": ""
+  },
+  "manuhor": {
+    "arti": "beli, membeli",
+    "keterangan": ""
+  },
+  "manggadis": {
+    "arti": "jual, menjual",
+    "keterangan": ""
+  },
+  "manggarar": {
+    "arti": "bayar, membayar",
+    "keterangan": ""
+  },
+  "maminjam": {
+    "arti": "pinjam, meminjam",
+    "keterangan": ""
+  },
+  "mangalehon": {
+    "arti": "beri, memberi",
+    "keterangan": ""
+  },
+  "mangido": {
+    "arti": "minta, meminta",
+    "keterangan": ""
+  },
+  "manjalo": {
+    "arti": "terima, menerima",
+    "keterangan": ""
+  },
+  "mambuat": {
+    "arti": "ambil, mengambil",
+    "keterangan": ""
+  },
+  "mamboan": {
+    "arti": "bawa, membawa",
+    "keterangan": ""
+  },
+  "manongos": {
+    "arti": "kirim, mengirim",
+    "keterangan": ""
+  },
+  "manimpan": {
+    "arti": "simpan, menyimpan",
+    "keterangan": ""
+  },
+  "mambahen": {
+    "arti": "taruh, meletakkan, menaruh, buat, membuat",
+    "keterangan": ""
+  },
+  "mambolongkon": {
+    "arti": "buang, membuang",
+    "keterangan": ""
+  },
+  "mangalului": {
+    "arti": "cari, mencari",
+    "keterangan": ""
+  },
+  "pajumpa": {
+    "arti": "temu, bertemu",
+    "keterangan": ""
+  },
+  "pajumpang": {
+    "arti": "temu, bertemu",
+    "keterangan": ""
+  },
+  "dapot": {
+    "arti": "dapat, mendapat",
+    "keterangan": ""
+  },
+  "mago": {
+    "arti": "hilang",
+    "keterangan": ""
+  },
+  "mamangke": {
+    "arti": "pakai, memakai",
+    "keterangan": ""
+  },
+  "mambuka": {
+    "arti": "buka, membuka",
+    "keterangan": ""
+  },
+  "manutup": {
+    "arti": "tutup, menutup",
+    "keterangan": ""
+  },
+  "manampul": {
+    "arti": "potong, memotong",
+    "keterangan": ""
+  },
+  "mangarahut": {
+    "arti": "ikat, mengikat",
+    "keterangan": ""
+  },
+  "manarik": {
+    "arti": "tarik, menarik",
+    "keterangan": ""
+  },
+  "manulak": {
+    "arti": "dorong, mendorong",
+    "keterangan": ""
+  },
+  "mandanggurhon": {
+    "arti": "lempar, melempar",
+    "keterangan": ""
+  },
+  "mamukkul": {
+    "arti": "pukul, memukul",
+    "keterangan": ""
+  },
+  "manipak": {
+    "arti": "tendang, menendang",
+    "keterangan": ""
+  },
+  "mangarat": {
+    "arti": "gigit, menggigit",
+    "keterangan": ""
+  },
+  "maniop": {
+    "arti": "pegang, memegang",
+    "keterangan": ""
+  },
+  "manggompa": {
+    "arti": "angkat, mengangkat",
+    "keterangan": ""
+  },
+  "mangula ulaon": {
+    "arti": "kerja, bekerja",
+    "keterangan": ""
+  },
+  "marmeam": {
+    "arti": "main, bermain",
+    "keterangan": ""
+  },
+  "mangurupi": {
+    "arti": "bantu, membantu, tolong, menolong",
+    "keterangan": ""
+  },
+  "mamboto": {
+    "arti": "tahu, mengetahui",
+    "keterangan": ""
+  },
+  "mananda": {
+    "arti": "kenal, mengenal",
+    "keterangan": ""
+  },
+  "marpikkir": {
+    "arti": "pikir, berpikir",
+    "keterangan": ""
+  },
+  "ingot": {
+    "arti": "ingat",
+    "keterangan": ""
+  },
+  "lupa": {
+    "arti": "lupa",
+    "keterangan": ""
+  },
+  "porsea": {
+    "arti": "percaya",
+    "keterangan": ""
+  },
+  "boi": {
+    "arti": "bisa, mampu, boleh",
+    "keterangan": ""
+  },
+  "ingkon": {
+    "arti": "harus, wajib",
+    "keterangan": ""
+  },
+  "lomo": {
+    "arti": "suka",
+    "keterangan": ""
+  },
+  "holong": {
+    "arti": "cinta, sayang",
+    "keterangan": ""
+  },
+  "masihol": {
+    "arti": "rindu, kangen",
+    "keterangan": ""
+  },
+  "hosom": {
+    "arti": "benci",
+    "keterangan": ""
+  },
+  "maridi": {
+    "arti": "mandi",
+    "keterangan": ""
+  },
+  "manussi": {
+    "arti": "cuci, mencuci",
+    "keterangan": ""
+  },
+  "marsapu": {
+    "arti": "sapu, menyapu",
+    "keterangan": ""
+  },
+  "mangalompa": {
+    "arti": "masak, memasak",
+    "keterangan": ""
+  },
+  "manggoreng": {
+    "arti": "goreng, menggoreng",
+    "keterangan": ""
+  },
+  "manutung": {
+    "arti": "bakar, membakar",
+    "keterangan": ""
+  },
+  "manggulai": {
+    "arti": "rebus, merebus",
+    "keterangan": ""
+  },
+  "manuan": {
+    "arti": "tanam, menanam",
+    "keterangan": ""
+  },
+  "gotilon": {
+    "arti": "panen, memanen",
+    "keterangan": ""
+  },
+  "tubu": {
+    "arti": "tumbuh, lahir",
+    "keterangan": ""
+  },
+  "tangis": {
+    "arti": "menangis",
+    "keterangan": ""
+  },
+  "mekkel": {
+    "arti": "tertawa, ketawa",
+    "keterangan": ""
+  },
+  "madabu": {
+    "arti": "jatuh",
+    "keterangan": ""
+  },
+  "mapultak": {
+    "arti": "pecah",
+    "keterangan": ""
+  },
+  "sega": {
+    "arti": "rusak",
+    "keterangan": ""
+  },
+  "bugang": {
+    "arti": "luka",
+    "keterangan": ""
+  },
+  "mate": {
+    "arti": "mati",
+    "keterangan": ""
+  },
+  "mangolu": {
+    "arti": "hidup",
+    "keterangan": ""
+  },
+  "sorang": {
+    "arti": "lahir",
+    "keterangan": ""
+  },
+  "marhasohotan": {
+    "arti": "kawin, menikah, nikah",
+    "keterangan": ""
+  },
+  "mangoli": {
+    "arti": "kawin, menikah, nikah",
+    "keterangan": ""
+  },
+  "margabus": {
+    "arti": "berbohong, bohong",
+    "keterangan": ""
+  },
+  "manangko": {
+    "arti": "mencuri, curi",
+    "keterangan": ""
+  },
+  "jabu": {
+    "arti": "rumah",
+    "keterangan": ""
+  },
+  "bilut": {
+    "arti": "kamar",
+    "keterangan": ""
+  },
+  "dapur": {
+    "arti": "dapur",
+    "keterangan": ""
+  },
+  "pintu": {
+    "arti": "pintu",
+    "keterangan": ""
+  },
+  "jandela": {
+    "arti": "jendela",
+    "keterangan": ""
+  },
+  "tarup": {
+    "arti": "atap",
+    "keterangan": ""
+  },
+  "lante": {
+    "arti": "lantai",
+    "keterangan": ""
+  },
+  "hundulan": {
+    "arti": "kursi",
+    "keterangan": ""
+  },
+  "meja": {
+    "arti": "meja",
+    "keterangan": ""
+  },
+  "podoman": {
+    "arti": "tempat tidur",
+    "keterangan": ""
+  },
+  "lage": {
+    "arti": "tikar",
+    "keterangan": ""
+  },
+  "bantal": {
+    "arti": "bantal",
+    "keterangan": ""
+  },
+  "sapu": {
+    "arti": "sapu lidi",
+    "keterangan": ""
+  },
+  "raut": {
+    "arti": "pisau",
+    "keterangan": ""
+  },
+  "pinggan": {
+    "arti": "piring",
+    "keterangan": ""
+  },
+  "galas": {
+    "arti": "gelas",
+    "keterangan": ""
+  },
+  "sonduk": {
+    "arti": "sendok",
+    "keterangan": ""
+  },
+  "hudon": {
+    "arti": "periuk, panci",
+    "keterangan": ""
+  },
+  "huta": {
+    "arti": "kampung, desa",
+    "keterangan": ""
+  },
+  "kota": {
+    "arti": "kota",
+    "keterangan": ""
+  },
+  "dalan": {
+    "arti": "jalan",
+    "keterangan": ""
+  },
+  "onan": {
+    "arti": "pasar",
+    "keterangan": ""
+  },
+  "lapo": {
+    "arti": "warung",
+    "keterangan": ""
+  },
+  "kode": {
+    "arti": "warung",
+    "keterangan": ""
+  },
+  "singkola": {
+    "arti": "sekolah",
+    "keterangan": ""
+  },
+  "hauma": {
+    "arti": "sawah",
+    "keterangan": ""
+  },
+  "saba": {
+    "arti": "sawah",
+    "keterangan": ""
+  },
+  "porlak": {
+    "arti": "kebun, ladang",
+    "keterangan": ""
+  },
+  "juma": {
+    "arti": "kebun, ladang",
+    "keterangan": ""
+  },
+  "harangan": {
+    "arti": "hutan",
+    "keterangan": ""
+  },
+  "tombak": {
+    "arti": "hutan",
+    "keterangan": ""
+  },
+  "hite": {
+    "arti": "jembatan",
+    "keterangan": ""
+  },
+  "mual": {
+    "arti": "sumur",
+    "keterangan": ""
+  },
+  "aek": {
+    "arti": "air",
+    "keterangan": ""
+  },
+  "api": {
+    "arti": "api",
+    "keterangan": ""
+  },
+  "timus": {
+    "arti": "asap",
+    "keterangan": ""
+  },
+  "tano": {
+    "arti": "tanah",
+    "keterangan": ""
+  },
+  "batu": {
+    "arti": "batu, biji",
+    "keterangan": ""
+  },
+  "horsik": {
+    "arti": "pasir",
+    "keterangan": ""
+  },
+  "orbuk": {
+    "arti": "debu",
+    "keterangan": ""
+  },
+  "sere": {
+    "arti": "emas",
+    "keterangan": ""
+  },
+  "omas": {
+    "arti": "emas",
+    "keterangan": ""
+  },
+  "bosi": {
+    "arti": "besi",
+    "keterangan": ""
+  },
+  "hau": {
+    "arti": "kayu, pohon",
+    "keterangan": ""
+  },
+  "bulung": {
+    "arti": "daun",
+    "keterangan": ""
+  },
+  "bunga": {
+    "arti": "bunga",
+    "keterangan": ""
+  },
+  "parbue": {
+    "arti": "buah",
+    "keterangan": ""
+  },
+  "urat": {
+    "arti": "akar",
+    "keterangan": ""
+  },
+  "duhut": {
+    "arti": "rumput",
+    "keterangan": ""
+  },
+  "eme": {
+    "arti": "padi",
+    "keterangan": ""
+  },
+  "boras": {
+    "arti": "beras",
+    "keterangan": ""
+  },
+  "indahan": {
+    "arti": "nasi",
+    "keterangan": ""
+  },
+  "jagung": {
+    "arti": "jagung",
+    "keterangan": ""
+  },
+  "gadong": {
+    "arti": "singkong, ubi",
+    "keterangan": ""
+  },
+  "harambir": {
+    "arti": "kelapa",
+    "keterangan": ""
+  },
+  "gaol": {
+    "arti": "pisang",
+    "keterangan": ""
+  },
+  "pisang": {
+    "arti": "pisang",
+    "keterangan": ""
+  },
+  "mangga": {
+    "arti": "mangga",
+    "keterangan": ""
+  },
+  "botik": {
+    "arti": "pepaya",
+    "keterangan": ""
+  },
+  "lasiak": {
+    "arti": "cabai",
+    "keterangan": ""
+  },
+  "bawang": {
+    "arti": "bawang merah",
+    "keterangan": ""
+  },
+  "lasuna": {
+    "arti": "bawang putih",
+    "keterangan": ""
+  },
+  "hunik": {
+    "arti": "kunyit",
+    "keterangan": ""
+  },
+  "pege": {
+    "arti": "jahe",
+    "keterangan": ""
+  },
+  "lompan": {
+    "arti": "sayur, sayuran, lauk",
+    "keterangan": ""
+  },
+  "sira pege": {
+    "arti": "sayur, sayuran",
+    "keterangan": ""
+  },
+  "sira": {
+    "arti": "garam",
+    "keterangan": ""
+  },
+  "gulo": {
+    "arti": "gula",
+    "keterangan": ""
+  },
+  "miak": {
+    "arti": "minyak",
+    "keterangan": ""
+  },
+  "kopi": {
+    "arti": "kopi",
+    "keterangan": ""
+  },
+  "teh": {
+    "arti": "teh",
+    "keterangan": ""
+  },
+  "susu": {
+    "arti": "susu",
+    "keterangan": ""
+  },
+  "pira": {
+    "arti": "telur",
+    "keterangan": ""
+  },
+  "jagal": {
+    "arti": "daging",
+    "keterangan": ""
+  },
+  "juhut": {
+    "arti": "daging",
+    "keterangan": ""
+  },
+  "dengke": {
+    "arti": "ikan",
+    "keterangan": ""
+  },
+  "manuk": {
+    "arti": "ayam",
+    "keterangan": ""
+  },
+  "bebek": {
+    "arti": "bebek, itik",
+    "keterangan": ""
+  },
+  "pidong": {
+    "arti": "burung",
+    "keterangan": ""
+  },
+  "biang": {
+    "arti": "anjing",
+    "keterangan": ""
+  },
+  "huting": {
+    "arti": "kucing",
+    "keterangan": ""
+  },
+  "horbo": {
+    "arti": "kerbau",
+    "keterangan": ""
+  },
+  "lombu": {
+    "arti": "sapi",
+    "keterangan": ""
+  },
+  "hambing": {
+    "arti": "kambing",
+    "keterangan": ""
+  },
+  "hoda": {
+    "arti": "kuda",
+    "keterangan": ""
+  },
+  "babi": {
+    "arti": "babi",
+    "keterangan": ""
+  },
+  "pinahan": {
+    "arti": "babi",
+    "keterangan": ""
+  },
+  "babiat": {
+    "arti": "harimau, macan",
+    "keterangan": ""
+  },
+  "bodat": {
+    "arti": "monyet, kera",
+    "keterangan": ""
+  },
+  "gaja": {
+    "arti": "gajah",
+    "keterangan": ""
+  },
+  "monci": {
+    "arti": "tikus",
+    "keterangan": ""
+  },
+  "ulok": {
+    "arti": "ular",
+    "keterangan": ""
+  },
+  "porkis": {
+    "arti": "semut",
+    "keterangan": ""
+  },
+  "rongit": {
+    "arti": "nyamuk",
+    "keterangan": ""
+  },
+  "lanok": {
+    "arti": "lalat",
+    "keterangan": ""
+  },
+  "harinuan": {
+    "arti": "lebah",
+    "keterangan": ""
+  },
+  "loba": {
+    "arti": "lebah",
+    "keterangan": ""
+  },
+  "mataniari": {
+    "arti": "matahari",
+    "keterangan": ""
+  },
+  "bulan": {
+    "arti": "bulan",
+    "keterangan": ""
+  },
+  "bintang": {
+    "arti": "bintang",
+    "keterangan": ""
+  },
+  "langit": {
+    "arti": "langit",
+    "keterangan": ""
+  },
+  "ombun": {
+    "arti": "awan",
+    "keterangan": ""
+  },
+  "udan": {
+    "arti": "hujan",
+    "keterangan": ""
+  },
+  "alogo": {
+    "arti": "angin",
+    "keterangan": ""
+  },
+  "ronggur": {
+    "arti": "petir, guntur",
+    "keterangan": ""
+  },
+  "aek na gabur": {
+    "arti": "banjir",
+    "keterangan": ""
+  },
+  "lalo": {
+    "arti": "gempa",
+    "keterangan": ""
+  },
+  "dolok": {
+    "arti": "gunung",
+    "keterangan": ""
+  },
+  "dolok-dolok": {
+    "arti": "bukit",
+    "keterangan": ""
+  },
+  "rura": {
+    "arti": "lembah",
+    "keterangan": ""
+  },
+  "laut": {
+    "arti": "laut",
+    "keterangan": ""
+  },
+  "tao": {
+    "arti": "danau",
+    "keterangan": ""
+  },
+  "sunge": {
+    "arti": "sungai",
+    "keterangan": ""
+  },
+  "binanga": {
+    "arti": "sungai",
+    "keterangan": ""
+  },
+  "pasir": {
+    "arti": "pantai",
+    "keterangan": ""
+  },
+  "ari": {
+    "arti": "hari",
+    "keterangan": ""
+  },
+  "minggu": {
+    "arti": "minggu",
+    "keterangan": ""
+  },
+  "taon": {
+    "arti": "tahun",
+    "keterangan": ""
+  },
+  "manogot": {
+    "arti": "pagi",
+    "keterangan": ""
+  },
+  "arian": {
+    "arti": "siang",
+    "keterangan": ""
+  },
+  "botari": {
+    "arti": "sore",
+    "keterangan": ""
+  },
+  "borngin": {
+    "arti": "malam",
+    "keterangan": ""
+  },
+  "nantoari": {
+    "arti": "kemarin",
+    "keterangan": ""
+  },
+  "sadari on": {
+    "arti": "hari ini",
+    "keterangan": ""
+  },
+  "marsogot": {
+    "arti": "besok",
+    "keterangan": ""
+  },
+  "haduan": {
+    "arti": "lusa",
+    "keterangan": ""
+  },
+  "nuaeng": {
+    "arti": "sekarang",
+    "keterangan": ""
+  },
+  "annon": {
+    "arti": "nanti",
+    "keterangan": ""
+  },
+  "nangkin": {
+    "arti": "tadi",
+    "keterangan": ""
+  },
+  "najolo": {
+    "arti": "dulu, dahulu",
+    "keterangan": ""
+  },
+  "halak": {
+    "arti": "orang, manusia",
+    "keterangan": ""
+  },
+  "jolma": {
+    "arti": "orang, manusia",
+    "keterangan": ""
+  },
+  "anak": {
+    "arti": "anak, anak laki-laki",
+    "keterangan": ""
+  },
+  "posoposo": {
+    "arti": "bayi",
+    "keterangan": ""
+  },
+  "baoa": {
+    "arti": "laki-laki",
+    "keterangan": ""
+  },
+  "borua": {
+    "arti": "perempuan, wanita",
+    "keterangan": ""
+  },
+  "boru": {
+    "arti": "perempuan, wanita, anak perempuan",
+    "keterangan": ""
+  },
+  "amang": {
+    "arti": "ayah, bapak",
+    "keterangan": ""
+  },
+  "inang": {
+    "arti": "ibu",
+    "keterangan": ""
+  },
+  "ompung doli": {
+    "arti": "kakek",
+    "keterangan": ""
+  },
+  "ompung boru": {
+    "arti": "nenek",
+    "keterangan": ""
+  },
+  "tulang": {
+    "arti": "paman",
+    "keterangan": ""
+  },
+  "amangboru": {
+    "arti": "paman",
+    "keterangan": ""
+  },
+  "namboru": {
+    "arti": "bibi, tante",
+    "keterangan": ""
+  },
+  "angkang": {
+    "arti": "kakak",
+    "keterangan": ""
+  },
+  "haha": {
+    "arti": "kakak",
+    "keterangan": ""
+  },
+  "anggi": {
+    "arti": "adik",
+    "keterangan": ""
+  },
+  "pahompu": {
+    "arti": "cucu",
+    "keterangan": ""
+  },
+  "parsonduk bolon": {
+    "arti": "istri",
+    "keterangan": ""
+  },
+  "parumaen": {
+    "arti": "menantu",
+    "keterangan": ""
+  },
+  "simatua": {
+    "arti": "mertua",
+    "keterangan": ""
+  },
+  "dongan sabutuha": {
+    "arti": "saudara",
+    "keterangan": ""
+  },
+  "ripe": {
+    "arti": "keluarga",
+    "keterangan": ""
+  },
+  "dongan": {
+    "arti": "teman, kawan, sahabat",
+    "keterangan": ""
+  },
+  "ale-ale": {
+    "arti": "teman, kawan, sahabat",
+    "keterangan": ""
+  },
+  "hombar jabu": {
+    "arti": "tetangga",
+    "keterangan": ""
+  },
+  "tamue": {
+    "arti": "tamu",
+    "keterangan": ""
+  },
+  "musu": {
+    "arti": "musuh",
+    "keterangan": ""
+  },
+  "raja": {
+    "arti": "raja",
+    "keterangan": ""
+  },
+  "guru": {
+    "arti": "guru",
+    "keterangan": ""
+  },
+  "parhauma": {
+    "arti": "petani",
+    "keterangan": ""
+  },
+  "partiga-tiga": {
+    "arti": "pedagang, penjual",
+    "keterangan": ""
+  },
+  "panangko": {
+    "arti": "pencuri, maling",
+    "keterangan": ""
+  },
+  "daging": {
+    "arti": "badan, tubuh",
+    "keterangan": ""
+  },
+  "pamatang": {
+    "arti": "badan, tubuh",
+    "keterangan": ""
+  },
+  "ulu": {
+    "arti": "kepala",
+    "keterangan": ""
+  },
+  "obuk": {
+    "arti": "rambut",
+    "keterangan": ""
+  },
+  "bohi": {
+    "arti": "wajah, muka",
+    "keterangan": ""
+  },
+  "mata": {
+    "arti": "mata, mentah",
+    "keterangan": ""
+  },
+  "pinggol": {
+    "arti": "telinga, kuping",
+    "keterangan": ""
+  },
+  "igung": {
+    "arti": "hidung",
+    "keterangan": ""
+  },
+  "baba": {
+    "arti": "mulut",
+    "keterangan": ""
+  },
+  "pamangan": {
+    "arti": "mulut",
+    "keterangan": ""
+  },
+  "bibir": {
+    "arti": "bibir",
+    "keterangan": ""
+  },
+  "ipon": {
+    "arti": "gigi",
+    "keterangan": ""
+  },
+  "dila": {
+    "arti": "lidah",
+    "keterangan": ""
+  },
+  "rungkung": {
+    "arti": "leher",
+    "keterangan": ""
+  },
+  "abara": {
+    "arti": "bahu, pundak",
+    "keterangan": ""
+  },
+  "andora": {
+    "arti": "dada",
+    "keterangan": ""
+  },
+  "tanggurung": {
+    "arti": "punggung",
+    "keterangan": ""
+  },
+  "butuha": {
+    "arti": "perut",
+    "keterangan": ""
+  },
+  "siubeon": {
+    "arti": "perut",
+    "keterangan": ""
+  },
+  "tangan": {
+    "arti": "tangan",
+    "keterangan": ""
+  },
+  "jarijari": {
+    "arti": "jari",
+    "keterangan": ""
+  },
+  "sisilon": {
+    "arti": "kuku",
+    "keterangan": ""
+  },
+  "pat": {
+    "arti": "kaki",
+    "keterangan": ""
+  },
+  "tot": {
+    "arti": "lutut",
+    "keterangan": ""
+  },
+  "hulihuling": {
+    "arti": "kulit",
+    "keterangan": ""
+  },
+  "holiholi": {
+    "arti": "tulang",
+    "keterangan": ""
+  },
+  "mudar": {
+    "arti": "darah",
+    "keterangan": ""
+  },
+  "roha": {
+    "arti": "hati",
+    "keterangan": ""
+  },
+  "ilu": {
+    "arti": "air mata",
+    "keterangan": ""
+  },
+  "hepeng": {
+    "arti": "uang",
+    "keterangan": ""
+  },
+  "utang": {
+    "arti": "utang, hutang",
+    "keterangan": ""
+  },
+  "barang": {
+    "arti": "barang",
+    "keterangan": ""
+  },
+  "ugasan": {
+    "arti": "barang",
+    "keterangan": ""
+  },
+  "goar": {
+    "arti": "nama",
+    "keterangan": ""
+  },
+  "umur": {
+    "arti": "umur, usia",
+    "keterangan": ""
+  },
+  "hata": {
+    "arti": "bahasa, kata",
+    "keterangan": ""
+  },
+  "saro": {
+    "arti": "bahasa",
+    "keterangan": ""
+  },
+  "soara": {
+    "arti": "suara",
+    "keterangan": ""
+  },
+  "surat": {
+    "arti": "surat",
+    "keterangan": ""
+  },
+  "buku": {
+    "arti": "buku",
+    "keterangan": ""
+  },
+  "pustaha": {
+    "arti": "buku",
+    "keterangan": ""
+  },
+  "barita": {
+    "arti": "berita, kabar",
+    "keterangan": ""
+  },
+  "nipi": {
+    "arti": "mimpi",
+    "keterangan": ""
+  },
+  "adat": {
+    "arti": "adat",
+    "keterangan": ""
+  },
+  "ulaon": {
+    "arti": "pesta, kerjaan, pekerjaan, upacara",
+    "keterangan": ""
+  },
+  "pesta": {
+    "arti": "pesta",
+    "keterangan": ""
+  },
+  "tangiang": {
+    "arti": "doa, berdoa",
+    "keterangan": ""
+  },
+  "martangiang": {
+    "arti": "doa, berdoa, sembahyang, salat",
+    "keterangan": ""
+  },
+  "debata": {
+    "arti": "Tuhan",
+    "keterangan": ""
+  },
+  "dosa": {
+    "arti": "dosa",
+    "keterangan": ""
+  },
+  "abit": {
+    "arti": "baju, pakaian",
+    "keterangan": ""
+  },
+  "baju": {
+    "arti": "baju, pakaian",
+    "keterangan": ""
+  },
+  "saraoal": {
+    "arti": "celana",
+    "keterangan": ""
+  },
+  "ulos": {
+    "arti": "kain, sarung",
+    "keterangan": ""
+  },
+  "mandar": {
+    "arti": "kain, sarung",
+    "keterangan": ""
+  },
+  "sipatu": {
+    "arti": "sepatu",
+    "keterangan": ""
+  },
+  "tahuluk": {
+    "arti": "topi",
+    "keterangan": ""
+  },
+  "tintin": {
+    "arti": "cincin",
+    "keterangan": ""
+  },
+  "payung": {
+    "arti": "payung",
+    "keterangan": ""
+  },
+  "solu": {
+    "arti": "perahu, kapal",
+    "keterangan": ""
+  },
+  "kopal": {
+    "arti": "perahu, kapal",
+    "keterangan": ""
+  },
+  "kareta": {
+    "arti": "sepeda",
+    "keterangan": ""
+  },
+  "ubat": {
+    "arti": "obat",
+    "keterangan": ""
+  },
+  "sahit": {
+    "arti": "penyakit",
+    "keterangan": ""
+  },
+  "ngalian": {
+    "arti": "demam",
+    "keterangan": ""
+  },
+  "batuk": {
+    "arti": "batuk",
+    "keterangan": ""
+  },
+  "lubang": {
+    "arti": "lubang",
+    "keterangan": ""
+  },
+  "tali": {
+    "arti": "tali",
+    "keterangan": ""
+  },
+  "palito": {
+    "arti": "lampu",
+    "keterangan": ""
+  },
+  "silua": {
+    "arti": "hadiah",
+    "keterangan": ""
+  },
+  "sipanganon": {
+    "arti": "makanan",
+    "keterangan": ""
+  },
+  "siinumon": {
+    "arti": "minuman",
+    "keterangan": ""
+  },
+  "horas": {
+    "arti": "selamat, selamat datang, selamat pagi, selamat malam, halo, selamat siang, selamat sore",
+    "keterangan": ""
+  },
+  "mauliate": {
+    "arti": "terima kasih",
+    "keterangan": ""
+  },
+  "santabi": {
+    "arti": "maaf, permisi",
+    "keterangan": ""
+  },
+  "aha do kabar": {
+    "arti": "apa kabar",
+    "keterangan": ""
+  },
+  "ndang huboto": {
+    "arti": "tidak tahu",
+    "keterangan": ""
+  },
+  "ndang olo": {
+    "arti": "tidak mau",
+    "keterangan": ""
+  },
+  "ndang boi": {
+    "arti": "tidak bisa",
+    "keterangan": ""
+  },
+  "ise goarmu": {
+    "arti": "siapa namamu",
+    "keterangan": ""
+  },
+  "naeng tu dia": {
+    "arti": "mau ke mana",
+    "keterangan": ""
+  },
+  "sian dia": {
+    "arti": "dari mana",
+    "keterangan": ""
+  },
+  "tu dia": {
+    "arti": "ke mana",
+    "keterangan": ""
+  },
+  "tuson": {
+    "arti": "ke sini",
+    "keterangan": ""
+  },
+  "ganup ari": {
+    "arti": "setiap hari",
+    "keterangan": ""
+  },
+  "nabodari": {
+    "arti": "tadi malam",
+    "keterangan": ""
+  },
+  "tonga borngin": {
+    "arti": "tengah malam",
+    "keterangan": ""
+  },
+  "arian borngin": {
+    "arti": "siang malam",
+    "keterangan": ""
+  },
+  "jom": {
+    "arti": "jam",
+    "keterangan": ""
+  },
+  "dua pulu": {
+    "arti": "dua puluh",
+    "keterangan": ""
+  },
+  "tolu pulu": {
+    "arti": "tiga puluh",
+    "keterangan": ""
+  },
+  "opat pulu": {
+    "arti": "empat puluh",
+    "keterangan": ""
+  },
+  "lima pulu": {
+    "arti": "lima puluh",
+    "keterangan": ""
+  },
+  "sampulu dua": {
+    "arti": "dua belas",
+    "keterangan": ""
+  },
+  "sampulu lima": {
+    "arti": "lima belas",
+    "keterangan": ""
+  },
+  "dua pulu lima": {
+    "arti": "dua puluh lima",
+    "keterangan": ""
+  },
+  "dua ratus": {
+    "arti": "dua ratus",
+    "keterangan": ""
+  },
+  "dua ribu": {
+    "arti": "dua ribu",
+    "keterangan": ""
+  },
+  "pulu": {
+    "arti": "puluh",
+    "keterangan": ""
+  },
+  "ratus": {
+    "arti": "ratus",
+    "keterangan": ""
+  },
+  "ribu": {
+    "arti": "ribu",
+    "keterangan": ""
+  },
+  "juta": {
+    "arti": "juta",
+    "keterangan": ""
+  },
+  "sapasang": {
+    "arti": "sepasang",
+    "keterangan": ""
+  },
+  "paduahon": {
+    "arti": "kedua",
+    "keterangan": ""
+  },
+  "patoluhon": {
+    "arti": "ketiga",
+    "keterangan": ""
+  },
+  "godang situtu": {
+    "arti": "banyak sekali",
+    "keterangan": ""
+  },
+  "otik situtu": {
+    "arti": "sedikit sekali",
+    "keterangan": ""
+  },
+  "denggan situtu": {
+    "arti": "bagus sekali",
+    "keterangan": ""
+  },
+  "kapalo huta": {
+    "arti": "kepala desa, lurah",
+    "keterangan": ""
+  },
+  "doktor": {
+    "arti": "dokter",
+    "keterangan": ""
+  },
+  "datu": {
+    "arti": "dukun",
+    "keterangan": ""
+  },
+  "sibaso": {
+    "arti": "bidan",
+    "keterangan": ""
+  },
+  "bidan": {
+    "arti": "bidan",
+    "keterangan": ""
+  },
+  "pulisi": {
+    "arti": "polisi",
+    "keterangan": ""
+  },
+  "soridadu": {
+    "arti": "tentara",
+    "keterangan": ""
+  },
+  "parsingkola": {
+    "arti": "murid, siswa",
+    "keterangan": ""
+  },
+  "parende": {
+    "arti": "penyanyi",
+    "keterangan": ""
+  },
+  "panortor": {
+    "arti": "penari",
+    "keterangan": ""
+  },
+  "pandita": {
+    "arti": "pendeta",
+    "keterangan": ""
+  },
+  "panguluan": {
+    "arti": "pemimpin",
+    "keterangan": ""
+  },
+  "halak na mora": {
+    "arti": "orang kaya",
+    "keterangan": ""
+  },
+  "natua-tua": {
+    "arti": "orang tua",
+    "keterangan": ""
+  },
+  "dakdanak": {
+    "arti": "anak kecil",
+    "keterangan": ""
+  },
+  "doli-doli": {
+    "arti": "pemuda",
+    "keterangan": ""
+  },
+  "namarbaju": {
+    "arti": "gadis",
+    "keterangan": ""
+  },
+  "namabalu": {
+    "arti": "janda",
+    "keterangan": ""
+  },
+  "silinduat": {
+    "arti": "kembar",
+    "keterangan": ""
+  },
+  "pariban": {
+    "arti": "sepupu",
+    "keterangan": ""
+  },
+  "bere": {
+    "arti": "keponakan",
+    "keterangan": ""
+  },
+  "lae": {
+    "arti": "ipar, ipar laki-laki",
+    "keterangan": ""
+  },
+  "ompu": {
+    "arti": "leluhur, nenek moyang",
+    "keterangan": ""
+  },
+  "hallet": {
+    "arti": "pacar, kekasih",
+    "keterangan": ""
+  },
+  "pardompahan": {
+    "arti": "dahi",
+    "keterangan": ""
+  },
+  "salibon": {
+    "arti": "alis",
+    "keterangan": ""
+  },
+  "hurum": {
+    "arti": "pipi",
+    "keterangan": ""
+  },
+  "osang": {
+    "arti": "dagu",
+    "keterangan": ""
+  },
+  "gumis": {
+    "arti": "kumis",
+    "keterangan": ""
+  },
+  "jambang": {
+    "arti": "jenggot",
+    "keterangan": ""
+  },
+  "sihu": {
+    "arti": "siku",
+    "keterangan": ""
+  },
+  "gijjang": {
+    "arti": "ketiak",
+    "keterangan": ""
+  },
+  "gonting": {
+    "arti": "pinggang",
+    "keterangan": ""
+  },
+  "pusok": {
+    "arti": "pusar",
+    "keterangan": ""
+  },
+  "ihur": {
+    "arti": "pantat, ekor",
+    "keterangan": ""
+  },
+  "hae": {
+    "arti": "paha",
+    "keterangan": ""
+  },
+  "bitis": {
+    "arti": "betis",
+    "keterangan": ""
+  },
+  "utok-utok": {
+    "arti": "otak",
+    "keterangan": ""
+  },
+  "hodok": {
+    "arti": "keringat",
+    "keterangan": ""
+  },
+  "tijur": {
+    "arti": "ludah",
+    "keterangan": ""
+  },
+  "imbulu": {
+    "arti": "bulu",
+    "keterangan": ""
+  },
+  "habong": {
+    "arti": "sayap",
+    "keterangan": ""
+  },
+  "tanduk": {
+    "arti": "tanduk",
+    "keterangan": ""
+  },
+  "ngalut": {
+    "arti": "pusing, sakit kepala",
+    "keterangan": ""
+  },
+  "gatal": {
+    "arti": "gatal",
+    "keterangan": ""
+  },
+  "mapitung": {
+    "arti": "buta",
+    "keterangan": ""
+  },
+  "nengel": {
+    "arti": "tuli",
+    "keterangan": ""
+  },
+  "rittik": {
+    "arti": "gila",
+    "keterangan": ""
+  },
+  "mokmok": {
+    "arti": "gemuk",
+    "keterangan": ""
+  },
+  "marniang": {
+    "arti": "kurus",
+    "keterangan": ""
+  },
+  "humitir": {
+    "arti": "gemetar",
+    "keterangan": ""
+  },
+  "biri-biri": {
+    "arti": "domba",
+    "keterangan": ""
+  },
+  "ursa": {
+    "arti": "rusa",
+    "keterangan": ""
+  },
+  "landuk": {
+    "arti": "kancil",
+    "keterangan": ""
+  },
+  "aili": {
+    "arti": "babi hutan",
+    "keterangan": ""
+  },
+  "lali": {
+    "arti": "elang",
+    "keterangan": ""
+  },
+  "darapati": {
+    "arti": "merpati",
+    "keterangan": ""
+  },
+  "sigak": {
+    "arti": "gagak",
+    "keterangan": ""
+  },
+  "parmiahan": {
+    "arti": "ayam jantan",
+    "keterangan": ""
+  },
+  "buea": {
+    "arti": "buaya",
+    "keterangan": ""
+  },
+  "ilik": {
+    "arti": "cicak",
+    "keterangan": ""
+  },
+  "toktok": {
+    "arti": "tokek",
+    "keterangan": ""
+  },
+  "lipan": {
+    "arti": "kelabang, lipan",
+    "keterangan": ""
+  },
+  "gea": {
+    "arti": "cacing",
+    "keterangan": ""
+  },
+  "hutu": {
+    "arti": "kutu",
+    "keterangan": ""
+  },
+  "udang": {
+    "arti": "udang",
+    "keterangan": ""
+  },
+  "hirik-hirik": {
+    "arti": "kepiting",
+    "keterangan": ""
+  },
+  "sibahut": {
+    "arti": "lele",
+    "keterangan": ""
+  },
+  "bulu": {
+    "arti": "bambu",
+    "keterangan": ""
+  },
+  "hotang": {
+    "arti": "rotan",
+    "keterangan": ""
+  },
+  "boni": {
+    "arti": "benih, bibit",
+    "keterangan": ""
+  },
+  "ri": {
+    "arti": "alang-alang",
+    "keterangan": ""
+  },
+  "duri": {
+    "arti": "duri",
+    "keterangan": ""
+  },
+  "ranting": {
+    "arti": "ranting",
+    "keterangan": ""
+  },
+  "dakka": {
+    "arti": "cabang, dahan",
+    "keterangan": ""
+  },
+  "batang": {
+    "arti": "batang",
+    "keterangan": ""
+  },
+  "gota": {
+    "arti": "getah",
+    "keterangan": ""
+  },
+  "unte": {
+    "arti": "jeruk",
+    "keterangan": ""
+  },
+  "pinasa": {
+    "arti": "nangka",
+    "keterangan": ""
+  },
+  "honas": {
+    "arti": "nanas",
+    "keterangan": ""
+  },
+  "tarutung": {
+    "arti": "durian",
+    "keterangan": ""
+  },
+  "salak": {
+    "arti": "salak",
+    "keterangan": ""
+  },
+  "ansimun": {
+    "arti": "timun, mentimun",
+    "keterangan": ""
+  },
+  "torung": {
+    "arti": "terong",
+    "keterangan": ""
+  },
+  "arum": {
+    "arti": "bayam",
+    "keterangan": ""
+  },
+  "hasang": {
+    "arti": "kacang",
+    "keterangan": ""
+  },
+  "hasang tano": {
+    "arti": "kacang tanah",
+    "keterangan": ""
+  },
+  "jolok": {
+    "arti": "labu",
+    "keterangan": ""
+  },
+  "suhat": {
+    "arti": "talas",
+    "keterangan": ""
+  },
+  "dalan-dalan": {
+    "arti": "jamur",
+    "keterangan": ""
+  },
+  "santan": {
+    "arti": "santan",
+    "keterangan": ""
+  },
+  "lada": {
+    "arti": "merica, lada",
+    "keterangan": ""
+  },
+  "halaas": {
+    "arti": "lengkuas",
+    "keterangan": ""
+  },
+  "balasan": {
+    "arti": "terasi",
+    "keterangan": ""
+  },
+  "itak": {
+    "arti": "tepung",
+    "keterangan": ""
+  },
+  "roti": {
+    "arti": "roti",
+    "keterangan": ""
+  },
+  "lampet": {
+    "arti": "kue",
+    "keterangan": ""
+  },
+  "bubur": {
+    "arti": "bubur",
+    "keterangan": ""
+  },
+  "aek mohop": {
+    "arti": "air panas",
+    "keterangan": ""
+  },
+  "aek inumon": {
+    "arti": "air minum",
+    "keterangan": ""
+  },
+  "tuak": {
+    "arti": "tuak",
+    "keterangan": ""
+  },
+  "timbaho": {
+    "arti": "rokok",
+    "keterangan": ""
+  },
+  "napuran": {
+    "arti": "sirih",
+    "keterangan": ""
+  },
+  "hapur": {
+    "arti": "kapur",
+    "keterangan": ""
+  },
+  "masak": {
+    "arti": "matang",
+    "keterangan": ""
+  },
+  "busuk": {
+    "arti": "basi, busuk",
+    "keterangan": ""
+  },
+  "tabar": {
+    "arti": "hambar",
+    "keterangan": ""
+  },
+  "angur": {
+    "arti": "wangi, harum",
+    "keterangan": ""
+  },
+  "bau": {
+    "arti": "bau busuk",
+    "keterangan": ""
+  },
+  "balanga": {
+    "arti": "wajan, penggorengan",
+    "keterangan": ""
+  },
+  "tataring": {
+    "arti": "tungku",
+    "keterangan": ""
+  },
+  "soban": {
+    "arti": "kayu bakar",
+    "keterangan": ""
+  },
+  "agong": {
+    "arti": "arang",
+    "keterangan": ""
+  },
+  "sirabun": {
+    "arti": "abu",
+    "keterangan": ""
+  },
+  "goni": {
+    "arti": "karung",
+    "keterangan": ""
+  },
+  "gusting": {
+    "arti": "gunting",
+    "keterangan": ""
+  },
+  "jarum": {
+    "arti": "jarum",
+    "keterangan": ""
+  },
+  "bonang": {
+    "arti": "benang",
+    "keterangan": ""
+  },
+  "sorminan": {
+    "arti": "cermin, kaca",
+    "keterangan": ""
+  },
+  "sisir": {
+    "arti": "sisir",
+    "keterangan": ""
+  },
+  "sabun": {
+    "arti": "sabun",
+    "keterangan": ""
+  },
+  "handuk": {
+    "arti": "handuk",
+    "keterangan": ""
+  },
+  "hunsi": {
+    "arti": "kunci",
+    "keterangan": ""
+  },
+  "martil": {
+    "arti": "palu",
+    "keterangan": ""
+  },
+  "labang": {
+    "arti": "paku",
+    "keterangan": ""
+  },
+  "garagaji": {
+    "arti": "gergaji",
+    "keterangan": ""
+  },
+  "takke": {
+    "arti": "kapak",
+    "keterangan": ""
+  },
+  "piso": {
+    "arti": "parang, golok",
+    "keterangan": ""
+  },
+  "sabi": {
+    "arti": "sabit",
+    "keterangan": ""
+  },
+  "pangkur": {
+    "arti": "cangkul",
+    "keterangan": ""
+  },
+  "balatuk": {
+    "arti": "tangga",
+    "keterangan": ""
+  },
+  "alaman": {
+    "arti": "halaman",
+    "keterangan": ""
+  },
+  "dingding": {
+    "arti": "dinding",
+    "keterangan": ""
+  },
+  "tiang": {
+    "arti": "tiang",
+    "keterangan": ""
+  },
+  "bona pasogit": {
+    "arti": "kampung halaman",
+    "keterangan": ""
+  },
+  "pulo": {
+    "arti": "pulau",
+    "keterangan": ""
+  },
+  "sampuran": {
+    "arti": "air terjun",
+    "keterangan": ""
+  },
+  "liang": {
+    "arti": "gua",
+    "keterangan": ""
+  },
+  "umbak": {
+    "arti": "ombak",
+    "keterangan": ""
+  },
+  "namur": {
+    "arti": "embun",
+    "keterangan": ""
+  },
+  "halibutongan": {
+    "arti": "pelangi",
+    "keterangan": ""
+  },
+  "logo ni ari": {
+    "arti": "kemarau",
+    "keterangan": ""
+  },
+  "halinu": {
+    "arti": "bayangan",
+    "keterangan": ""
+  },
+  "utara": {
+    "arti": "utara",
+    "keterangan": ""
+  },
+  "dangsina": {
+    "arti": "selatan",
+    "keterangan": ""
+  },
+  "purba": {
+    "arti": "timur",
+    "keterangan": ""
+  },
+  "pastima": {
+    "arti": "barat",
+    "keterangan": ""
+  },
+  "portibi": {
+    "arti": "dunia",
+    "keterangan": ""
+  },
+  "nagara": {
+    "arti": "negara",
+    "keterangan": ""
+  },
+  "perak": {
+    "arti": "perak",
+    "keterangan": ""
+  },
+  "horotas": {
+    "arti": "kertas",
+    "keterangan": ""
+  },
+  "gombar": {
+    "arti": "gambar",
+    "keterangan": ""
+  },
+  "bulat": {
+    "arti": "bulat",
+    "keterangan": ""
+  },
+  "tigor": {
+    "arti": "lurus",
+    "keterangan": ""
+  },
+  "bengkok": {
+    "arti": "bengkok",
+    "keterangan": ""
+  },
+  "tajom": {
+    "arti": "tajam",
+    "keterangan": ""
+  },
+  "majol": {
+    "arti": "tumpul",
+    "keterangan": ""
+  },
+  "landit": {
+    "arti": "licin",
+    "keterangan": ""
+  },
+  "gansa": {
+    "arti": "kasar",
+    "keterangan": ""
+  },
+  "lamot": {
+    "arti": "halus",
+    "keterangan": ""
+  },
+  "rame": {
+    "arti": "ramai",
+    "keterangan": ""
+  },
+  "dame": {
+    "arti": "damai, tenteram",
+    "keterangan": ""
+  },
+  "ringkot": {
+    "arti": "penting",
+    "keterangan": ""
+  },
+  "las ni roha": {
+    "arti": "bahagia",
+    "keterangan": ""
+  },
+  "sabar": {
+    "arti": "sabar",
+    "keterangan": ""
+  },
+  "ginjang roha": {
+    "arti": "sombong",
+    "keterangan": ""
+  },
+  "holit": {
+    "arti": "pelit, kikir",
+    "keterangan": ""
+  },
+  "jugul": {
+    "arti": "nakal",
+    "keterangan": ""
+  },
+  "longang": {
+    "arti": "heran",
+    "keterangan": ""
+  },
+  "lilu": {
+    "arti": "bingung",
+    "keterangan": ""
+  },
+  "bosan": {
+    "arti": "bosan",
+    "keterangan": ""
+  },
+  "late": {
+    "arti": "iri, dengki",
+    "keterangan": ""
+  },
+  "manolsoli": {
+    "arti": "menyesal",
+    "keterangan": ""
+  },
+  "holsoan": {
+    "arti": "khawatir, cemas",
+    "keterangan": ""
+  },
+  "tarsonggot": {
+    "arti": "terkejut, kaget",
+    "keterangan": ""
+  },
+  "asi roha": {
+    "arti": "kasihan",
+    "keterangan": ""
+  },
+  "mabuk": {
+    "arti": "mabuk",
+    "keterangan": ""
+  },
+  "tunduk": {
+    "arti": "mengantuk, ngantuk",
+    "keterangan": ""
+  },
+  "mangihuthon": {
+    "arti": "ikut, mengikuti",
+    "keterangan": ""
+  },
+  "mangajak": {
+    "arti": "ajak, mengajak",
+    "keterangan": ""
+  },
+  "marsuru": {
+    "arti": "suruh, menyuruh",
+    "keterangan": ""
+  },
+  "mamillit": {
+    "arti": "pilih, memilih",
+    "keterangan": ""
+  },
+  "manuhar": {
+    "arti": "tukar, menukar",
+    "keterangan": ""
+  },
+  "mambagi": {
+    "arti": "bagi-bagi, membagi",
+    "keterangan": ""
+  },
+  "manambai": {
+    "arti": "tambah, menambah",
+    "keterangan": ""
+  },
+  "mangubah": {
+    "arti": "ubah, mengubah",
+    "keterangan": ""
+  },
+  "padengganhon": {
+    "arti": "perbaiki, memperbaiki",
+    "keterangan": ""
+  },
+  "padungohon": {
+    "arti": "bangunkan, membangunkan",
+    "keterangan": ""
+  },
+  "mangangkat": {
+    "arti": "lompat, melompat",
+    "keterangan": ""
+  },
+  "marlange": {
+    "arti": "berenang",
+    "keterangan": ""
+  },
+  "manongnong": {
+    "arti": "tenggelam",
+    "keterangan": ""
+  },
+  "habang": {
+    "arti": "terbang",
+    "keterangan": ""
+  },
+  "martabuni": {
+    "arti": "bersembunyi, sembunyi",
+    "keterangan": ""
+  },
+  "marbada": {
+    "arti": "bertengkar, berkelahi",
+    "keterangan": ""
+  },
+  "marpungu": {
+    "arti": "berkumpul, kumpul",
+    "keterangan": ""
+  },
+  "marsiadapari": {
+    "arti": "bergotong royong, gotong royong",
+    "keterangan": ""
+  },
+  "marrapot": {
+    "arti": "rapat, bermusyawarah",
+    "keterangan": ""
+  },
+  "marjanji": {
+    "arti": "berjanji, janji",
+    "keterangan": ""
+  },
+  "manaili": {
+    "arti": "menoleh",
+    "keterangan": ""
+  },
+  "manuduhon": {
+    "arti": "menunjuk",
+    "keterangan": ""
+  },
+  "manjama": {
+    "arti": "menyentuh, sentuh",
+    "keterangan": ""
+  },
+  "mangombus": {
+    "arti": "meniup, tiup",
+    "keterangan": ""
+  },
+  "muta": {
+    "arti": "muntah",
+    "keterangan": ""
+  },
+  "siar-siaran": {
+    "arti": "kerasukan",
+    "keterangan": ""
+  },
+  "manghaol": {
+    "arti": "mencium, cium, memeluk, peluk",
+    "keterangan": ""
+  },
+  "mangompa": {
+    "arti": "menggendong, gendong",
+    "keterangan": ""
+  },
+  "pasusuhon": {
+    "arti": "menyusui",
+    "keterangan": ""
+  },
+  "paridihon": {
+    "arti": "memandikan",
+    "keterangan": ""
+  },
+  "manjarum": {
+    "arti": "menjahit, jahit",
+    "keterangan": ""
+  },
+  "martonun": {
+    "arti": "menenun, tenun",
+    "keterangan": ""
+  },
+  "mambayu": {
+    "arti": "menganyam, anyam",
+    "keterangan": ""
+  },
+  "manduda": {
+    "arti": "menumbuk, tumbuk",
+    "keterangan": ""
+  },
+  "mangaduk": {
+    "arti": "mengaduk, aduk",
+    "keterangan": ""
+  },
+  "mangkupas": {
+    "arti": "mengupas, kupas",
+    "keterangan": ""
+  },
+  "mangkali": {
+    "arti": "menggali, gali",
+    "keterangan": ""
+  },
+  "mamangkur": {
+    "arti": "mencangkul",
+    "keterangan": ""
+  },
+  "maninggala": {
+    "arti": "membajak",
+    "keterangan": ""
+  },
+  "marmahan": {
+    "arti": "menggembala",
+    "keterangan": ""
+  },
+  "mangkail": {
+    "arti": "memancing, pancing",
+    "keterangan": ""
+  },
+  "marburu": {
+    "arti": "berburu",
+    "keterangan": ""
+  },
+  "monang": {
+    "arti": "menang",
+    "keterangan": ""
+  },
+  "talu": {
+    "arti": "kalah",
+    "keterangan": ""
+  },
+  "mangansi": {
+    "arti": "menipu, tipu",
+    "keterangan": ""
+  },
+  "mamurukhon": {
+    "arti": "memarahi",
+    "keterangan": ""
+  },
+  "mamunu": {
+    "arti": "membunuh, bunuh",
+    "keterangan": ""
+  },
+  "mananom": {
+    "arti": "menguburkan, kubur",
+    "keterangan": ""
+  },
+  "udean": {
+    "arti": "kuburan, makam",
+    "keterangan": ""
+  },
+  "tambak": {
+    "arti": "kuburan, makam",
+    "keterangan": ""
+  },
+  "begu": {
+    "arti": "hantu, setan",
+    "keterangan": ""
+  },
+  "tondi": {
+    "arti": "jiwa, roh",
+    "keterangan": ""
+  },
+  "surgo": {
+    "arti": "surga",
+    "keterangan": ""
+  },
+  "surusuruan": {
+    "arti": "malaikat",
+    "keterangan": ""
+  },
+  "gareja": {
+    "arti": "gereja",
+    "keterangan": ""
+  },
+  "marpuasa": {
+    "arti": "puasa",
+    "keterangan": ""
+  },
+  "pelean": {
+    "arti": "sesajen",
+    "keterangan": ""
+  },
+  "bagian": {
+    "arti": "nasib, takdir",
+    "keterangan": ""
+  },
+  "parbinotoan": {
+    "arti": "ilmu",
+    "keterangan": ""
+  },
+  "turi-turian": {
+    "arti": "cerita rakyat, dongeng",
+    "keterangan": ""
+  },
+  "umpasa": {
+    "arti": "peribahasa, pepatah, pantun",
+    "keterangan": ""
+  },
+  "ende": {
+    "arti": "nyanyian, lagu",
+    "keterangan": ""
+  },
+  "tortor": {
+    "arti": "tarian, tari, tarian adat",
+    "keterangan": ""
+  },
+  "ogung": {
+    "arti": "gamelan",
+    "keterangan": ""
+  },
+  "sulim": {
+    "arti": "suling, seruling",
+    "keterangan": ""
+  },
+  "bal": {
+    "arti": "bola",
+    "keterangan": ""
+  },
+  "motor api": {
+    "arti": "kereta api",
+    "keterangan": ""
+  },
+  "motor": {
+    "arti": "mobil",
+    "keterangan": ""
+  },
+  "hopal habang": {
+    "arti": "pesawat terbang",
+    "keterangan": ""
+  },
+  "rumah sakit": {
+    "arti": "rumah sakit",
+    "keterangan": ""
+  },
+  "hantor": {
+    "arti": "kantor",
+    "keterangan": ""
+  },
+  "toko": {
+    "arti": "toko",
+    "keterangan": ""
+  },
+  "hurungan": {
+    "arti": "penjara",
+    "keterangan": ""
+  },
+  "porang": {
+    "arti": "perang",
+    "keterangan": ""
+  },
+  "undangan": {
+    "arti": "tamu undangan, undangan",
+    "keterangan": ""
+  },
+  "uhum": {
+    "arti": "hukum",
+    "keterangan": ""
+  },
+  "tanda": {
+    "arti": "tanda",
+    "keterangan": ""
+  },
+  "isi": {
+    "arti": "isi",
+    "keterangan": ""
+  },
+  "punsu": {
+    "arti": "ujung",
+    "keterangan": ""
+  },
+  "suhi": {
+    "arti": "sudut, pojok",
+    "keterangan": ""
+  },
+  "topi": {
+    "arti": "pinggir, tepi",
+    "keterangan": ""
+  },
+  "teba": {
+    "arti": "sisa",
+    "keterangan": ""
+  },
+  "anggiat": {
+    "arti": "semoga",
+    "keterangan": ""
+  },
+  "gabe": {
+    "arti": "jadi, menjadi",
+    "keterangan": ""
+  },
+  "dung i": {
+    "arti": "lalu, kemudian",
+    "keterangan": ""
+  },
+  "dung": {
+    "arti": "sesudah, setelah",
+    "keterangan": ""
+  },
+  "tingki": {
+    "arti": "ketika, saat",
+    "keterangan": ""
+  },
+  "sandiri": {
+    "arti": "sendiri",
+    "keterangan": ""
+  },
+  "rap": {
+    "arti": "bersama",
+    "keterangan": ""
+  },
+  "rapot": {
+    "arti": "bersama",
+    "keterangan": ""
+  },
+  "manang ise": {
+    "arti": "siapa saja",
+    "keterangan": ""
+  },
+  "tompu": {
+    "arti": "tiba-tiba",
+    "keterangan": ""
+  },
+  "dituhor": {
+    "arti": "dibeli",
+    "keterangan": ""
+  },
+  "dipangan": {
+    "arti": "dimakan",
+    "keterangan": ""
+  },
+  "diboan": {
+    "arti": "dibawa",
+    "keterangan": ""
+  },
+  "dibuat": {
+    "arti": "diambil",
+    "keterangan": ""
+  },
+  "disurat": {
+    "arti": "ditulis",
+    "keterangan": ""
+  },
+  "dijaha": {
+    "arti": "dibaca",
+    "keterangan": ""
+  },
+  "dilehon": {
+    "arti": "diberi",
+    "keterangan": ""
+  },
+  "adong": {
+    "arti": "ada",
+    "keterangan": "Toba"
+  },
+  "ndang adong": {
+    "arti": "tidak ada",
+    "keterangan": "Toba"
+  },
+  "beta": {
+    "arti": "ayo, mari",
+    "keterangan": "Toba"
+  },
+  "ito": {
+    "arti": "saudara lawan jenis",
+    "keterangan": "sapaan Toba"
+  },
+  "inanta": {
+    "arti": "ibu, istri",
+    "keterangan": "hormat"
+  },
+  "amanta": {
+    "arti": "bapak, suami",
+    "keterangan": "hormat"
+  },
+  "anakhon": {
+    "arti": "anak",
+    "keterangan": "Toba"
+  },
+  "naposo": {
+    "arti": "muda-mudi",
+    "keterangan": "Toba"
+  },
+  "gondang": {
+    "arti": "gendang, musik adat",
+    "keterangan": "Toba"
+  },
+  "dalihan na tolu": {
+    "arti": "falsafah kekerabatan Batak",
+    "keterangan": "Toba"
+  },
+  "mejuah-juah": {
+    "arti": "salam sejahtera",
+    "keterangan": "salam khas Karo"
+  },
+  "bujur": {
+    "arti": "terima kasih",
+    "keterangan": "Karo"
+  },
+  "kai": {
+    "arti": "apa",
+    "keterangan": "Karo"
+  },
+  "enda": {
+    "arti": "ini",
+    "keterangan": "Karo"
+  },
+  "ena": {
+    "arti": "itu",
+    "keterangan": "Karo"
+  },
+  "labo": {
+    "arti": "tidak",
+    "keterangan": "Karo"
+  },
+  "enggo": {
+    "arti": "sudah",
+    "keterangan": "Karo"
+  },
+  "ras": {
+    "arti": "dan, dengan",
+    "keterangan": "Karo"
+  },
+  "man": {
+    "arti": "makan",
+    "keterangan": "Karo"
+  },
+  "inem": {
+    "arti": "minum",
+    "keterangan": "Karo"
+  },
+  "medem": {
+    "arti": "tidur",
+    "keterangan": "Karo"
+  },
+  "kam": {
+    "arti": "kamu, anda",
+    "keterangan": "Karo - sopan"
+  },
+  "kalak": {
+    "arti": "orang",
+    "keterangan": "Karo"
+  },
+  "nande": {
+    "arti": "ibu",
+    "keterangan": "Karo"
+  },
+  "bapa": {
+    "arti": "ayah",
+    "keterangan": "Karo"
+  },
+  "nakan": {
+    "arti": "nasi",
+    "keterangan": "Karo"
+  },
+  "lau": {
+    "arti": "air, sungai",
+    "keterangan": "Karo"
+  },
+  "deleng": {
+    "arti": "gunung",
+    "keterangan": "Karo"
+  },
+  "kuta": {
+    "arti": "kampung",
+    "keterangan": "Karo"
+  },
+  "galang": {
+    "arti": "besar",
+    "keterangan": "Karo"
+  },
+  "kitik": {
+    "arti": "kecil",
+    "keterangan": "Karo"
+  },
+  "mehuli": {
+    "arti": "baik, bagus",
+    "keterangan": "Karo"
+  },
+  "mejile": {
+    "arti": "cantik, indah",
+    "keterangan": "Karo"
+  },
+  "reh": {
+    "arti": "datang",
+    "keterangan": "Karo"
+  },
+  "lawes": {
+    "arti": "pergi",
+    "keterangan": "Karo"
+  },
+  "mulih": {
+    "arti": "pulang",
+    "keterangan": "Karo"
+  },
+  "nggeluh": {
+    "arti": "hidup",
+    "keterangan": "Karo"
+  },
+  "telu": {
+    "arti": "tiga",
+    "keterangan": "Karo"
+  },
+  "enem": {
+    "arti": "enam",
+    "keterangan": "Karo"
+  },
+  "waluh": {
+    "arti": "delapan",
+    "keterangan": "Karo"
+  },
+  "siwah": {
+    "arti": "sembilan",
+    "keterangan": "Karo"
+  },
+  "gundari": {
+    "arti": "sekarang",
+    "keterangan": "Karo"
+  },
+  "pagi": {
+    "arti": "besok",
+    "keterangan": "Karo"
+  },
+  "nderbih": {
+    "arti": "kemarin",
+    "keterangan": "Karo"
+  },
+  "inda": {
+    "arti": "tidak",
+    "keterangan": "Mandailing"
+  },
+  "madung": {
+    "arti": "sudah",
+    "keterangan": "Mandailing"
+  },
+  "ulang": {
+    "arti": "jangan",
+    "keterangan": "Mandailing"
+  }
+}

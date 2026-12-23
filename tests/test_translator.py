@@ -1,5 +1,5 @@
 import pytest
-from saka import dict_translate
+from saka import Agent, detect_register, dict_translate
 
 def test_dict_translate_sunda_basic():
     """Test basic Indonesian to Sunda translation using dict"""
@@ -29,11 +29,46 @@ def test_dict_translate_supported_languages():
         result = dict_translate("saya", lang)
         assert isinstance(result, str)
 
-def test_dict_translate_default_register_is_halus():
-    """Default register is polite: 'kamu' must not map to the rude Sundanese 'maneh'"""
-    assert dict_translate("kamu", "sunda").lower() == "anjeun"
-    assert dict_translate("kamu", "jawa").lower() == "panjenengan"
-    assert dict_translate("makan", "jawa").lower() == "dhahar"
+@pytest.mark.parametrize("text,expected", [
+    ("saya makan nasi", "halus"),
+    ("Apakah Anda sudah makan?", "halus"),
+    ("aku lupa, kamu ingat?", "netral"),
+    ("gue mau pergi, lu ikut?", "kasar"),
+    ("gue mau tanya, Pak", "netral"),
+])
+def test_detect_register(text, expected):
+    assert detect_register(text) == expected
+
+def test_register_is_automatic_when_not_set():
+    for text in ("saya makan nasi", "kamu makan nasi", "gue makan nasi"):
+        auto = dict_translate(text, "jawa")
+        assert auto == dict_translate(text, "jawa", detect_register(text))
+        assert auto == dict_translate(text, "jawa", "otomatis")
+    assert dict_translate("makan", "jawa") == "dhahar"
+    assert dict_translate("kamu", "sunda") != "maneh"
+
+def test_explicit_register_overrides_detection():
+    assert dict_translate("gue makan", "jawa", "halus").startswith("kula")
+    assert dict_translate("Anda makan", "jawa", "kasar").lower() == "kowe mangan"
+
+def test_no_honorific_for_self():
+    """Kata penghormatan hanya untuk orang lain."""
+    assert dict_translate("saya makan", "jawa", "halus") == "kula nedha"
+    assert dict_translate("beliau makan", "jawa", "halus") == "panjenenganipun dhahar"
+    assert dict_translate("saya makan", "sunda", "halus") == "abdi neda"
+    assert dict_translate("Ibu saya sakit, anak saya sakit", "jawa", "halus") == "Ibu kula gerah, anak kula sakit"
+
+def test_possessive_and_reduplication():
+    assert dict_translate("rumahnya", "jawa", "halus") == "dalemipun"
+    assert dict_translate("rumahnya", "jawa", "kasar") == "omahe"
+    assert dict_translate("rumahmu", "minang", "netral") == "rumah waang"
+    assert dict_translate("teman-teman", "sunda", "netral") == "babaturan-babaturan"
+
+def test_agent_register():
+    agent = Agent("Bot", "Penerjemah")
+    assert "HALUS" in agent.translate_to("Selamat pagi, Pak", "jawa")
+    assert "KASAR" in agent.translate_to("gue lapar", "jawa")
+    assert "NETRAL" in agent.translate_to("gue lapar", "jawa", register="netral")
 
 def test_dict_translate_kasar_register():
     """Explicit 'kasar' register picks the informal forms"""

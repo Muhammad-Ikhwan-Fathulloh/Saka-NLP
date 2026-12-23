@@ -6,11 +6,11 @@ logging.basicConfig(level=logging.INFO, format="%(message)s")
 def main():
     logging.info("=== Saka-NLP Javanese Plugin Examples ===\n")
 
-    # 1. Dictionary Lookup (Sastra API + Local Dict Fallback)
+    # 1. Dictionary Lookup: kamus Jawa bawaan
     word = "sugeng"
     logging.info(f"🔍 Mencari arti kata Jawa: '{word}'")
     result = saka.query_sastra(word)
-    
+
     if result.get("status") == "found":
         logging.info(f"Ditemukan {len(result['definitions'])} definisi:")
         for idx, def_obj in enumerate(result["definitions"], 1):

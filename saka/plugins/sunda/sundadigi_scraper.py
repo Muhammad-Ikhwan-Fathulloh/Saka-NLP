@@ -1,17 +1,20 @@
-import base64
-from typing import Dict, Any, List
+import os
+from typing import Dict, Any, Optional
 from ...utils.dict_loader import load_dict
+
+API_URL = "https://vps.sundadigi.com/indexes/kamus/search"
+TOKEN_ENV = "SUNDADIGI_TOKEN"
 
 class SundaDigiException(Exception):
     pass
 
-def query_sundadigi(word: str) -> Dict[str, Any]:
+def query_sundadigi(word: str, use_online: bool = False, token: Optional[str] = None) -> Dict[str, Any]:
     """
     Queries the Sunda dictionary. Uses an offline dataset if available.
-    Falls back to Meilisearch API of SundaDigi.
+    Akses online ke API SundaDigi bersifat opt-in (use_online=True) dan tidak aktif secara default,
+    karena ketentuan akses layanan tersebut belum diverifikasi. Akses online memerlukan token milik
+    sendiri dari pengelola SundaDigi, lewat parameter token atau variabel lingkungan SUNDADIGI_TOKEN.
     """
-    import requests
-
     sunda_dict = load_dict('sunda_dict.json')
     word_lower = word.lower()
 
@@ -22,17 +25,25 @@ def query_sundadigi(word: str) -> Dict[str, Any]:
             "source": "offline_sunda_database",
             "definitions": [sunda_dict[word_lower]]
         }
-        
-    # Obfuscated Public Search Token & Endpoint
-    _enc_t = "DIHAPUS"
-    _enc_u = "aHR0cHM6Ly92cHMuc3VuZGFkaWdpLmNvbS9pbmRleGVzL2thbXVzL3NlYXJjaA=="
-    
-    t = base64.b64decode(_enc_t).decode('utf-8')
-    url = base64.b64decode(_enc_u).decode('utf-8')
-    
+
+    if not use_online:
+        return {
+            "query": word,
+            "status": "not_found",
+            "source": "offline_sunda_database"
+        }
+
+    token = token or os.environ.get(TOKEN_ENV)
+    if not token:
+        raise SundaDigiException(
+            f"Akses online memerlukan token SundaDigi. Isi parameter token atau variabel lingkungan {TOKEN_ENV}."
+        )
+
+    import requests
+
     headers = {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36',
-        'Authorization': f'Bearer {t}',
+        'User-Agent': 'saka-nlp',
+        'Authorization': f'Bearer {token}',
         'Content-Type': 'application/json'
     }
     
@@ -43,7 +54,7 @@ def query_sundadigi(word: str) -> Dict[str, Any]:
     }
     
     try:
-        response = requests.post(url, headers=headers, json=payload, timeout=10)
+        response = requests.post(API_URL, headers=headers, json=payload, timeout=10)
         response.raise_for_status()
         data = response.json()
     except requests.RequestException as e:

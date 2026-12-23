@@ -8,7 +8,7 @@ ada lagi pembacaan ulang file yang sama saat import.
 import json
 import os
 from functools import lru_cache
-from typing import Any, Dict
+from typing import Any, Dict, FrozenSet
 
 DICT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'dict')
 
@@ -30,3 +30,11 @@ def load_dict(filename: str) -> Dict[str, Any]:
         return {}
     raw.pop('_meta', None)
     return raw
+
+
+@lru_cache(maxsize=None)
+def load_word_set(filename: str) -> FrozenSet[str]:
+    """Memuat daftar kata (.txt) dari saka/dict; baris berawalan '#' diabaikan."""
+    path = os.path.join(DICT_DIR, filename)
+    with open(path, encoding='utf-8') as f:
+        return frozenset(w for line in f if not line.startswith('#') for w in line.split())

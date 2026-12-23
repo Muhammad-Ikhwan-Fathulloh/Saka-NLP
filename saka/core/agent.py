@@ -1,6 +1,7 @@
 import json
 from typing import List, Dict, Any, Optional, Callable, Union
 from .prompt import build_prompt
+from .translator import resolve_register
 from ..utils.formatter import OutputFormatter
 
 REACT = "Plan > Act > Observe > Respond. Format: Thought, Action, Action Input (JSON), Observation..., Final Answer."
@@ -33,15 +34,15 @@ class Agent:
         """Utility to format data using the built-in formatter."""
         return OutputFormatter.format(data, format_type)
 
-    def translate_to(self, text: str, target_lang: str, register: str = "halus") -> str:
+    def translate_to(self, text: str, target_lang: str, register: Optional[str] = None) -> str:
         """Utilitas untuk menghasilkan prompt terjemahan ke bahasa daerah (contoh: sunda, jawa, bali, dll).
-        register: 'halus' (default), 'netral', atau 'kasar'."""
+        register: 'halus', 'netral', atau 'kasar'. Bila tidak diset, dipilih otomatis dari teksnya."""
         return build_prompt(
             role="Penerjemah Bahasa Daerah",
             task=f"Terjemahkan teks berikut dengan natural ke dalam bahasa: {target_lang}",
             input_data=text,
             output_language=target_lang,
-            register=register,
+            register=resolve_register(register, text),
             optimize_text=True
         )
 

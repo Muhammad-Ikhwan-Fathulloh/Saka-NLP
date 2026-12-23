@@ -4,10 +4,11 @@ from ...utils.dict_loader import load_dict
 class BasaBaliException(Exception):
     pass
 
-def query_basabali(word: str, use_online: bool = True) -> Dict[str, Any]:
+def query_basabali(word: str, use_online: bool = False) -> Dict[str, Any]:
     """
     Queries the Balinese dictionary. Primary uses the offline bali_dict dataset.
-    Optionally attempts to scrape dictionary.basabali.org if the word is not found locally.
+    Akses online ke dictionary.basabali.org bersifat opt-in (use_online=True) dan
+    tidak aktif secara default, karena ketentuan akses situs tersebut belum diverifikasi.
     """
     import requests
     from bs4 import BeautifulSoup

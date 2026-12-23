@@ -41,3 +41,12 @@ text_agent = "rumah itu besar"
 for lang in ['sunda', 'bali']:
     result = saka.dict_translate(text_agent, lang)
     print(f"  {lang.capitalize():10s} → {result}")
+
+# --- 5. Tingkat Tutur (Register) ---
+print("\n=== Tingkat Tutur ===")
+for reg in ['halus', 'netral', 'kasar']:
+    print(f"  {reg:10s} → {saka.dict_translate('kamu sudah makan', 'jawa', register=reg)}")
+
+# Tanpa register, tingkat tutur dipilih otomatis dari teksnya
+for kalimat in ["Apakah Anda sudah makan?", "aku lapar, kamu ikut?", "gue lapar, lu ikut?"]:
+    print(f"  [{saka.detect_register(kalimat)}] {kalimat} → {saka.dict_translate(kalimat, 'jawa')}")

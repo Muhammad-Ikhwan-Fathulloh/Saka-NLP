@@ -1,0 +1,176 @@
+# Kata dasar bahasa Indonesia untuk analisis morfologi.
+# Disusun sendiri oleh proyek Saka-NLP, lisensi MIT. Pisahkan kata dengan spasi atau baris baru.
+abad abadi abai abu acak acara acu ada adab adalah adat adegan adik adil administrasi adu aduk agak
+agama agar agen agenda agung ahli air ajaib ajak ajar aju akad akademi akal akan akar akhir akhlak
+akibat akrab aksara aksi aktif aktor aku akun akurat alam alamat alas alasan alat album alih alir
+alis amal aman amanah amat ambang ambil ambisi ampun amuk anak analisis ancam anda andai andal aneh
+aneka angan anggap anggar anggota angguk anggur angin angka angkasa angkat angkut angsa aniaya
+anjing anjur antar antara anti antre antuk anugerah anut anyam apa apel api apotek arah arang arena
+arsip arti artikel arus asa asah asal asam asap asas asbak asin asing asisten asli asmara aspal
+asrama asuh asumsi asyik atap atas atau atlet atur aula aurat awal awan awas awet ayah ayam ayat ayo
+ayun azab bab babak babi baca badai badak badan bagai bagaimana bagasi bagi bagus bahagia bahan
+bahas bahasa bahaya bahkan bahu bahwa baik bait baja bajak baju bak bakar bakat bakso bakti baku
+bakwan bala balai balap balas balik balon balut bambu ban bandara banding bangga bangkit bangkrut
+bangku bangsa bangsawan bangun banjir bank bantah bantai bantal banting bantu banyak bapak bara
+barang barat baris baru basah basmi batal batang batas batik batin batu batuk bau baur bawa bawah
+bawang bayam bayang bayar bayi bea beban bebas bebek beberapa becak beda bedah bedak begini begitu
+bekal bekas beku bela belah belakang belanja belas beli belia belok belum belut benah benak benam
+benang benar bencana benci benda bendera bendung bengkak bengkel bengkok bensin bentak bentang
+benteng bentrok bentuk bentur berani berantas berapa beras berat beri berita berkah berkas berkat
+berlian bersih beruang besar besi besok besuk betah betapa betina beton betul biak biar biara biasa
+biaya bibi bibir bibit bicara bidan bidang bidik bijak biji bikin bila bilang bilas bimbing bina
+binatang bingkai bingung bintang biola biru bis bisa bisik bising bisnis bisu blokir bobot bocah
+bocor bodoh bohong bola boleh bolos bom boneka bongkar borong boros bosan botak botol brosur buah
+buang buat buaya bubar bubuh bubur budak budaya budi bugar bujuk buka bukan bukit bukti buku bulan
+bulat bulu bumbu bumi bunga bungkam bungkuk bungkus bunuh bunyi buru buruh buruk burung bus busana
+busuk buta butir butuh cabai cabang cabut cacat caci cahaya cair cakap cakup calon campur canda
+candi canggih cangkir cantik cantum capai capek cara cari cas cat catat cegah cek ceker cekik celaka
+celana cemas cemburu cemerlang cendana cendekia cengkeram cepat cerah cerai ceramah cerdas cerdik
+cerewet ceria cerita cermat cermin ceroboh cetak cicil cicip cincin cinta cipta ciri cita cium coba
+cocok cokelat colok contoh copot corak coret cuaca cubit cuci cucu cukup cukur culik cuma curah
+curang curi curiga cuti dada daerah daftar dagang daging dagu dahaga dahi dahulu dakwa dalam dalang
+dalih damai dampak damping dan dana danau dandan dansa dapat dapur darah darat dari daring darurat
+dasar data datang datar daun daur daya dayung debat debu dekap dekat delapan demam demi demikian
+demo denda dendam dengan dengar dengki depan derajat derap deras deret derita desa desain desak
+detik dewa dewasa di dia diam didih didik diet dikte dinas dinding dingin diri dirigen disiplin
+diskon diskusi doa dokter dokumen domba dompet dorong dosa dosen dua duda duduk duga duka dukuh
+dukun dukung dulu dunia durhaka duri durian dusta duta edar efek eja ejek ekonomi ekor ekspor
+ekspresi ekstra elang elemen elok elus emas embun emosi empat empuk enak enam encer endap energi
+enggan engkau entah epidemi erat esa esok etika evaluasi fajar fakir fakta faktor falsafah fasih
+fasilitas favorit festival film filsafat fitnah fitur fokus formal formulir foto fungsi gabung gadai
+gadang gadis gaduh gagah gagal gagap gairah gajah gaji galak gali gambar gambut gampang ganas ganda
+ganggu ganjal ganjil ganteng ganti gantung garam garasi garis garpu garuk gas gaul gaun gaya gedung
+gelak gelang gelap gelar gelas geledah geli gelisah gelombang gemar gembala gembira gemetar gempa
+gempur gemuk genang gendong gendut genggam gengsi genit gentar genteng gerak gerbang gereja gerobak
+gesek gesit getah getar gigi gigih gigit gila giling gilir giring gitar giur gizi goda golong goreng
+gores gosip gosok gosong gotong goyah goyang grup gua gubernur gudang gugat gugup gugur gula guling
+gulung gumam guna gundul gunting guntur gunung gurau gurih guru gurun gusar gusur habis hadap hadiah
+hadir hafal hajar hak hakim hal halal halaman halang halo halus hama hamba hambar hambat hamil hampa
+hampar hampir hancur handuk hangat hangus hantam hantar hantu hanya hanyut hapus haram harap harga
+hari harimau harmonis harta haru harum harus hasil hasrat hasut hati haus hebat heboh helai helm
+hemat hendak hening henti heran hewan hias hibah hibur hidang hidung hidup hijau hilang hina hindar
+hingga hinggap hipotesis hirup hisap hitam hitung hiu hobi honor hormat hotel hubung hujan hukum
+hulu huni huruf hutan hutang ia ibadah ibarat iblis ibu ibukota ide ijazah ikan ikat ikhlas ikhtiar
+ikhtisar iklan iklim ikut ilham ilmu imam iman imbang imbau imbuh impi impor inap incar indah induk
+industri informasi ingat ingin ingkar ini injak insaf insan institusi intai integrasi interaksi
+internet inti intip irama iri iring iris isak isap isi istana istri isyarat itik itu iya izin jabat
+jadi jadwal jaga jagal jagung jahat jahe jahil jahit jaja jajah jajak jaket jalan jalar jalin jalur
+jam jamin jamu jamur jangan janggal janggut jangka jangkau janji jantan jantung jarak jarang jari
+jaring jarum jasa jatah jatuh jauh jawab jaya jebak jejak jelajah jelang jelas jelek jelita jelma
+jemaah jembatan jemput jemu jemur jenazah jendela jenguk jenis jenius jenjang jenuh jepit jerat
+jerih jernih jeruk jijik jika jilat jilid jinak jingga jiwa jodoh joget jongkok jorok jual juang
+juara jubah judi judul juga jujur julang juluk jumlah jumpa jungkir junjung juri jurnal juru jurus
+justru juta kabar kabel kabul kabur kabut kaca kacamata kacang kacau kadang kado kagum kain kait
+kaji kakak kakek kaki kaku kalah kalau kaldu kaleng kali kalian kalimat kalkulasi kalung kamar
+kambing kambuh kami kampung kampus kamu kamus kanan kancil kandang kandung kangen kantong kantor
+kantuk kapak kapal kapan kapas kapital kapur karakter karang karantina karat karcis karena karet
+karib karir karpet kartu karung karunia karya kas kasar kasih kasir kasur kasus kata katak kategori
+katun kau kaum kawal kawan kawat kawin kaya kayu ke kebal kebaya kebun kecam kecambah kecewa kecil
+kecuali kecut kedelai kejam kejap kejar keji keju kejut kekal kekang kelabu kelahi kelak kelam
+kelapa kelas kelelawar keliling kelinci keliru kelola kelompok keluar keluarga keluh kelupas kemah
+kemarau kemarin kemas kembali kembang kembar kemeja kemudi kemudian kena kenal kenang kenapa kencang
+kendali kendara kental kentang kentut kenyang kepada kepala kepiting kepung kera kerabat kerah
+keramat keramik keranjang kerap keras kerbau keren kereta kerikil kering keringat kerja kerucut
+keruh kerupuk kesal kesan ketan ketat ketawa ketik ketika ketua ketuk khas khawatir khianat khusus
+kibar kicau kijang kikir kikis kilat kilau kimia kini kios kipas kira kiri kirim kisah kisar kisruh
+kita klaim klinik kocak kocok kodok kokoh kolam kolot komentar komitmen kompak kompor komputer
+komunikasi komunitas kondisi konflik konsep konser konsultasi kontrak kontrol koper kopi koran
+korban korupsi kosong kost kota kotak kotor kreatif kritik kuah kualitas kuasa kuat kucing kuda kue
+kuil kuis kuku kukus kuliah kulit kulkas kumal kuman kumis kumpul kumur kunci kuning kunjung kuno
+kunyah kunyit kuota kupas kuping kupu kura kurang kuras kurban kurikulum kurir kursi kursus kurung
+kurus kusam kusut kutang kutip kutu kutuk laba label labu lacak laci lada ladang lagi lagu lahan
+lahap lahir lain laju laki lakon laku lalai lalat lalu lama lamar lambai lambang lambat lambung
+lampau lampir lampu lancar lancong landa langgan langgar langit langka langkah langsing langsung
+lanjut lantai lantang lantar lantas lantik lantun lapang lapar lapis lapor laptop larang lari laris
+larut latar latih laut lawan lawat layak layan layang layar layu lazim lebah lebai lebar lebat lebih
+lebur leceh lecet ledak legenda leher lekas lekat lelah lelaki lelang leluhur lemah lemak lemari
+lemas lembab lembaga lembah lembar lembur lembut lempar lengan lengkap lengket lengkung lenyap lepas
+lereng lesu letak letih letus lewat lezat liar libat libur licik licin lidah lidi lihat lilin lilit
+lima limbah limpah linang lincah lindung lingkar lingkung lingkungan lintas lipat liput lirik lisan
+listrik literasi logam logika lokasi lolos lomba lompat loncat longgar longsor lontong lorong luang
+luar luas lubang lucu ludah lugas luka lukis luluh lulus lumat lumpuh lumpur lunak lunas luntur lupa
+luput lurah luring lurus lusa lusuh lutut maaf mabuk macam macan macet madu maha mahal mahasiswa
+mahir mahkota main majalah majelis maju maka makam makan maki makin makmur makna maksud malaikat
+malam malang malaria malas maling malu mampir mampu mana mandat mandi mandiri mandul manfaat mangga
+mangsa manik manis manja manjur mantan mantap manusia marah mari masa masak masalah masam masih
+masing masjid masker masuk masyarakat mata matahari matang materi mati mau maut mawar mayat medan
+media megah meja mekar melarat melati melulu memang menang menantu mendung mengapa menit mentah
+mentega menteri mentor merah merak merdeka merek mereka meriah merica mertua mesin meski mesra mesti
+metode mewah migrasi milik mimpi minat minggu minoritas minta minum minyak miring mirip misal misi
+miskin misteri mobil modal mode model modern mohon molek monyet moral motor muak muat muda mudah
+mudik muka mukim mula mulai mulia mulus mulut muncul mundur mungil mungkin muntah murah muram murid
+murka murni murung museum musik musim musnah mustahil musuh musyawarah mutiara mutu nabi nada nafas
+nafkah nafsu naga naik nakal nama namun nanas nanti narasi nasehat nasi nasib nasihat naskah
+navigasi negara negeri nekat nelayan nenek neraka netral niaga niat nikah nikmat nilai ninabobo
+nista noda nol nomor nona normal novel nyala nyaman nyamuk nyanyi nyaring nyaris nyata nyawa nyenyak
+nyeri nyonya obat objek obor obral obrol observasi ojek olah olahraga oleh olok ombak omel omong
+ongkos operasi opini orang oranye orbit organisasi orientasi otak otot oven pabrik pacar pacu pada
+padam padat padi paduka pagar pagi pahala paham pahat pahit pahlawan pajak pajang pakai pakar paket
+paksa paku palang paling palsu palu paman pamer pamit panah panas panca pancar panci pancing panda
+pandai pandang pandu panen pangan panggang panggil panggung pangkal pangkas pangkat pangku panik
+panitia panjang panjat pantai pantang pantas pantat pantau pantul pantun papan para paragraf parah
+parkir partai paru paruh parut pasal pasang pasar pasien pasif pasir pasrah pasta pasti pasukan
+patah patuh patung patut payah payung pecah pecat pedang pedas pedih peduli pegal pegang pegawai
+pejam pekan pekat pekerti pelan pelanduk pelihara pelik pelopor peluang peluk peluru pena pencil
+pendek penduduk pengantin pengaruh pening penjara pensil penting penuh pepaya peraga perahu perak
+peran perang perangkap perawan perban percaya perempuan pergi perih periksa perintah periode
+peristiwa periuk perjaka perkara perlahan perlu permata permisi pernah persis pertama perut pesan
+pesat pesawat pesona pesta peta petik petir petuah piagam piala piara pidato pihak pijak pijar pijat
+pikat pikir pikul pilih pilu pimpin pinang pindah pinggang pinggir pinjam pintar pintu pipa pipi
+piring pisah pisang pisau planet plastik pohon pokok pola polisi politik polos polusi pondok ponsel
+populer porsi posisi potensi potong potret praktik presiden prestasi pribadi prinsip produk produksi
+program proses protes proyek puas puasa publik pucat puisi puja puji pukul pula pulang pulau pulih
+puluh pun punah puncak pundak punggung pungut puntung punya pupuk pura pusar pusat pusing pustaka
+putar putih putra putri putus racik racun radang radio ragam ragu rahang rahasia rahim raih raja
+rajin rajut rakit raksasa rakus rakyat ramah ramai rambat rambut rampas ramping rampok rancang
+rangka rangkai rangkak rangkap rangkul rangkum rangsang ranjang ransel rantai rantau ranting rapat
+rapi rapor rapuh ras rasa rasio rasul rata ratap rating ratus rawan rawat raya rayu reaksi realita
+rebah rebus rebut reda redup referensi reformasi rekam rekan rekening rekor rela relawan remaja
+remas rembes remeh rempah renang rencana renda rendah rendam rendang rentan rentang renung repot
+resah resap resep resiko resmi restoran restu retak rezeki ribu ribut rinci rindang rindu ringan
+ringkas rintang rintis risau riset risih risiko riwayat robek robot roda roh rok roket rokok roman
+rombak rombong roti ruang rugi rumah rumit rumput runcing runding rundung runtuh rupa rusa rusak
+rusuh rute rutin saat sabar sabuk sabun sabut sadar sahabat saham sahut saing sains saja saji sakit
+saksi sakti saku salah salam salat saldo saleh salin saling salju salur sama samar sambal sambil
+sambung sambut sampah sampai sampel samping sampul samudra sana sandal sandang sandar sandi
+sandiwara sangat sanggup sangka sangkal sangkut sanksi santai santap santri santun sapa sapi sapu
+saraf saran sarana sarang sarap sarung sasar sastra sate satu saudara sawah sawit saya sayang sayap
+sayur sebab sebar sebelah sebentar seberang sebut sedang sederhana sedia sedih sedikit sedot segan
+segar segel segera segi sehat sejahtera sejak sejarah sejuk sekali sekarang sekat sekolah sekretaris
+seksi sela selalu selam selamat selancar selasa selatan selera selesai selidik selimut selisih
+selundup seluruh semak semangat semat sembah sembelih sembilan sembuh sembunyi sembur sementara
+semesta semester semi seminar sempat sempit sempurna semua semut senam senang sendi sendiri sendok
+sengaja sengat sengit sengketa seni senjata sentosa sentuh senyap senyum sepatu sepeda seperti sepi
+sepuluh serah serang serap serasi serat serba serbu serentak seret sering serius serta seru seruling
+sesak sesal sesat sesi sesuai sesuatu setan setelah seterika setia setiap setir setor setuju sewa
+sholat sia siaga siang siap siapa siar sibuk sidang sifat sikap sikat siksa siku silakan silang
+silat silau simak simpan simpang simpati simpul sinar sindir singa singgah singkat singkir singkong
+sini sinis sinyal sipil siram sirih sisa sisi sisir sistem siswa sita situ situasi skala skor soal
+sobat sobek sodor sogok sokong solusi sombong sopan sopir sorak sorban sore sorot sosial stasiun
+stok strategi stres struktur studi suami suap suara suasana suatu subuh subur suci sudah sudut suguh
+suhu sujud suka sukar sukses suku sulam sulap suling sulit suluh sulung sumbang sumbat sumber sumbu
+sumpah sumpit sumur sungai sungguh sunting sunyi supaya suram surat surel surga suruh surut susah
+susu susul susun susur sutra swasta syair syarat syukur taat tabah tablet tabrak tabung tabur tadi
+tagih tahan tahap tahta tahu tahun tajam takdir taklim takluk taksi taksir takut talenta tali taman
+tamasya tamat tambah tambal tambang tampak tampan tampar tampil tampung tamu tanah tanam tanda
+tandatangan tanding tangan tangga tanggal tanggap tanggung tangis tangkai tangkap tangkas tangkis
+tani tanjak tanjung tanpa tantang tante tanya tapi target tari tarif tarik taring taruh tas tata
+tatap taut tawa tawan tawar tebak tebal tebang tebar tebu tebus tega tegak tegang tegas teguh tegur
+teh tekad tekan teknik teknologi tekun telaah telaga telah telan telantar telapak telat telepon
+telinga teliti teluk telur telusur tema teman tembaga tembak tembok tembus tempat tempe tempel
+tempuh tempur temu tenaga tenang tendang tengah tenggelam tengkar tengok tenis tentang tentara tentu
+tenun teori tepat tepi tepuk tepung terang terap teras teratai teratur terbang terbit teriak terima
+terjang terjemah terjun ternak ternyata terobos teror terowongan terpa tertib terus tes tetangga
+tetap tetapi tetas tetes tewas tiang tiap tiba tidak tidur tiga tikam tikar tiket tikus tilang tim
+timba timbang timbul timbun timpa timun timur tindak tindas tinggal tinggi tingkah tingkat tinjau
+tinju tinta tipis tipu tiru titik titip tiup toko tokoh tolak toleh toleransi tolong tombol tongkat
+tonton topeng topi topik toples tradisi transaksi tropis tua tuan tuang tubuh tuduh tugas tugu tuhan
+tuju tujuh tukang tukar tulang tular tuli tulis tulus tumbang tumbuh tumpah tumpang tumpuk tumpul
+tunai tunang tunas tunduk tunggak tunggal tunggang tunggu tungku tunjang tunjuk tuntas tuntun tuntut
+turis turun turut tusuk tutup tutur uang ubah ucap udang udara ujar uji ujung ukir ukur ulama ulang
+ular ulas ulat ulet umat umpama umum umur undang undi unduh unggah unggas unggul ungkap ungkit unik
+unit universitas unjuk unta untuk untung upacara upah upaya urai urat urban urus urut usaha usai
+usang usap usia usir usul usus utama utang utara utuh vaksin variasi versi video virus visi vokal
+volume vonis wabah wacana wadah wafat wajah wajar wajib wakil waktu walau wali wangi wanita waras
+warga warganet waris warna warta warung wasiat waspada watak wawancara wawasan wayang wewenang
+wibawa wilayah wisata wisuda wujud ya yakin yakni yang yatim yoga zakat zaman zat ziarah zona

@@ -1,6 +1,6 @@
-from typing import Dict, Any, List, Tuple
+from typing import Dict, Any, FrozenSet, List, Optional, Tuple
 from functools import lru_cache
-from ..utils.dict_loader import load_dict
+from ..utils.dict_loader import load_dict, load_word_set
 
 # Kamus daerah dimuat secara lazy (saat pertama kali dicek), bukan saat import paket
 _REGIONAL_FILES: Tuple[Tuple[str, str], ...] = (
@@ -46,6 +46,61 @@ def __getattr__(name: str):
 def check_dict(w: str) -> List[str]:
     return [lang for lang, d in _regional_dicts() if w in d]
 
+# (awalan, huruf luluh yang dikembalikan, huruf awal akar yang diizinkan; '' = bebas)
+_ID_PREFIX_RULES: Tuple[Tuple[str, str, str], ...] = (
+    ('me', '', 'lmnrwy'), ('mem', 'p', ''), ('mem', '', 'bfpv'), ('men', 't', ''), ('men', '', 'cdjtsz'),
+    ('meny', 's', ''), ('meng', 'k', ''), ('meng', '', 'aiueoghkq'), ('menge', '', ''),
+    ('pe', '', ''), ('pem', 'p', ''), ('pem', '', 'bfpv'), ('pen', 't', ''), ('pen', '', 'cdjtsz'),
+    ('peny', 's', ''), ('peng', 'k', ''), ('peng', '', 'aiueoghkq'), ('per', '', ''),
+    ('ber', '', ''), ('be', '', 'rk'), ('ter', '', ''), ('te', '', 'r'),
+    ('di', '', ''), ('ke', '', ''), ('se', '', ''),
+)
+_ID_SUFFIXES = ('', 'kan', 'an', 'i')
+
+
+def _strip_indonesian_prefixes(word: str, roots: FrozenSet[str]) -> Optional[Tuple[str, List[str]]]:
+    """Lepas hingga tiga awalan (terpendek dulu) sampai tersisa kata dasar yang dikenal."""
+    queue: List[Tuple[str, List[str]]] = [(word, [])]
+    for _ in range(4):
+        for stem, prefixes in queue:
+            if stem in roots:
+                return stem, prefixes
+            # bel-/pel- hanya muncul pada "ajar"
+            if stem in ('belajar', 'pelajar'):
+                return 'ajar', prefixes + [stem[:3]]
+        queue = [
+            (restored + stem[len(p):], prefixes + [p])
+            for stem, prefixes in queue
+            for p, restored, initials in _ID_PREFIX_RULES
+            if stem.startswith(p) and len(stem) >= len(p) + 2
+            and (not initials or stem[len(p)] in initials)
+        ]
+    return None
+
+
+def _analyze_indonesian(word: str) -> Optional[Tuple[str, List[str], List[str]]]:
+    """Kembalikan (akar, awalan, akhiran) bila kata turunan dari kata dasar Indonesia yang dikenal."""
+    roots = load_word_set('kata_dasar.txt')
+    # "berikan" adalah beri+kan, bukan ber+ikan
+    if word not in roots and word.endswith('kan') and word[:-3] in roots:
+        return word[:-3], [], ['kan']
+    for particle in ('', 'kah', 'lah', 'pun'):
+        if not word.endswith(particle):
+            continue
+        base = word[:len(word) - len(particle)]
+        for pronoun in ('', 'ku', 'mu', 'nya'):
+            if not base.endswith(pronoun):
+                continue
+            stem = base[:len(base) - len(pronoun)]
+            for suffix in _ID_SUFFIXES:
+                if not stem.endswith(suffix) or len(stem) - len(suffix) < 2:
+                    continue
+                found = _strip_indonesian_prefixes(stem[:len(stem) - len(suffix)], roots)
+                if found:
+                    return found[0], found[1], [s for s in (suffix, pronoun, particle) if s]
+    return None
+
+
 @lru_cache(maxsize=10000)
 def analyze(word: str) -> Dict[str, Any]:
     """
@@ -60,6 +115,21 @@ def analyze(word: str) -> Dict[str, Any]:
     suffixes = []
     regional_matches = check_dict(word)
     
+    # Turunan dari kata dasar Indonesia didahulukan (mis. "makanan" -> "makan"), kecuali kata itu
+    # lema daerah dengan arti lain (mis. "busan" = "tadi" dalam bahasa Bali, bukan "bus" + "-an")
+    is_indonesian = not regional_matches or any(
+        word in d[word]['arti'].split(', ') for _, d in _regional_dicts() if word in d
+    )
+    indonesian = _analyze_indonesian(word) if is_indonesian else None
+    if indonesian:
+        root, prefixes, suffixes = indonesian
+        regional_matches = regional_matches or check_dict(root)
+        return {
+            'root': root, 'prefixes': prefixes, 'suffixes': suffixes,
+            'type': 'regional' if regional_matches else 'unknown',
+            'regional_matches': regional_matches
+        }
+
     # If the base word is already valid, no need to stem!
     if regional_matches:
         return {
