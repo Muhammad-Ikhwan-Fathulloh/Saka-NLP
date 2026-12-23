@@ -1,4 +1,4 @@
-# Saka-NLP v0.3.0
+# Saka-NLP v0.4.0
 
 [![PyPI version](https://img.shields.io/pypi/v/saka-nlp.svg)](https://pypi.org/project/saka-nlp/)
 [![Documentation](https://img.shields.io/badge/docs-live-brightgreen)](http://saka-nlp.netlify.app/)
@@ -20,12 +20,32 @@
 | **Penganalisis Morfologi** | Analisis afiks Bahasa Indonesia dan daerah dengan *Restrukturisasi Morfofonemik*. |
 | **KBBI Langsung** | Ekstraksi arti kata real-time dari kamus resmi kbbi.web.id. |
 | **Stopwords Hibrida** | Bahasa Indonesia, Inggris, Sunda, Jawa, Bali, Minangkabau, Batak (Toba/Karo/Mandailing), dan bahasa gaul Jakarta Selatan. |
-| **Leksikon Regional** | Kamus kata yang telah divalidasi untuk bahasa daerah. |
+| **Leksikon Regional** | Kamus kata bahasa daerah yang disusun sendiri (draf, belum ditinjau penutur asli). |
 | **Transliterasi Aksara Regional** | Konversi Latin ↔ Aksara Sunda (Ngalagena), Jawa (Nglegena), Bali (Wreastra). |
 | **AI Agentik** | Alat untuk mengorkestrasi prompt LLM, multi-agent, dan tool calling. |
 | **Saka-Eval** | Suite benchmark asinkron untuk evaluasi model NLP Bahasa Indonesia. |
 | **Penanganan Kata Majemuk Dinamis** | Pisahkan kata majemuk Bahasa Indonesia secara otomatis. |
 | **Apify Actor** | Jalankan Saka di cloud untuk otomatisasi scraping dan pemrosesan teks. |
+
+---
+
+## Changelog v0.4.0
+
+### Perubahan Perilaku
+- `dict_translate()` dan `Agent.translate_to()` kini memilih tingkat tutur otomatis dari teks bila `register` tidak diset. Sebelumnya selalu halus; pakai `register="halus"` untuk perilaku lama.
+
+### Fitur Baru
+- **Tingkat tutur**: `register` menerima `halus`, `netral`, dan `kasar`; `detect_register()` menampilkan tebakan otomatisnya. Pasangan tersedia untuk Jawa, Sunda, dan Bali.
+- **Terjemahan**: kata penghormatan tidak dipakai untuk diri sendiri; akhiran milik, kata ulang, dan kata gaul ikut ditangani.
+
+### Data
+- Kamus Sunda, Jawa, Bali, Minang, dan Batak, slang, serta stopwords disusun sendiri dan berlisensi MIT (lihat `DATA_LICENSES.md`). Datanya masih draf dan belum ditinjau penutur asli.
+- Sumber kamus berupa tabel CSV di folder `kamus/`, dibangun dengan `python kamus/build_dict.py`.
+- Daftar kata dasar Indonesia (`kata_dasar.txt`) untuk analisis morfologi.
+
+### Perbaikan
+- `normalize()` tidak lagi mengganti kata yang juga bermakna dalam bahasa Indonesia, misalnya "bali" dan "padang".
+- `analyze()` menemukan kata dasar yang benar untuk kata seperti "membeli" dan "berjalan".
 
 ---
 
@@ -110,14 +130,14 @@ Jika Anda menggunakan Saka-NLP dalam penelitian atau aplikasi Anda, silakan sita
 @software{saka_nlp_2026_21418577,
   author       = {Fathulloh, Muhammad Ikhwan},
   title        = {{Saka-NLP: Indonesian Language Processing with Prompting and Agentic AI Support}},
-  month        = jul,
+  month        = dec,
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {0.3.0},
+  version      = {0.4.0},
   doi          = {10.5281/zenodo.21418577},
   url          = {https://doi.org/10.5281/zenodo.21418577}
 }
 ```
 
 ### APA
-Fathulloh, M. I. (2026). *Saka-NLP: Indonesian Language Processing with Prompting and Agentic AI Support* (Version 0.3.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21418577
+Fathulloh, M. I. (2026). *Saka-NLP: Indonesian Language Processing with Prompting and Agentic AI Support* (Version 0.4.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21418577

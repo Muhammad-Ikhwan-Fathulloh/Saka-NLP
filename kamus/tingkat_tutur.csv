@@ -1,0 +1,618 @@
+bahasa,indonesia,halus,netral,kasar,diri
+jawa,saya/aku,kula,kula,aku,
+jawa,kamu/anda,panjenengan,sampeyan,kowe,
+jawa,dia/ia,piyambakipun,dheweke,dheweke,
+jawa,makan/memakan,dhahar,nedha,mangan,nedha
+jawa,makanan,dhaharan,tetedhan,panganan,tetedhan
+jawa,minum/meminum,ngunjuk,ngombe,ngombe,ngombe
+jawa,tidur,sare,tilem,turu,tilem
+jawa,bangun,wungu,tangi,tangi,tangi
+jawa,mandi,siram,adus,adus,adus
+jawa,rumah,dalem,griya,omah,griya
+jawa,lihat/melihat,mirsani,ningali,ndeleng,ningali
+jawa,dengar/mendengar,midhanget,mireng,krungu,mireng
+jawa,pergi/berangkat,tindak,kesah,lunga,kesah
+jawa,datang/tiba,rawuh,dhateng,teka,dhateng
+jawa,pulang,kondur,wangsul,mulih,wangsul
+jawa,berjalan,tindak,mlampah,mlaku,mlampah
+jawa,duduk,lenggah,linggih,lungguh,linggih
+jawa,berdiri,jumeneng,ngadeg,ngadeg,ngadeg
+jawa,bicara/berbicara/berkata,ngendika,criyos,ngomong,matur
+jawa,tanya/bertanya/menanyakan,ndangu,taken,takon,nyuwun pirsa
+jawa,beli/membeli,mundhut,tumbas,tuku,tumbas
+jawa,jual/menjual,sade,sade,adol,
+jawa,ambil/mengambil,mundhut,mendhet,njupuk,mendhet
+jawa,bawa/membawa,ngasta,mbekta,nggawa,mbekta
+jawa,beri/memberi,maringi,nyukani,menehi,nyaosi
+jawa,minta/meminta,nyuwun,nyuwun,njaluk,
+jawa,buat/membuat,damel,damel,nggawe,
+jawa,pakai/memakai,ngagem,ngangge,nganggo,ngangge
+jawa,baca/membaca,maos,maos,maca,
+jawa,tulis/menulis,nyerat,nyerat,nulis,
+jawa,kerja/bekerja,ngasta,nyambut damel,nyambut gawe,nyambut damel
+jawa,tahu/mengetahui,pirsa,ngertos,ngerti,ngertos
+jawa,ingat,enget,enget,eling,
+jawa,lupa,kesupen,supe,lali,supe
+jawa,suka,remen,remen,seneng,
+jawa,marah,duka,nesu,nesu,nesu
+jawa,menangis,muwun,nangis,nangis,nangis
+jawa,tertawa/ketawa,gumujeng,gumujeng,ngguyu,
+jawa,sakit,gerah,sakit,lara,sakit
+jawa,mati,seda,pejah,mati,pejah
+jawa,hidup,gesang,gesang,urip,
+jawa,mau/ingin,kersa,purun,gelem,purun
+jawa,bisa/mampu,saged,saged,bisa,
+jawa,harus/wajib,kedah,kedah,kudu,
+jawa,ya/iya,inggih,inggih,iya,
+jawa,tidak,mboten,mboten,ora,
+jawa,bukan,sanes,sanes,dudu,
+jawa,jangan,sampun,ampun,aja,
+jawa,sudah/telah,sampun,sampun,wis,
+jawa,belum,dereng,dereng,durung,
+jawa,akan,badhe,badhe,arep,
+jawa,sedang,saweg,saweg,lagi,
+jawa,masih,taksih,taksih,isih,
+jawa,apa,menapa,menapa,apa,
+jawa,siapa,sinten,sinten,sapa,
+jawa,kapan,kala menapa,kapan,kapan,
+jawa,mana,pundi,pundi,endi,
+jawa,di mana,wonten pundi,teng pundi,ing endi,
+jawa,bagaimana,kados pundi,pripun,piye,
+jawa,mengapa/kenapa,kenging menapa,kenging napa,ngapa,
+jawa,berapa,pinten,pinten,pira,
+jawa,ini,punika,niki,iki,
+jawa,itu,punika,niku,kuwi,
+jawa,di,wonten ing,teng,ing,
+jawa,ke,dhateng,teng,menyang,
+jawa,dari,saking,saking,saka,
+jawa,dengan,kaliyan,kalih,karo,
+jawa,untuk/bagi,kangge,kangge,kanggo,
+jawa,karena/sebab,amargi,amargi,amarga,
+jawa,yang,ingkang,sing,sing,
+jawa,seperti,kados,kados,kaya,
+jawa,juga,ugi,nggih,uga,
+jawa,saja,kemawon,mawon,wae,
+jawa,semua/seluruh,sedaya,sedanten,kabeh,
+jawa,banyak,kathah,kathah,akeh,
+jawa,sedikit,sekedhik,sekedhik,sithik,
+jawa,sangat/sekali,sanget,sanget,banget,
+jawa,besar,ageng,ageng,gedhe,
+jawa,kecil,alit,alit,cilik,
+jawa,baru,enggal,enggal,anyar,
+jawa,lama,dangu,dangu,suwe,
+jawa,tua,sepuh,sepuh,tuwa,
+jawa,muda,nem,nem,enom,
+jawa,bagus/baik,sae,sae,apik,
+jawa,jauh,tebih,tebih,adoh,
+jawa,dekat,celak,celak,cedhak,
+jawa,mahal,awis,awis,larang,
+jawa,murah,mirah,mirah,murah,
+jawa,panas,benter,benter,panas,
+jawa,dingin,asrep,asrep,adhem,
+jawa,merah,abrit,abrit,abang,
+jawa,putih,pethak,pethak,putih,
+jawa,hitam,cemeng,cemeng,ireng,
+jawa,nasi,sekul,sekul,sega,
+jawa,air,toya,toya,banyu,
+jawa,garam,sarem,sarem,uyah,
+jawa,jalan,margi,margi,dalan,
+jawa,pasar,peken,peken,pasar,
+jawa,sawah,sabin,sabin,sawah,
+jawa,desa/kampung,dhusun,dhusun,desa,
+jawa,hari,dinten,dinten,dina,
+jawa,malam,dalu,dalu,bengi,
+jawa,pagi,enjing,enjing,esuk,
+jawa,siang,siyang,siyang,awan,
+jawa,besok,benjing,benjing,sesuk,
+jawa,kemarin,wingi,wingi,wingi,
+jawa,sekarang,samenika,sakniki,saiki,
+jawa,nanti,mangke,mengke,mengko,
+jawa,orang/manusia,tiyang,tiyang,wong,
+jawa,anak,putra,lare,bocah,anak
+jawa,laki-laki,kakung,jaler,lanang,
+jawa,perempuan/wanita,putri,estri,wadon,
+jawa,ayah/bapak,rama,bapak,bapak,
+jawa,ibu,ibu,ibu,mbok,
+jawa,adik,rayi,adhi,adhi,adhi
+jawa,kakak,raka,kangmas,kakang,kakang
+jawa,cucu,wayah,putu,putu,putu
+jawa,suami/istri,garwa,semah,bojo,semah
+jawa,nama,asma,nami,jeneng,nami
+jawa,umur/usia,yuswa,umur,umur,umur
+jawa,uang,arta,yatra,dhuwit,
+jawa,harga,regi,regi,rega,
+jawa,badan/tubuh,salira,badan,awak,badan
+jawa,kepala,mustaka,sirah,endhas,sirah
+jawa,rambut,rikma,rambut,rambut,rambut
+jawa,mata,paningal,mripat,mata,mripat
+jawa,telinga/kuping,talingan,kuping,kuping,kuping
+jawa,hidung,grana,irung,irung,irung
+jawa,mulut,tutuk,cangkem,cangkem,cangkem
+jawa,gigi,waja,untu,untu,untu
+jawa,tangan,asta,tangan,tangan,tangan
+jawa,kaki,ampeyan,suku,sikil,suku
+jawa,perut,padharan,weteng,weteng,weteng
+jawa,baju/pakaian,ageman,rasukan,klambi,rasukan
+jawa,surat,serat,serat,layang,
+jawa,satu,setunggal,setunggal,siji,
+jawa,dua,kalih,kalih,loro,
+jawa,tiga,tiga,tiga,telu,
+jawa,empat,sekawan,sekawan,papat,
+jawa,lima,gangsal,gangsal,lima,
+jawa,sepuluh,sedasa,sedasa,sepuluh,
+jawa,terima kasih,matur nuwun,matur nuwun,suwun,
+jawa,maaf,nyuwun pangapunten,ngapunten,ngapura,
+sunda,saya/aku,abdi,kuring,aing,
+sunda,kamu/anda,anjeun,anjeun,maneh,
+sunda,dia/ia,anjeunna,manehna,manehna,
+sunda,kalian,aranjeun,maraneh,maraneh,
+sunda,mereka,aranjeunna,maranehna,maranehna,
+sunda,makan/memakan,tuang,dahar,nyatu,neda
+sunda,minum/meminum,ngaleueut,nginum,nginum,
+sunda,tidur,kulem,sare,molor,mondok
+sunda,bangun,gugah,hudang,hudang,hudang
+sunda,mandi,siram,mandi,mandi,mandi
+sunda,rumah,bumi,imah,imah,rorompok
+sunda,lihat/melihat,ningal,ningali,nenjo,ningali
+sunda,dengar/mendengar,ngadangu,ngadenge,ngadenge,
+sunda,pergi/berangkat,angkat,indit,indit,mios
+sunda,datang/tiba,sumping,datang,datang,dongkap
+sunda,pulang,mulih,balik,balik,wangsul
+sunda,berjalan,mapah,leumpang,leumpang,
+sunda,duduk,linggih,diuk,diuk,diuk
+sunda,masuk,lebet,asup,asup,
+sunda,bicara/berbicara/berkata,nyarios,nyarita,ngomong,
+sunda,tanya/bertanya/menanyakan,naros,nanya,nanya,tumaros
+sunda,jawab/menjawab,ngawaler,ngajawab,ngajawab,
+sunda,baca/membaca,maos,maca,maca,maca
+sunda,tulis/menulis,nyerat,nulis,nulis,
+sunda,beli/membeli,ngagaleuh,meuli,meuli,meser
+sunda,jual/menjual,ngical,ngajual,ngajual,
+sunda,bawa/membawa,nyandak,mawa,mawa,
+sunda,ambil/mengambil,nyandak,nyokot,nyokot,
+sunda,beri/memberi,masihan,mere,mere,nyanggakeun
+sunda,minta/meminta,nyuhunkeun,menta,menta,
+sunda,terima/menerima,nampi,narima,narima,
+sunda,buat/membuat,ngadamel,nyieun,nyieun,
+sunda,pakai/memakai,nganggo,make,make,
+sunda,kerja/bekerja,didamel,digawe,digawe,
+sunda,bantu/membantu/menolong,ngabantosan,mantuan,mantuan,
+sunda,tunggu/menunggu,ngantosan,nungguan,nungguan,
+sunda,cari/mencari,milarian,neangan,neangan,
+sunda,temu/bertemu,patepang,papanggih,papanggih,
+sunda,tahu/mengetahui,uninga,nyaho,nyaho,terang
+sunda,ingat,emut,inget,inget,
+sunda,lupa,hilap,poho,poho,
+sunda,mau/ingin,palay,hayang,hayang,hoyong
+sunda,bisa/mampu,tiasa,bisa,bisa,
+sunda,harus/wajib,kedah,kudu,kudu,
+sunda,suka,resep,resep,resep,
+sunda,marah,bendu,ambek,ambek,ambek
+sunda,menangis,nangis,ceurik,ceurik,ceurik
+sunda,tertawa/ketawa,gumujeng,seuri,seuri,seuri
+sunda,sakit,teu damang,gering,gering,udur
+sunda,sehat/sembuh,damang,cageur,cageur,
+sunda,mati,pupus,maot,paeh,
+sunda,ya/iya,muhun,enya,heueuh,
+sunda,tidak,henteu,teu,teu,
+sunda,bukan,sanes,lain,lain,
+sunda,jangan,ulah,ulah,ulah,
+sunda,sudah/telah,parantos,geus,geus,
+sunda,belum,teu acan,acan,can,
+sunda,akan,bade,bakal,arek,
+sunda,sedang,nuju,keur,keur,
+sunda,masih,masih,masih,masih,
+sunda,berapa,sabaraha,sabaraha,sabaraha,
+sunda,mengapa/kenapa,ku naon,naha,naha,
+sunda,dari,ti,ti,ti,
+sunda,dan,sareng,jeung,jeung,
+sunda,dengan,sareng,jeung,jeung,
+sunda,atau,atanapi,atawa,atawa,
+sunda,untuk/bagi,kanggo,keur,keur,
+sunda,karena/sebab,margi,lantaran,lantaran,
+sunda,kalau/jika/bila,upami,lamun,mun,
+sunda,juga,oge,oge,oge,
+sunda,semua/seluruh,sadayana,sakabeh,kabeh,
+sunda,banyak,seueur,loba,loba,
+sunda,sedikit,sakedik,saeutik,saeutik,
+sunda,besar,ageung,gede,gede,
+sunda,kecil,alit,leutik,leutik,
+sunda,baru,enggal,anyar,anyar,
+sunda,lama,lami,lila,lila,
+sunda,tua,sepuh,kolot,kolot,
+sunda,bagus/baik,sae,alus,alus,
+sunda,jelek/buruk,awon,goreng,goreng,
+sunda,jauh,tebih,jauh,jauh,
+sunda,dekat,caket,deukeut,deukeut,
+sunda,cepat,enggal,gancang,gancang,
+sunda,mahal,awis,mahal,mahal,
+sunda,murah,mirah,murah,murah,
+sunda,lain,sanes,sejen,sejen,
+sunda,nasi,sangu,sangu,sangu,
+sunda,air,cai,cai,cai,
+sunda,hari,dinten,poe,poe,
+sunda,malam,wengi,peuting,peuting,
+sunda,pagi,enjing,isuk,isuk,
+sunda,siang,siang,beurang,beurang,
+sunda,sore,sonten,sore,sore,
+sunda,besok,enjing,isukan,isukan,
+sunda,nanti,engke,engke,engke,
+sunda,tadi,tadi,tadi,bieu,
+sunda,orang/manusia,jalmi,jalma,jelema,
+sunda,anak,putra,anak,budak,anak
+sunda,laki-laki,pameget,lalaki,lalaki,
+sunda,perempuan/wanita,istri,awewe,awewe,
+sunda,suami,caroge,salaki,salaki,salaki
+sunda,istri,garwa,pamajikan,pamajikan,bojo
+sunda,ibu,ibu,indung,indung,
+sunda,adik,rai,adi,adi,adi
+sunda,kakak,raka,lanceuk,lanceuk,lanceuk
+sunda,cucu,putu,incu,incu,incu
+sunda,teman/kawan/sahabat,rerencangan,babaturan,batur,
+sunda,nama,jenengan,ngaran,ngaran,nami
+sunda,umur/usia,yuswa,umur,umur,umur
+sunda,uang,artos,duit,duit,
+sunda,harga,pangaos,harga,harga,
+sunda,badan/tubuh,salira,awak,awak,awak
+sunda,kepala,mastaka,sirah,hulu,sirah
+sunda,wajah/muka,raray,beungeut,beungeut,beungeut
+sunda,mata,soca,panon,panon,panon
+sunda,telinga/kuping,cepil,ceuli,ceuli,ceuli
+sunda,hidung,pangambung,irung,irung,irung
+sunda,mulut,baham,sungut,sungut,sungut
+sunda,gigi,waos,huntu,huntu,huntu
+sunda,tangan,panangan,leungeun,leungeun,leungeun
+sunda,kaki,sampean,suku,suku,suku
+sunda,perut,patuangan,beuteung,beuteung,beuteung
+sunda,obat,landong,ubar,ubar,
+sunda,surat,serat,surat,surat,
+sunda,baju/pakaian,anggoan,baju,baju,
+sunda,terima kasih,hatur nuhun,nuhun,nuhun,
+sunda,maaf,hapunten,punten,hampura,
+bali,saya/aku,titiang,tiang,icang,
+bali,kamu/anda,ragane,ragane,cai,
+bali,dia/ia,ipun,ia,ia,
+bali,makan/memakan,ngajeng,madaar,ngamah,nunas
+bali,minum/meminum,nginem,nginem,nginem,
+bali,tidur,sirep,pules,pules,
+bali,bangun,metangi,bangun,bangun,
+bali,mandi,masiram,manjus,kayeh,
+bali,lihat/melihat,nyingakin,ningalin,nlektek,
+bali,pergi/berangkat,lunga,luas,luas,
+bali,datang/tiba,rauh,teka,teka,
+bali,pulang,budal,mulih,mulih,
+bali,berjalan,mamargi,majalan,majalan,
+bali,duduk,malinggih,negak,negak,
+bali,bicara/berbicara/berkata,mabaos,ngomong,ngomong,matur
+bali,beli/membeli,numbas,meli,meli,
+bali,bawa/membawa,makta,ngaba,ngaba,
+bali,ambil/mengambil,ngambil,nyemak,nyemak,
+bali,kerja/bekerja,makarya,magae,magae,
+bali,tahu/mengetahui,uning,nawang,nawang,
+bali,bisa/mampu,prasida,nyidang,nyidang,
+bali,mau/ingin,kayun,dot,dot,dot
+bali,sakit,sungkan,sakit,gelem,sakit
+bali,mati,seda,mati,bangka,padem
+bali,ya/iya,inggih,ae,ae,
+bali,tidak,nenten,tusing,sing,
+bali,bukan,boya,boya,boya,
+bali,jangan,sampunang,eda,eda,
+bali,sudah/telah,sampun,suba,suba,
+bali,belum,durung,konden,konden,
+bali,akan,pacang,lakar,lakar,
+bali,masih,kantun,enu,enu,
+bali,apa,napi,apa,apa,
+bali,siapa,sira,nyen,nyen,
+bali,mana,encen,encen,encen,
+bali,di mana,ring dija,dija,dija,
+bali,bagaimana,sapunapi,kenken,kenken,
+bali,mengapa/kenapa,napi mawinan,ngudiang,ngudiang,
+bali,berapa,akuda,kuda,kuda,
+bali,ini,puniki,ene,ene,
+bali,itu,punika,ento,ento,
+bali,di,ring,di,di,
+bali,dari,saking,uli,uli,
+bali,dan,miwah,lan,lan,
+bali,dengan,sareng,ajak,ajak,
+bali,untuk/bagi,anggen,anggon,anggon,
+bali,karena/sebab,santukan,krana,krana,
+bali,kalau/jika/bila,yening,yen,yen,
+bali,juga,taler,masi,masi,
+bali,semua/seluruh,sami,makejang,makejang,
+bali,banyak,akeh,liu,liu,
+bali,sedikit,akidik,bedik,bedik,
+bali,sangat/sekali,pisan,gati,gati,
+bali,besar,ageng,gede,gede,
+bali,kecil,alit,cenik,cenik,
+bali,bagus/baik,becik,luung,luung,
+bali,rumah,jero,umah,umah,umah
+bali,nasi,ajengan,nasi,nasi,
+bali,air,toya,yeh,yeh,
+bali,jalan,margi,jalan,jalan,
+bali,hari,rahina,dina,dina,
+bali,malam,wengi,peteng,peteng,
+bali,besok,benjang,buin mani,buin mani,
+bali,kemarin,ibi,ibi,ibi,
+bali,sekarang,mangkin,jani,jani,
+bali,nanti,malih jebos,nyanan,nyanan,
+bali,orang/manusia,jadma,jlema,jlema,
+bali,anak,oka,pianak,pianak,pianak
+bali,laki-laki,lanang,muani,muani,
+bali,perempuan/wanita,istri,luh,luh,
+bali,ayah/bapak,aji,bapa,nanang,
+bali,ibu,biang,meme,meme,
+bali,adik,rai,adi,adi,
+bali,nama,parab,adan,adan,wastan
+bali,uang,jinah,pipis,pipis,
+bali,terima kasih,matur suksma,suksma,suksma,
+bali,maaf,ampura,ampura,ampura,
+jawa,punya/mempunyai/memiliki,kagungan,gadhah,duwe,gadhah
+jawa,ada,wonten,wonten,ana,
+jawa,beliau,panjenenganipun,piyambakipun,dheweke,
+jawa,apakah,menapa,napa,apa,
+jawa,silakan,mangga,mangga,mangga,
+jawa,ayo/mari,mangga,ayo,ayo,
+jawa,tolong,nyuwun tulung,tulung,tulung,
+jawa,permisi,nuwun sewu,nuwun sewu,permisi,
+jawa,sebentar,sekedhap,sekedhap,sedhela,
+jawa,selesai,rampung,rampung,rampung,
+jawa,jadi/menjadi,dados,dados,dadi,
+jawa,lain,sanes,sanes,liya,
+jawa,sama,sami,sami,padha,
+jawa,lebih,langkung,langkung,luwih,
+jawa,kurang,kirang,kirang,kurang,
+jawa,sampai/hingga,ngantos,ngantos,nganti,
+jawa,sering/kerap,asring,asring,kerep,
+jawa,cepat,enggal,enggal,cepet,
+jawa,tiba-tiba,dumadakan,dumadakan,ujug-ujug,
+jawa,dibeli,dipunpundhut,ditumbas,dituku,dipuntumbas
+jawa,dimakan,dipundhahar,ditedha,dipangan,dipuntedha
+jawa,diambil,dipunpundhut,dipendhet,dijupuk,dipunpendhet
+jawa,dibawa,dipunasta,dibekta,digawa,dipunbekta
+jawa,ditulis,dipunserat,diserat,ditulis,
+jawa,dibaca,dipunwaos,diwaos,diwaca,
+jawa,dibuat,dipundamel,didamel,digawe,
+jawa,dijual,dipunsade,disade,didol,
+jawa,diberi,dipunparingi,disukani,diwenehi,
+jawa,dilihat,dipunpirsani,dideleng,dideleng,
+jawa,dipakai,dipunagem,diangge,dianggo,dipunangge
+sunda,punya/mempunyai/memiliki,kagungan,boga,boga,gaduh
+sunda,ada,aya,aya,aya,
+sunda,beliau,anjeunna,anjeunna,manehna,
+sunda,apakah,naha,naha,naha,
+sunda,silakan,mangga,mangga,pek,
+sunda,ayo/mari,mangga,hayu,hayu,
+sunda,tolong,punten,tulung,tulungan,
+sunda,sebentar,sakedap,sakeudeung,sakeudeung,
+sunda,selesai,rengse,beres,beres,
+sunda,jadi/menjadi,janten,jadi,jadi,
+sunda,sama,sami,sarua,sarua,
+sunda,lebih,langkung,leuwih,leuwih,
+sunda,sampai/hingga,dugi,nepi,nepi,
+sunda,sering/kerap,sering,mindeng,mindeng,
+sunda,seperti,sapertos,saperti,jiga,
+sunda,sekarang,ayeuna,ayeuna,ayeuna,
+sunda,mungkin,panginten,meureun,meureun,
+sunda,dibeli,digaleuh,dibeuli,dibeuli,dipeser
+sunda,dimakan,dituang,didahar,dihakan,diteda
+sunda,diambil,dicandak,dicokot,dicokot,
+sunda,dibawa,dicandak,dibawa,dibawa,
+sunda,ditulis,diserat,ditulis,ditulis,
+sunda,dibaca,diaos,dibaca,dibaca,dibaca
+sunda,dibuat,didamel,dijieun,dijieun,
+sunda,dijual,diical,dijual,dijual,
+sunda,diberi,dipasihan,dibere,dibere,
+sunda,diminta,disuhunkeun,dipenta,dipenta,
+sunda,dilihat,ditingal,ditingali,ditenjo,
+sunda,dipakai,dianggo,dipake,dipake,
+bali,punya/mempunyai/memiliki,maduwe,ngelah,ngelah,
+bali,ada,wenten,ada,ada,
+bali,beliau,ida,ida,ia,
+bali,apakah,napi,apa,apa,
+bali,silakan,durus,durus,nah,
+bali,ayo/mari,ngiring,jalan,jalan,
+bali,sebentar,ajebos,ajebos,ajebos,
+jawa,dan,saha,lan,lan,
+jawa,hari ini,dinten punika,dinten niki,dina iki,
+jawa,apa kabar,kados pundi kabaripun,pripun kabare,piye kabare,
+jawa,lalu/kemudian,lajeng,lajeng,banjur,
+jawa,sebelum,saderengipun,sakdurunge,sadurunge,
+jawa,sesudah/setelah,sasampunipun,sakwise,sawise,
+jawa,semoga,mugi-mugi,mugi-mugi,muga-muga,
+jawa,tidak tahu,mboten pirsa,mboten ngertos,ora ngerti,mboten ngertos
+jawa,tidak mau,mboten kersa,mboten purun,emoh,mboten purun
+jawa,tidak bisa,mboten saged,mboten saged,ora bisa,
+jawa,tidak apa-apa,mboten menapa-menapa,mboten napa-napa,ora apa-apa,
+jawa,tidak ada,mboten wonten,mboten wonten,ora ana,
+jawa,sendiri,piyambak,piyambak,dhewe,
+jawa,teman/kawan/sahabat,rencang,rencang,kanca,
+jawa,orang tua,tiyang sepuh,tiyang sepuh,wong tuwa,
+jawa,anak kecil,lare alit,lare alit,bocah cilik,
+jawa,dua puluh,kalih dasa,kalih dasa,rong puluh,
+jawa,tiga puluh,tigang dasa,tigang dasa,telung puluh,
+jawa,empat puluh,sekawan dasa,sekawan dasa,patang puluh,
+jawa,dua ratus,kalih atus,kalih atus,rong atus,
+jawa,lagi,malih,malih,maneh,
+jawa,sebentar lagi,sekedhap malih,sekedhap malih,sedhela maneh,
+jawa,sama-sama,sami-sami,sami-sami,padha-padha,
+jawa,mau ke mana,badhe tindak pundi,ajeng teng pundi,arep menyang endi,
+jawa,dari mana,saking pundi,saking pundi,saka endi,
+jawa,siapa namamu,sinten asma panjenengan,sinten nami sampeyan,sapa jenengmu,
+jawa,sampai jumpa,ngantos pinanggih malih,ngantos kepanggih malih,nganti ketemu maneh,
+jawa,bersama,sesarengan,sesarengan,bebarengan,
+jawa,anjing,segawon,segawon,asu,
+jawa,kuda,kapal,kapal,jaran,
+jawa,kerbau,maesa,maesa,kebo,
+jawa,sapi,lembu,lembu,sapi,
+jawa,ayam,ayam,ayam,pitik,
+jawa,ikan,ulam,ulam,iwak,
+jawa,telur,tigan,tigan,endhog,
+jawa,beras,wos,wos,beras,
+jawa,api,latu,latu,geni,
+jawa,batu,sela,sela,watu,
+jawa,kayu,kajeng,kajeng,kayu,
+jawa,tanah,siti,siti,lemah,
+jawa,daun,ron,ron,godhong,
+jawa,bunga,sekar,sekar,kembang,
+jawa,gunung,redi,redi,gunung,
+jawa,sungai,lepen,lepen,kali,
+jawa,hutan,wana,wana,alas,
+jawa,hujan,jawah,jawah,udan,
+jawa,tahun,warsa,taun,taun,
+jawa,rusak,risak,risak,rusak,
+jawa,buka/membuka,mbikak,mbikak,mbukak,
+jawa,cari/mencari,madosi,madosi,nggoleki,
+jawa,kirim/mengirim,ngintun,ngintun,ngirim,
+jawa,tunggu/menunggu,ngrantos,ngentosi,ngenteni,
+jawa,cerita/bercerita,cariyos,cariyos,crita,
+jawa,ganti/mengganti,nggantos,nggantos,ngganti,
+jawa,naik,minggah,minggah,munggah,
+jawa,turun,mandhap,mandhap,mudhun,
+jawa,masuk,mlebet,mlebet,mlebu,
+jawa,keluar,medal,medal,metu,
+jawa,ikut/mengikuti,ndherek,ndherek,melu,
+jawa,bantu/membantu,mbiyantu,mbiyantu,ngrewangi,
+jawa,pikir/berpikir,menggalih,mikir,mikir,mikir
+jawa,percaya,pitados,pitados,percaya,
+jawa,berani,wantun,wantun,wani,
+jawa,sulit/susah,ewed,ewed,angel,
+jawa,mudah/gampang,gampil,gampil,gampang,
+jawa,dalam,lebet,lebet,jero,
+jawa,luar,njawi,njawi,njaba,
+jawa,atas,nginggil,nginggil,dhuwur,
+jawa,bawah,ngandhap,ngandhap,ngisor,
+jawa,depan,ngajeng,ngajeng,ngarep,
+jawa,belakang,wingking,wingking,mburi,
+jawa,tinggi,inggil,inggil,dhuwur,
+jawa,lebar/luas,wiyar,wiyar,amba,
+jawa,kuat,kiyat,kiyat,kuwat,
+jawa,benar/betul,leres,leres,bener,
+jawa,salah,lepat,lepat,salah,
+jawa,malu,lingsem,lingsem,isin,
+jawa,takut,ajrih,ajrih,wedi,
+jawa,senang/gembira,bingah,bingah,seneng,
+jawa,kenyang,tuwuk,wareg,wareg,
+jawa,capek/lelah,sayah,sayah,kesel,
+jawa,obat,jampi,jampi,obat,
+jawa,mimpi,supena,ngimpi,ngimpi,ngimpi
+jawa,panggil/memanggil,nimbali,ngundang,nyeluk,ngaturi
+jawa,tinggal,lenggah,manggen,manggon,manggen
+jawa,temu/bertemu,pinanggih,kepanggih,ketemu,
+jawa,dapat/mendapat,pikantuk,angsal,entuk,
+jawa,boleh,kepareng,angsal,oleh,
+jawa,kalau/jika/bila,menawi,nek,yen,
+jawa,atau,utawi,utawi,utawa,
+jawa,supaya/agar,supados,supados,supaya,
+jawa,hanya/cuma,namung,namung,mung,
+jawa,kembali,wangsul,wangsul,bali,
+jawa,mulai,wiwit,miwiti,miwiti,
+jawa,belajar,sinau,sinau,sinau,
+jawa,hamil,ngandhut,mbobot,meteng,ngandhut
+jawa,menikah/kawin/nikah,krama,nikah,rabi,nikah
+jawa,lahir,miyos,lair,lair,lair
+jawa,mohon,nyuwun,nyuwun,njaluk,
+jawa,malaikat,malaekat,malaekat,malaekat,
+jawa,tamu,tamu,tamu,dhayoh,
+jawa,silakan masuk,mangga mlebet,mangga mlebet,ayo mlebu,
+jawa,silakan duduk,mangga lenggah,mangga linggih,ayo lungguh,
+sunda,hari ini,dinten ieu,poe ieu,poe ieu,
+sunda,apa kabar,kumaha damang,kumaha cageur,kumaha beja,
+sunda,lalu/kemudian,teras,terus,terus,
+sunda,sebelum,sateuacan,samemeh,samemeh,
+sunda,sesudah/setelah,saparantos,sanggeus,sanggeus,
+sunda,semoga,mugia,muga-muga,muga-muga,
+sunda,tidak tahu,teu uninga,teu nyaho,teu nyaho,teu terang
+sunda,tidak mau,alim,embung,embung,
+sunda,tidak bisa,teu tiasa,teu bisa,teu bisa,
+sunda,tidak apa-apa,teu sawios,teu nanaon,teu nanaon,
+sunda,tidak ada,teu aya,euweuh,euweuh,
+sunda,sendiri,nyalira,sorangan,sorangan,
+sunda,orang tua,sepuh,kolot,kolot,
+sunda,anak kecil,murangkalih,budak leutik,budak leutik,
+sunda,sebentar lagi,sakedap deui,sakeudeung deui,sakeudeung deui,
+sunda,sama-sama,sami-sami,sarua-sarua,sarua,
+sunda,mau ke mana,bade angkat ka mana,arek indit ka mana,rek ka mana,
+sunda,dari mana,ti mana,ti mana,ti mana,
+sunda,siapa namamu,saha jenengan anjeun,saha ngaran anjeun,saha ngaran maneh,
+sunda,bersama,sasarengan,babarengan,babarengan,
+sunda,naik,naek,naek,naek,
+sunda,turun,lungsur,turun,turun,
+sunda,keluar,kaluar,kaluar,kaluar,
+sunda,ikut/mengikuti,ngiring,milu,milu,
+sunda,pikir/berpikir,ngamanah,mikir,mikir,mikir
+sunda,sulit/susah,sesah,hese,hese,
+sunda,mudah/gampang,gampil,gampang,gampang,
+sunda,salah,lepat,salah,salah,
+sunda,benar/betul,leres,bener,bener,
+sunda,malu,isin,era,era,
+sunda,takut,sieun,sieun,sieun,
+sunda,senang/gembira,bingah,bungah,atoh,
+sunda,lapar,lapar,lapar,lapar,
+sunda,tinggal,linggih,matuh,cicing,matuh
+sunda,boleh,kenging,meunang,meunang,
+sunda,dapat/mendapat,kenging,meunang,meunang,
+sunda,kirim/mengirim,ngintun,ngirim,ngirim,
+sunda,panggil/memanggil,nyaur,ngageroan,ngageroan,
+sunda,mulai,ngawitan,mimiti,mimiti,
+sunda,supaya/agar,supados,supaya,ngarah,
+sunda,yang,anu,anu,nu,
+sunda,atas,luhur,luhur,luhur,
+sunda,depan,payun,hareup,hareup,
+sunda,belakang,pengker,tukang,tukang,
+sunda,tinggi,luhur,luhur,jangkung,
+sunda,pendek,pondok,pondok,pondok,
+sunda,rusak,awon,ruksak,ruksak,
+sunda,pekerjaan,padamelan,pagawean,gawe,
+sunda,mohon,mugi,menta,menta,
+sunda,kemarin,kamari,kamari,kamari,
+sunda,dahulu/dulu,kapungkur,baheula,baheula,
+sunda,umum,umum,umum,umum,
+sunda,hamil,kakandungan,reuneuh,reuneuh,
+sunda,menikah/kawin/nikah,nikah,kawin,kawin,
+sunda,lahir,babar,lahir,lahir,lahir
+sunda,silakan masuk,mangga lebet,mangga asup,pek asup,
+sunda,silakan duduk,mangga linggih,mangga diuk,pek diuk,
+sunda,makanan,tuangeun,kadaharan,hakaneun,kadaharan
+bali,lalu/kemudian,raris,lantas,lantas,
+bali,tidak tahu,nenten uning,tusing nawang,sing nawang,
+bali,tidak mau,nenten kayun,tusing nyak,sing nyak,
+bali,tidak bisa,nenten prasida,tusing nyidang,sing nyidang,
+bali,tidak ada,nenten wenten,tusing ada,sing ada,
+bali,dari mana,saking napi,uli dija,uli dija,
+bali,mau ke mana,jagi lunga kija,lakar luas kija,lakar kija,
+bali,apa kabar,sapunapi gatrane,kenken kabare,kenken kabare,
+bali,hari ini,rahina mangkin,dina jani,jani,
+bali,beri/memberi,ngaturin,ngemaang,maang,
+bali,minta/meminta,nunas,ngidih,ngidih,
+bali,baca/membaca,ngwacen,maca,maca,maca
+bali,tulis/menulis,nyurat,nulis,nulis,
+bali,tanya/bertanya/menanyakan,nakenang,matakon,matakon,
+bali,dengar/mendengar,mireng,ningeh,ningeh,
+bali,jual/menjual,ngadol,ngadep,ngadep,
+bali,tunggu/menunggu,ngantosang,nyantosang,ngantiang,
+bali,baru,anyar,mara,mara,
+bali,lama,suwe,makelo,makelo,
+bali,jauh,doh,joh,joh,
+bali,dekat,nampek,paek,paek,
+bali,ayam,ayam,siap,siap,
+bali,anjing,asu,cicing,kuluk,
+bali,ikan,ulam,be pasih,be,
+bali,telur,taluh,taluh,taluh,
+bali,api,geni,api,api,
+bali,tua,lingsir,tua,wayah,
+bali,teman/kawan/sahabat,suitra,timpal,timpal,
+bali,kepala,prabu,sirah,tendas,sirah
+bali,mata,panyingakan,mata,mata,mata
+bali,tangan,tangan,lima,lima,
+bali,kaki,cokor,batis,batis,batis
+bali,gigi,untu,gigi,gigi,gigi
+bali,istri/suami,rabi,kurenan,kurenan,kurenan
+bali,mohon,nunas,ngidih,ngidih,
+bali,anak kecil,alit-alit,anak cenik,cerik,
+bali,ingat,eling,inget,inget,
+bali,lupa,lali,engsap,engsap,
+bali,menikah/kawin/nikah,mawiwaha,nganten,makurenan,
+bali,takut,jejeh,takut,takut,
+bali,marah,duka,gedeg,pedih,gedeg
+bali,senang/gembira,liang,liang,liang,
+bali,tamu,tamiu,tamiu,tamiu,

@@ -1,36 +1,4309 @@
 {
   "_meta": {
-    "description": "Pasangan kata kunci bahasa halus (krama/alus) dan kasar (ngoko/kasar) untuk kata Indonesia yang sering muncul. Dipakai oleh dict_translate sebagai prioritas di atas kamus umum, karena kamus umum tidak selalu memberi tanda tingkat tutur.",
-    "keys": "halus = bahasa sopan/krama, netral = bahasa umum, kasar = bahasa ngoko/akrab. Entri yang tidak ada akan memakai hasil peringkat otomatis dari kamus (field keterangan).",
-    "status": "kurasi awal; perlu verifikasi penutur asli sebelum dipakai untuk konten resmi"
+    "sumber": "Disusun sendiri oleh proyek Saka-NLP (folder kamus/), tidak disalin dari kamus mana pun.",
+    "lisensi": "MIT",
+    "status": "draf; belum ditinjau penutur asli"
   },
   "jawa": {
-    "saya": {"halus": "kula", "netral": "kula", "kasar": "aku"},
-    "kamu": {"halus": "panjenengan", "netral": "sampeyan", "kasar": "kowe"},
-    "makan": {"halus": "dhahar", "netral": "neda", "kasar": "mangan"},
-    "makanan": {"halus": "dhaharan", "netral": "dhaharan", "kasar": "panganan"},
-    "tidur": {"halus": "tilem", "netral": "sare", "kasar": "turu"},
-    "rumah": {"halus": "dalem", "netral": "griya", "kasar": "omah"},
-    "melihat": {"halus": "mirsa", "netral": "mirsani", "kasar": "ndeleng"},
-    "pergi": {"halus": "tindak", "netral": "kesah", "kasar": "lunga"},
-    "datang": {"halus": "rawuh", "netral": "dhateng", "kasar": "teka"},
-    "bicara": {"halus": "ngendika", "netral": "criyos", "kasar": "ngomong"},
-    "minum": {"halus": "ngunjuk", "netral": "ngunjuk", "kasar": "ngombe"},
-    "nama": {"halus": "asma", "netral": "asma", "kasar": "jeneng"},
-    "mati": {"halus": "seda", "netral": "pejah", "kasar": "mati"},
-    "ya": {"halus": "inggih", "netral": "inggih", "kasar": "yo"},
-    "tidak": {"halus": "boten", "netral": "boten", "kasar": "ora"},
-    "apa": {"halus": "menapa", "netral": "menapa", "kasar": "apa"},
-    "terima kasih": {"halus": "matur nuwun", "netral": "matur nuwun", "kasar": "suwun"}
+    "saya": {
+      "halus": "kula",
+      "netral": "kula",
+      "kasar": "aku"
+    },
+    "aku": {
+      "halus": "kula",
+      "netral": "kula",
+      "kasar": "aku"
+    },
+    "kamu": {
+      "halus": "panjenengan",
+      "netral": "sampeyan",
+      "kasar": "kowe"
+    },
+    "anda": {
+      "halus": "panjenengan",
+      "netral": "sampeyan",
+      "kasar": "kowe"
+    },
+    "dia": {
+      "halus": "piyambakipun",
+      "netral": "dheweke",
+      "kasar": "dheweke"
+    },
+    "ia": {
+      "halus": "piyambakipun",
+      "netral": "dheweke",
+      "kasar": "dheweke"
+    },
+    "makan": {
+      "halus": "dhahar",
+      "netral": "nedha",
+      "kasar": "mangan",
+      "diri": "nedha"
+    },
+    "memakan": {
+      "halus": "dhahar",
+      "netral": "nedha",
+      "kasar": "mangan",
+      "diri": "nedha"
+    },
+    "makanan": {
+      "halus": "dhaharan",
+      "netral": "tetedhan",
+      "kasar": "panganan",
+      "diri": "tetedhan"
+    },
+    "minum": {
+      "halus": "ngunjuk",
+      "netral": "ngombe",
+      "kasar": "ngombe",
+      "diri": "ngombe"
+    },
+    "meminum": {
+      "halus": "ngunjuk",
+      "netral": "ngombe",
+      "kasar": "ngombe",
+      "diri": "ngombe"
+    },
+    "tidur": {
+      "halus": "sare",
+      "netral": "tilem",
+      "kasar": "turu",
+      "diri": "tilem"
+    },
+    "bangun": {
+      "halus": "wungu",
+      "netral": "tangi",
+      "kasar": "tangi",
+      "diri": "tangi"
+    },
+    "mandi": {
+      "halus": "siram",
+      "netral": "adus",
+      "kasar": "adus",
+      "diri": "adus"
+    },
+    "rumah": {
+      "halus": "dalem",
+      "netral": "griya",
+      "kasar": "omah",
+      "diri": "griya"
+    },
+    "lihat": {
+      "halus": "mirsani",
+      "netral": "ningali",
+      "kasar": "ndeleng",
+      "diri": "ningali"
+    },
+    "melihat": {
+      "halus": "mirsani",
+      "netral": "ningali",
+      "kasar": "ndeleng",
+      "diri": "ningali"
+    },
+    "dengar": {
+      "halus": "midhanget",
+      "netral": "mireng",
+      "kasar": "krungu",
+      "diri": "mireng"
+    },
+    "mendengar": {
+      "halus": "midhanget",
+      "netral": "mireng",
+      "kasar": "krungu",
+      "diri": "mireng"
+    },
+    "pergi": {
+      "halus": "tindak",
+      "netral": "kesah",
+      "kasar": "lunga",
+      "diri": "kesah"
+    },
+    "berangkat": {
+      "halus": "tindak",
+      "netral": "kesah",
+      "kasar": "lunga",
+      "diri": "kesah"
+    },
+    "datang": {
+      "halus": "rawuh",
+      "netral": "dhateng",
+      "kasar": "teka",
+      "diri": "dhateng"
+    },
+    "tiba": {
+      "halus": "rawuh",
+      "netral": "dhateng",
+      "kasar": "teka",
+      "diri": "dhateng"
+    },
+    "pulang": {
+      "halus": "kondur",
+      "netral": "wangsul",
+      "kasar": "mulih",
+      "diri": "wangsul"
+    },
+    "berjalan": {
+      "halus": "tindak",
+      "netral": "mlampah",
+      "kasar": "mlaku",
+      "diri": "mlampah"
+    },
+    "duduk": {
+      "halus": "lenggah",
+      "netral": "linggih",
+      "kasar": "lungguh",
+      "diri": "linggih"
+    },
+    "berdiri": {
+      "halus": "jumeneng",
+      "netral": "ngadeg",
+      "kasar": "ngadeg",
+      "diri": "ngadeg"
+    },
+    "bicara": {
+      "halus": "ngendika",
+      "netral": "criyos",
+      "kasar": "ngomong",
+      "diri": "matur"
+    },
+    "berbicara": {
+      "halus": "ngendika",
+      "netral": "criyos",
+      "kasar": "ngomong",
+      "diri": "matur"
+    },
+    "berkata": {
+      "halus": "ngendika",
+      "netral": "criyos",
+      "kasar": "ngomong",
+      "diri": "matur"
+    },
+    "tanya": {
+      "halus": "ndangu",
+      "netral": "taken",
+      "kasar": "takon",
+      "diri": "nyuwun pirsa"
+    },
+    "bertanya": {
+      "halus": "ndangu",
+      "netral": "taken",
+      "kasar": "takon",
+      "diri": "nyuwun pirsa"
+    },
+    "menanyakan": {
+      "halus": "ndangu",
+      "netral": "taken",
+      "kasar": "takon",
+      "diri": "nyuwun pirsa"
+    },
+    "beli": {
+      "halus": "mundhut",
+      "netral": "tumbas",
+      "kasar": "tuku",
+      "diri": "tumbas"
+    },
+    "membeli": {
+      "halus": "mundhut",
+      "netral": "tumbas",
+      "kasar": "tuku",
+      "diri": "tumbas"
+    },
+    "jual": {
+      "halus": "sade",
+      "netral": "sade",
+      "kasar": "adol"
+    },
+    "menjual": {
+      "halus": "sade",
+      "netral": "sade",
+      "kasar": "adol"
+    },
+    "ambil": {
+      "halus": "mundhut",
+      "netral": "mendhet",
+      "kasar": "njupuk",
+      "diri": "mendhet"
+    },
+    "mengambil": {
+      "halus": "mundhut",
+      "netral": "mendhet",
+      "kasar": "njupuk",
+      "diri": "mendhet"
+    },
+    "bawa": {
+      "halus": "ngasta",
+      "netral": "mbekta",
+      "kasar": "nggawa",
+      "diri": "mbekta"
+    },
+    "membawa": {
+      "halus": "ngasta",
+      "netral": "mbekta",
+      "kasar": "nggawa",
+      "diri": "mbekta"
+    },
+    "beri": {
+      "halus": "maringi",
+      "netral": "nyukani",
+      "kasar": "menehi",
+      "diri": "nyaosi"
+    },
+    "memberi": {
+      "halus": "maringi",
+      "netral": "nyukani",
+      "kasar": "menehi",
+      "diri": "nyaosi"
+    },
+    "minta": {
+      "halus": "nyuwun",
+      "netral": "nyuwun",
+      "kasar": "njaluk"
+    },
+    "meminta": {
+      "halus": "nyuwun",
+      "netral": "nyuwun",
+      "kasar": "njaluk"
+    },
+    "buat": {
+      "halus": "damel",
+      "netral": "damel",
+      "kasar": "nggawe"
+    },
+    "membuat": {
+      "halus": "damel",
+      "netral": "damel",
+      "kasar": "nggawe"
+    },
+    "pakai": {
+      "halus": "ngagem",
+      "netral": "ngangge",
+      "kasar": "nganggo",
+      "diri": "ngangge"
+    },
+    "memakai": {
+      "halus": "ngagem",
+      "netral": "ngangge",
+      "kasar": "nganggo",
+      "diri": "ngangge"
+    },
+    "baca": {
+      "halus": "maos",
+      "netral": "maos",
+      "kasar": "maca"
+    },
+    "membaca": {
+      "halus": "maos",
+      "netral": "maos",
+      "kasar": "maca"
+    },
+    "tulis": {
+      "halus": "nyerat",
+      "netral": "nyerat",
+      "kasar": "nulis"
+    },
+    "menulis": {
+      "halus": "nyerat",
+      "netral": "nyerat",
+      "kasar": "nulis"
+    },
+    "kerja": {
+      "halus": "ngasta",
+      "netral": "nyambut damel",
+      "kasar": "nyambut gawe",
+      "diri": "nyambut damel"
+    },
+    "bekerja": {
+      "halus": "ngasta",
+      "netral": "nyambut damel",
+      "kasar": "nyambut gawe",
+      "diri": "nyambut damel"
+    },
+    "tahu": {
+      "halus": "pirsa",
+      "netral": "ngertos",
+      "kasar": "ngerti",
+      "diri": "ngertos"
+    },
+    "mengetahui": {
+      "halus": "pirsa",
+      "netral": "ngertos",
+      "kasar": "ngerti",
+      "diri": "ngertos"
+    },
+    "ingat": {
+      "halus": "enget",
+      "netral": "enget",
+      "kasar": "eling"
+    },
+    "lupa": {
+      "halus": "kesupen",
+      "netral": "supe",
+      "kasar": "lali",
+      "diri": "supe"
+    },
+    "suka": {
+      "halus": "remen",
+      "netral": "remen",
+      "kasar": "seneng"
+    },
+    "marah": {
+      "halus": "duka",
+      "netral": "nesu",
+      "kasar": "nesu",
+      "diri": "nesu"
+    },
+    "menangis": {
+      "halus": "muwun",
+      "netral": "nangis",
+      "kasar": "nangis",
+      "diri": "nangis"
+    },
+    "tertawa": {
+      "halus": "gumujeng",
+      "netral": "gumujeng",
+      "kasar": "ngguyu"
+    },
+    "ketawa": {
+      "halus": "gumujeng",
+      "netral": "gumujeng",
+      "kasar": "ngguyu"
+    },
+    "sakit": {
+      "halus": "gerah",
+      "netral": "sakit",
+      "kasar": "lara",
+      "diri": "sakit"
+    },
+    "mati": {
+      "halus": "seda",
+      "netral": "pejah",
+      "kasar": "mati",
+      "diri": "pejah"
+    },
+    "hidup": {
+      "halus": "gesang",
+      "netral": "gesang",
+      "kasar": "urip"
+    },
+    "mau": {
+      "halus": "kersa",
+      "netral": "purun",
+      "kasar": "gelem",
+      "diri": "purun"
+    },
+    "ingin": {
+      "halus": "kersa",
+      "netral": "purun",
+      "kasar": "gelem",
+      "diri": "purun"
+    },
+    "bisa": {
+      "halus": "saged",
+      "netral": "saged",
+      "kasar": "bisa"
+    },
+    "mampu": {
+      "halus": "saged",
+      "netral": "saged",
+      "kasar": "bisa"
+    },
+    "harus": {
+      "halus": "kedah",
+      "netral": "kedah",
+      "kasar": "kudu"
+    },
+    "wajib": {
+      "halus": "kedah",
+      "netral": "kedah",
+      "kasar": "kudu"
+    },
+    "ya": {
+      "halus": "inggih",
+      "netral": "inggih",
+      "kasar": "iya"
+    },
+    "iya": {
+      "halus": "inggih",
+      "netral": "inggih",
+      "kasar": "iya"
+    },
+    "tidak": {
+      "halus": "mboten",
+      "netral": "mboten",
+      "kasar": "ora"
+    },
+    "bukan": {
+      "halus": "sanes",
+      "netral": "sanes",
+      "kasar": "dudu"
+    },
+    "jangan": {
+      "halus": "sampun",
+      "netral": "ampun",
+      "kasar": "aja"
+    },
+    "sudah": {
+      "halus": "sampun",
+      "netral": "sampun",
+      "kasar": "wis"
+    },
+    "telah": {
+      "halus": "sampun",
+      "netral": "sampun",
+      "kasar": "wis"
+    },
+    "belum": {
+      "halus": "dereng",
+      "netral": "dereng",
+      "kasar": "durung"
+    },
+    "akan": {
+      "halus": "badhe",
+      "netral": "badhe",
+      "kasar": "arep"
+    },
+    "sedang": {
+      "halus": "saweg",
+      "netral": "saweg",
+      "kasar": "lagi"
+    },
+    "masih": {
+      "halus": "taksih",
+      "netral": "taksih",
+      "kasar": "isih"
+    },
+    "apa": {
+      "halus": "menapa",
+      "netral": "menapa",
+      "kasar": "apa"
+    },
+    "siapa": {
+      "halus": "sinten",
+      "netral": "sinten",
+      "kasar": "sapa"
+    },
+    "kapan": {
+      "halus": "kala menapa",
+      "netral": "kapan",
+      "kasar": "kapan"
+    },
+    "mana": {
+      "halus": "pundi",
+      "netral": "pundi",
+      "kasar": "endi"
+    },
+    "di mana": {
+      "halus": "wonten pundi",
+      "netral": "teng pundi",
+      "kasar": "ing endi"
+    },
+    "bagaimana": {
+      "halus": "kados pundi",
+      "netral": "pripun",
+      "kasar": "piye"
+    },
+    "mengapa": {
+      "halus": "kenging menapa",
+      "netral": "kenging napa",
+      "kasar": "ngapa"
+    },
+    "kenapa": {
+      "halus": "kenging menapa",
+      "netral": "kenging napa",
+      "kasar": "ngapa"
+    },
+    "berapa": {
+      "halus": "pinten",
+      "netral": "pinten",
+      "kasar": "pira"
+    },
+    "ini": {
+      "halus": "punika",
+      "netral": "niki",
+      "kasar": "iki"
+    },
+    "itu": {
+      "halus": "punika",
+      "netral": "niku",
+      "kasar": "kuwi"
+    },
+    "di": {
+      "halus": "wonten ing",
+      "netral": "teng",
+      "kasar": "ing"
+    },
+    "ke": {
+      "halus": "dhateng",
+      "netral": "teng",
+      "kasar": "menyang"
+    },
+    "dari": {
+      "halus": "saking",
+      "netral": "saking",
+      "kasar": "saka"
+    },
+    "dengan": {
+      "halus": "kaliyan",
+      "netral": "kalih",
+      "kasar": "karo"
+    },
+    "untuk": {
+      "halus": "kangge",
+      "netral": "kangge",
+      "kasar": "kanggo"
+    },
+    "bagi": {
+      "halus": "kangge",
+      "netral": "kangge",
+      "kasar": "kanggo"
+    },
+    "karena": {
+      "halus": "amargi",
+      "netral": "amargi",
+      "kasar": "amarga"
+    },
+    "sebab": {
+      "halus": "amargi",
+      "netral": "amargi",
+      "kasar": "amarga"
+    },
+    "yang": {
+      "halus": "ingkang",
+      "netral": "sing",
+      "kasar": "sing"
+    },
+    "seperti": {
+      "halus": "kados",
+      "netral": "kados",
+      "kasar": "kaya"
+    },
+    "juga": {
+      "halus": "ugi",
+      "netral": "nggih",
+      "kasar": "uga"
+    },
+    "saja": {
+      "halus": "kemawon",
+      "netral": "mawon",
+      "kasar": "wae"
+    },
+    "semua": {
+      "halus": "sedaya",
+      "netral": "sedanten",
+      "kasar": "kabeh"
+    },
+    "seluruh": {
+      "halus": "sedaya",
+      "netral": "sedanten",
+      "kasar": "kabeh"
+    },
+    "banyak": {
+      "halus": "kathah",
+      "netral": "kathah",
+      "kasar": "akeh"
+    },
+    "sedikit": {
+      "halus": "sekedhik",
+      "netral": "sekedhik",
+      "kasar": "sithik"
+    },
+    "sangat": {
+      "halus": "sanget",
+      "netral": "sanget",
+      "kasar": "banget"
+    },
+    "sekali": {
+      "halus": "sanget",
+      "netral": "sanget",
+      "kasar": "banget"
+    },
+    "besar": {
+      "halus": "ageng",
+      "netral": "ageng",
+      "kasar": "gedhe"
+    },
+    "kecil": {
+      "halus": "alit",
+      "netral": "alit",
+      "kasar": "cilik"
+    },
+    "baru": {
+      "halus": "enggal",
+      "netral": "enggal",
+      "kasar": "anyar"
+    },
+    "lama": {
+      "halus": "dangu",
+      "netral": "dangu",
+      "kasar": "suwe"
+    },
+    "tua": {
+      "halus": "sepuh",
+      "netral": "sepuh",
+      "kasar": "tuwa"
+    },
+    "muda": {
+      "halus": "nem",
+      "netral": "nem",
+      "kasar": "enom"
+    },
+    "bagus": {
+      "halus": "sae",
+      "netral": "sae",
+      "kasar": "apik"
+    },
+    "baik": {
+      "halus": "sae",
+      "netral": "sae",
+      "kasar": "apik"
+    },
+    "jauh": {
+      "halus": "tebih",
+      "netral": "tebih",
+      "kasar": "adoh"
+    },
+    "dekat": {
+      "halus": "celak",
+      "netral": "celak",
+      "kasar": "cedhak"
+    },
+    "mahal": {
+      "halus": "awis",
+      "netral": "awis",
+      "kasar": "larang"
+    },
+    "murah": {
+      "halus": "mirah",
+      "netral": "mirah",
+      "kasar": "murah"
+    },
+    "panas": {
+      "halus": "benter",
+      "netral": "benter",
+      "kasar": "panas"
+    },
+    "dingin": {
+      "halus": "asrep",
+      "netral": "asrep",
+      "kasar": "adhem"
+    },
+    "merah": {
+      "halus": "abrit",
+      "netral": "abrit",
+      "kasar": "abang"
+    },
+    "putih": {
+      "halus": "pethak",
+      "netral": "pethak",
+      "kasar": "putih"
+    },
+    "hitam": {
+      "halus": "cemeng",
+      "netral": "cemeng",
+      "kasar": "ireng"
+    },
+    "nasi": {
+      "halus": "sekul",
+      "netral": "sekul",
+      "kasar": "sega"
+    },
+    "air": {
+      "halus": "toya",
+      "netral": "toya",
+      "kasar": "banyu"
+    },
+    "garam": {
+      "halus": "sarem",
+      "netral": "sarem",
+      "kasar": "uyah"
+    },
+    "jalan": {
+      "halus": "margi",
+      "netral": "margi",
+      "kasar": "dalan"
+    },
+    "pasar": {
+      "halus": "peken",
+      "netral": "peken",
+      "kasar": "pasar"
+    },
+    "sawah": {
+      "halus": "sabin",
+      "netral": "sabin",
+      "kasar": "sawah"
+    },
+    "desa": {
+      "halus": "dhusun",
+      "netral": "dhusun",
+      "kasar": "desa"
+    },
+    "kampung": {
+      "halus": "dhusun",
+      "netral": "dhusun",
+      "kasar": "desa"
+    },
+    "hari": {
+      "halus": "dinten",
+      "netral": "dinten",
+      "kasar": "dina"
+    },
+    "malam": {
+      "halus": "dalu",
+      "netral": "dalu",
+      "kasar": "bengi"
+    },
+    "pagi": {
+      "halus": "enjing",
+      "netral": "enjing",
+      "kasar": "esuk"
+    },
+    "siang": {
+      "halus": "siyang",
+      "netral": "siyang",
+      "kasar": "awan"
+    },
+    "besok": {
+      "halus": "benjing",
+      "netral": "benjing",
+      "kasar": "sesuk"
+    },
+    "kemarin": {
+      "halus": "wingi",
+      "netral": "wingi",
+      "kasar": "wingi"
+    },
+    "sekarang": {
+      "halus": "samenika",
+      "netral": "sakniki",
+      "kasar": "saiki"
+    },
+    "nanti": {
+      "halus": "mangke",
+      "netral": "mengke",
+      "kasar": "mengko"
+    },
+    "orang": {
+      "halus": "tiyang",
+      "netral": "tiyang",
+      "kasar": "wong"
+    },
+    "manusia": {
+      "halus": "tiyang",
+      "netral": "tiyang",
+      "kasar": "wong"
+    },
+    "anak": {
+      "halus": "putra",
+      "netral": "lare",
+      "kasar": "bocah",
+      "diri": "anak"
+    },
+    "laki-laki": {
+      "halus": "kakung",
+      "netral": "jaler",
+      "kasar": "lanang"
+    },
+    "perempuan": {
+      "halus": "putri",
+      "netral": "estri",
+      "kasar": "wadon"
+    },
+    "wanita": {
+      "halus": "putri",
+      "netral": "estri",
+      "kasar": "wadon"
+    },
+    "ayah": {
+      "halus": "rama",
+      "netral": "bapak",
+      "kasar": "bapak"
+    },
+    "bapak": {
+      "halus": "rama",
+      "netral": "bapak",
+      "kasar": "bapak"
+    },
+    "ibu": {
+      "halus": "ibu",
+      "netral": "ibu",
+      "kasar": "mbok"
+    },
+    "adik": {
+      "halus": "rayi",
+      "netral": "adhi",
+      "kasar": "adhi",
+      "diri": "adhi"
+    },
+    "kakak": {
+      "halus": "raka",
+      "netral": "kangmas",
+      "kasar": "kakang",
+      "diri": "kakang"
+    },
+    "cucu": {
+      "halus": "wayah",
+      "netral": "putu",
+      "kasar": "putu",
+      "diri": "putu"
+    },
+    "suami": {
+      "halus": "garwa",
+      "netral": "semah",
+      "kasar": "bojo",
+      "diri": "semah"
+    },
+    "istri": {
+      "halus": "garwa",
+      "netral": "semah",
+      "kasar": "bojo",
+      "diri": "semah"
+    },
+    "nama": {
+      "halus": "asma",
+      "netral": "nami",
+      "kasar": "jeneng",
+      "diri": "nami"
+    },
+    "umur": {
+      "halus": "yuswa",
+      "netral": "umur",
+      "kasar": "umur",
+      "diri": "umur"
+    },
+    "usia": {
+      "halus": "yuswa",
+      "netral": "umur",
+      "kasar": "umur",
+      "diri": "umur"
+    },
+    "uang": {
+      "halus": "arta",
+      "netral": "yatra",
+      "kasar": "dhuwit"
+    },
+    "harga": {
+      "halus": "regi",
+      "netral": "regi",
+      "kasar": "rega"
+    },
+    "badan": {
+      "halus": "salira",
+      "netral": "badan",
+      "kasar": "awak",
+      "diri": "badan"
+    },
+    "tubuh": {
+      "halus": "salira",
+      "netral": "badan",
+      "kasar": "awak",
+      "diri": "badan"
+    },
+    "kepala": {
+      "halus": "mustaka",
+      "netral": "sirah",
+      "kasar": "endhas",
+      "diri": "sirah"
+    },
+    "rambut": {
+      "halus": "rikma",
+      "netral": "rambut",
+      "kasar": "rambut",
+      "diri": "rambut"
+    },
+    "mata": {
+      "halus": "paningal",
+      "netral": "mripat",
+      "kasar": "mata",
+      "diri": "mripat"
+    },
+    "telinga": {
+      "halus": "talingan",
+      "netral": "kuping",
+      "kasar": "kuping",
+      "diri": "kuping"
+    },
+    "kuping": {
+      "halus": "talingan",
+      "netral": "kuping",
+      "kasar": "kuping",
+      "diri": "kuping"
+    },
+    "hidung": {
+      "halus": "grana",
+      "netral": "irung",
+      "kasar": "irung",
+      "diri": "irung"
+    },
+    "mulut": {
+      "halus": "tutuk",
+      "netral": "cangkem",
+      "kasar": "cangkem",
+      "diri": "cangkem"
+    },
+    "gigi": {
+      "halus": "waja",
+      "netral": "untu",
+      "kasar": "untu",
+      "diri": "untu"
+    },
+    "tangan": {
+      "halus": "asta",
+      "netral": "tangan",
+      "kasar": "tangan",
+      "diri": "tangan"
+    },
+    "kaki": {
+      "halus": "ampeyan",
+      "netral": "suku",
+      "kasar": "sikil",
+      "diri": "suku"
+    },
+    "perut": {
+      "halus": "padharan",
+      "netral": "weteng",
+      "kasar": "weteng",
+      "diri": "weteng"
+    },
+    "baju": {
+      "halus": "ageman",
+      "netral": "rasukan",
+      "kasar": "klambi",
+      "diri": "rasukan"
+    },
+    "pakaian": {
+      "halus": "ageman",
+      "netral": "rasukan",
+      "kasar": "klambi",
+      "diri": "rasukan"
+    },
+    "surat": {
+      "halus": "serat",
+      "netral": "serat",
+      "kasar": "layang"
+    },
+    "satu": {
+      "halus": "setunggal",
+      "netral": "setunggal",
+      "kasar": "siji"
+    },
+    "dua": {
+      "halus": "kalih",
+      "netral": "kalih",
+      "kasar": "loro"
+    },
+    "tiga": {
+      "halus": "tiga",
+      "netral": "tiga",
+      "kasar": "telu"
+    },
+    "empat": {
+      "halus": "sekawan",
+      "netral": "sekawan",
+      "kasar": "papat"
+    },
+    "lima": {
+      "halus": "gangsal",
+      "netral": "gangsal",
+      "kasar": "lima"
+    },
+    "sepuluh": {
+      "halus": "sedasa",
+      "netral": "sedasa",
+      "kasar": "sepuluh"
+    },
+    "terima kasih": {
+      "halus": "matur nuwun",
+      "netral": "matur nuwun",
+      "kasar": "suwun"
+    },
+    "maaf": {
+      "halus": "nyuwun pangapunten",
+      "netral": "ngapunten",
+      "kasar": "ngapura"
+    },
+    "punya": {
+      "halus": "kagungan",
+      "netral": "gadhah",
+      "kasar": "duwe",
+      "diri": "gadhah"
+    },
+    "mempunyai": {
+      "halus": "kagungan",
+      "netral": "gadhah",
+      "kasar": "duwe",
+      "diri": "gadhah"
+    },
+    "memiliki": {
+      "halus": "kagungan",
+      "netral": "gadhah",
+      "kasar": "duwe",
+      "diri": "gadhah"
+    },
+    "ada": {
+      "halus": "wonten",
+      "netral": "wonten",
+      "kasar": "ana"
+    },
+    "beliau": {
+      "halus": "panjenenganipun",
+      "netral": "piyambakipun",
+      "kasar": "dheweke"
+    },
+    "apakah": {
+      "halus": "menapa",
+      "netral": "napa",
+      "kasar": "apa"
+    },
+    "silakan": {
+      "halus": "mangga",
+      "netral": "mangga",
+      "kasar": "mangga"
+    },
+    "ayo": {
+      "halus": "mangga",
+      "netral": "ayo",
+      "kasar": "ayo"
+    },
+    "mari": {
+      "halus": "mangga",
+      "netral": "ayo",
+      "kasar": "ayo"
+    },
+    "tolong": {
+      "halus": "nyuwun tulung",
+      "netral": "tulung",
+      "kasar": "tulung"
+    },
+    "permisi": {
+      "halus": "nuwun sewu",
+      "netral": "nuwun sewu",
+      "kasar": "permisi"
+    },
+    "sebentar": {
+      "halus": "sekedhap",
+      "netral": "sekedhap",
+      "kasar": "sedhela"
+    },
+    "selesai": {
+      "halus": "rampung",
+      "netral": "rampung",
+      "kasar": "rampung"
+    },
+    "jadi": {
+      "halus": "dados",
+      "netral": "dados",
+      "kasar": "dadi"
+    },
+    "menjadi": {
+      "halus": "dados",
+      "netral": "dados",
+      "kasar": "dadi"
+    },
+    "lain": {
+      "halus": "sanes",
+      "netral": "sanes",
+      "kasar": "liya"
+    },
+    "sama": {
+      "halus": "sami",
+      "netral": "sami",
+      "kasar": "padha"
+    },
+    "lebih": {
+      "halus": "langkung",
+      "netral": "langkung",
+      "kasar": "luwih"
+    },
+    "kurang": {
+      "halus": "kirang",
+      "netral": "kirang",
+      "kasar": "kurang"
+    },
+    "sampai": {
+      "halus": "ngantos",
+      "netral": "ngantos",
+      "kasar": "nganti"
+    },
+    "hingga": {
+      "halus": "ngantos",
+      "netral": "ngantos",
+      "kasar": "nganti"
+    },
+    "sering": {
+      "halus": "asring",
+      "netral": "asring",
+      "kasar": "kerep"
+    },
+    "kerap": {
+      "halus": "asring",
+      "netral": "asring",
+      "kasar": "kerep"
+    },
+    "cepat": {
+      "halus": "enggal",
+      "netral": "enggal",
+      "kasar": "cepet"
+    },
+    "tiba-tiba": {
+      "halus": "dumadakan",
+      "netral": "dumadakan",
+      "kasar": "ujug-ujug"
+    },
+    "dibeli": {
+      "halus": "dipunpundhut",
+      "netral": "ditumbas",
+      "kasar": "dituku",
+      "diri": "dipuntumbas"
+    },
+    "dimakan": {
+      "halus": "dipundhahar",
+      "netral": "ditedha",
+      "kasar": "dipangan",
+      "diri": "dipuntedha"
+    },
+    "diambil": {
+      "halus": "dipunpundhut",
+      "netral": "dipendhet",
+      "kasar": "dijupuk",
+      "diri": "dipunpendhet"
+    },
+    "dibawa": {
+      "halus": "dipunasta",
+      "netral": "dibekta",
+      "kasar": "digawa",
+      "diri": "dipunbekta"
+    },
+    "ditulis": {
+      "halus": "dipunserat",
+      "netral": "diserat",
+      "kasar": "ditulis"
+    },
+    "dibaca": {
+      "halus": "dipunwaos",
+      "netral": "diwaos",
+      "kasar": "diwaca"
+    },
+    "dibuat": {
+      "halus": "dipundamel",
+      "netral": "didamel",
+      "kasar": "digawe"
+    },
+    "dijual": {
+      "halus": "dipunsade",
+      "netral": "disade",
+      "kasar": "didol"
+    },
+    "diberi": {
+      "halus": "dipunparingi",
+      "netral": "disukani",
+      "kasar": "diwenehi"
+    },
+    "dilihat": {
+      "halus": "dipunpirsani",
+      "netral": "dideleng",
+      "kasar": "dideleng"
+    },
+    "dipakai": {
+      "halus": "dipunagem",
+      "netral": "diangge",
+      "kasar": "dianggo",
+      "diri": "dipunangge"
+    },
+    "dan": {
+      "halus": "saha",
+      "netral": "lan",
+      "kasar": "lan"
+    },
+    "hari ini": {
+      "halus": "dinten punika",
+      "netral": "dinten niki",
+      "kasar": "dina iki"
+    },
+    "apa kabar": {
+      "halus": "kados pundi kabaripun",
+      "netral": "pripun kabare",
+      "kasar": "piye kabare"
+    },
+    "lalu": {
+      "halus": "lajeng",
+      "netral": "lajeng",
+      "kasar": "banjur"
+    },
+    "kemudian": {
+      "halus": "lajeng",
+      "netral": "lajeng",
+      "kasar": "banjur"
+    },
+    "sebelum": {
+      "halus": "saderengipun",
+      "netral": "sakdurunge",
+      "kasar": "sadurunge"
+    },
+    "sesudah": {
+      "halus": "sasampunipun",
+      "netral": "sakwise",
+      "kasar": "sawise"
+    },
+    "setelah": {
+      "halus": "sasampunipun",
+      "netral": "sakwise",
+      "kasar": "sawise"
+    },
+    "semoga": {
+      "halus": "mugi-mugi",
+      "netral": "mugi-mugi",
+      "kasar": "muga-muga"
+    },
+    "tidak tahu": {
+      "halus": "mboten pirsa",
+      "netral": "mboten ngertos",
+      "kasar": "ora ngerti",
+      "diri": "mboten ngertos"
+    },
+    "tidak mau": {
+      "halus": "mboten kersa",
+      "netral": "mboten purun",
+      "kasar": "emoh",
+      "diri": "mboten purun"
+    },
+    "tidak bisa": {
+      "halus": "mboten saged",
+      "netral": "mboten saged",
+      "kasar": "ora bisa"
+    },
+    "tidak apa-apa": {
+      "halus": "mboten menapa-menapa",
+      "netral": "mboten napa-napa",
+      "kasar": "ora apa-apa"
+    },
+    "tidak ada": {
+      "halus": "mboten wonten",
+      "netral": "mboten wonten",
+      "kasar": "ora ana"
+    },
+    "sendiri": {
+      "halus": "piyambak",
+      "netral": "piyambak",
+      "kasar": "dhewe"
+    },
+    "teman": {
+      "halus": "rencang",
+      "netral": "rencang",
+      "kasar": "kanca"
+    },
+    "kawan": {
+      "halus": "rencang",
+      "netral": "rencang",
+      "kasar": "kanca"
+    },
+    "sahabat": {
+      "halus": "rencang",
+      "netral": "rencang",
+      "kasar": "kanca"
+    },
+    "orang tua": {
+      "halus": "tiyang sepuh",
+      "netral": "tiyang sepuh",
+      "kasar": "wong tuwa"
+    },
+    "anak kecil": {
+      "halus": "lare alit",
+      "netral": "lare alit",
+      "kasar": "bocah cilik"
+    },
+    "dua puluh": {
+      "halus": "kalih dasa",
+      "netral": "kalih dasa",
+      "kasar": "rong puluh"
+    },
+    "tiga puluh": {
+      "halus": "tigang dasa",
+      "netral": "tigang dasa",
+      "kasar": "telung puluh"
+    },
+    "empat puluh": {
+      "halus": "sekawan dasa",
+      "netral": "sekawan dasa",
+      "kasar": "patang puluh"
+    },
+    "dua ratus": {
+      "halus": "kalih atus",
+      "netral": "kalih atus",
+      "kasar": "rong atus"
+    },
+    "lagi": {
+      "halus": "malih",
+      "netral": "malih",
+      "kasar": "maneh"
+    },
+    "sebentar lagi": {
+      "halus": "sekedhap malih",
+      "netral": "sekedhap malih",
+      "kasar": "sedhela maneh"
+    },
+    "sama-sama": {
+      "halus": "sami-sami",
+      "netral": "sami-sami",
+      "kasar": "padha-padha"
+    },
+    "mau ke mana": {
+      "halus": "badhe tindak pundi",
+      "netral": "ajeng teng pundi",
+      "kasar": "arep menyang endi"
+    },
+    "dari mana": {
+      "halus": "saking pundi",
+      "netral": "saking pundi",
+      "kasar": "saka endi"
+    },
+    "siapa namamu": {
+      "halus": "sinten asma panjenengan",
+      "netral": "sinten nami sampeyan",
+      "kasar": "sapa jenengmu"
+    },
+    "sampai jumpa": {
+      "halus": "ngantos pinanggih malih",
+      "netral": "ngantos kepanggih malih",
+      "kasar": "nganti ketemu maneh"
+    },
+    "bersama": {
+      "halus": "sesarengan",
+      "netral": "sesarengan",
+      "kasar": "bebarengan"
+    },
+    "anjing": {
+      "halus": "segawon",
+      "netral": "segawon",
+      "kasar": "asu"
+    },
+    "kuda": {
+      "halus": "kapal",
+      "netral": "kapal",
+      "kasar": "jaran"
+    },
+    "kerbau": {
+      "halus": "maesa",
+      "netral": "maesa",
+      "kasar": "kebo"
+    },
+    "sapi": {
+      "halus": "lembu",
+      "netral": "lembu",
+      "kasar": "sapi"
+    },
+    "ayam": {
+      "halus": "ayam",
+      "netral": "ayam",
+      "kasar": "pitik"
+    },
+    "ikan": {
+      "halus": "ulam",
+      "netral": "ulam",
+      "kasar": "iwak"
+    },
+    "telur": {
+      "halus": "tigan",
+      "netral": "tigan",
+      "kasar": "endhog"
+    },
+    "beras": {
+      "halus": "wos",
+      "netral": "wos",
+      "kasar": "beras"
+    },
+    "api": {
+      "halus": "latu",
+      "netral": "latu",
+      "kasar": "geni"
+    },
+    "batu": {
+      "halus": "sela",
+      "netral": "sela",
+      "kasar": "watu"
+    },
+    "kayu": {
+      "halus": "kajeng",
+      "netral": "kajeng",
+      "kasar": "kayu"
+    },
+    "tanah": {
+      "halus": "siti",
+      "netral": "siti",
+      "kasar": "lemah"
+    },
+    "daun": {
+      "halus": "ron",
+      "netral": "ron",
+      "kasar": "godhong"
+    },
+    "bunga": {
+      "halus": "sekar",
+      "netral": "sekar",
+      "kasar": "kembang"
+    },
+    "gunung": {
+      "halus": "redi",
+      "netral": "redi",
+      "kasar": "gunung"
+    },
+    "sungai": {
+      "halus": "lepen",
+      "netral": "lepen",
+      "kasar": "kali"
+    },
+    "hutan": {
+      "halus": "wana",
+      "netral": "wana",
+      "kasar": "alas"
+    },
+    "hujan": {
+      "halus": "jawah",
+      "netral": "jawah",
+      "kasar": "udan"
+    },
+    "tahun": {
+      "halus": "warsa",
+      "netral": "taun",
+      "kasar": "taun"
+    },
+    "rusak": {
+      "halus": "risak",
+      "netral": "risak",
+      "kasar": "rusak"
+    },
+    "buka": {
+      "halus": "mbikak",
+      "netral": "mbikak",
+      "kasar": "mbukak"
+    },
+    "membuka": {
+      "halus": "mbikak",
+      "netral": "mbikak",
+      "kasar": "mbukak"
+    },
+    "cari": {
+      "halus": "madosi",
+      "netral": "madosi",
+      "kasar": "nggoleki"
+    },
+    "mencari": {
+      "halus": "madosi",
+      "netral": "madosi",
+      "kasar": "nggoleki"
+    },
+    "kirim": {
+      "halus": "ngintun",
+      "netral": "ngintun",
+      "kasar": "ngirim"
+    },
+    "mengirim": {
+      "halus": "ngintun",
+      "netral": "ngintun",
+      "kasar": "ngirim"
+    },
+    "tunggu": {
+      "halus": "ngrantos",
+      "netral": "ngentosi",
+      "kasar": "ngenteni"
+    },
+    "menunggu": {
+      "halus": "ngrantos",
+      "netral": "ngentosi",
+      "kasar": "ngenteni"
+    },
+    "cerita": {
+      "halus": "cariyos",
+      "netral": "cariyos",
+      "kasar": "crita"
+    },
+    "bercerita": {
+      "halus": "cariyos",
+      "netral": "cariyos",
+      "kasar": "crita"
+    },
+    "ganti": {
+      "halus": "nggantos",
+      "netral": "nggantos",
+      "kasar": "ngganti"
+    },
+    "mengganti": {
+      "halus": "nggantos",
+      "netral": "nggantos",
+      "kasar": "ngganti"
+    },
+    "naik": {
+      "halus": "minggah",
+      "netral": "minggah",
+      "kasar": "munggah"
+    },
+    "turun": {
+      "halus": "mandhap",
+      "netral": "mandhap",
+      "kasar": "mudhun"
+    },
+    "masuk": {
+      "halus": "mlebet",
+      "netral": "mlebet",
+      "kasar": "mlebu"
+    },
+    "keluar": {
+      "halus": "medal",
+      "netral": "medal",
+      "kasar": "metu"
+    },
+    "ikut": {
+      "halus": "ndherek",
+      "netral": "ndherek",
+      "kasar": "melu"
+    },
+    "mengikuti": {
+      "halus": "ndherek",
+      "netral": "ndherek",
+      "kasar": "melu"
+    },
+    "bantu": {
+      "halus": "mbiyantu",
+      "netral": "mbiyantu",
+      "kasar": "ngrewangi"
+    },
+    "membantu": {
+      "halus": "mbiyantu",
+      "netral": "mbiyantu",
+      "kasar": "ngrewangi"
+    },
+    "pikir": {
+      "halus": "menggalih",
+      "netral": "mikir",
+      "kasar": "mikir",
+      "diri": "mikir"
+    },
+    "berpikir": {
+      "halus": "menggalih",
+      "netral": "mikir",
+      "kasar": "mikir",
+      "diri": "mikir"
+    },
+    "percaya": {
+      "halus": "pitados",
+      "netral": "pitados",
+      "kasar": "percaya"
+    },
+    "berani": {
+      "halus": "wantun",
+      "netral": "wantun",
+      "kasar": "wani"
+    },
+    "sulit": {
+      "halus": "ewed",
+      "netral": "ewed",
+      "kasar": "angel"
+    },
+    "susah": {
+      "halus": "ewed",
+      "netral": "ewed",
+      "kasar": "angel"
+    },
+    "mudah": {
+      "halus": "gampil",
+      "netral": "gampil",
+      "kasar": "gampang"
+    },
+    "gampang": {
+      "halus": "gampil",
+      "netral": "gampil",
+      "kasar": "gampang"
+    },
+    "dalam": {
+      "halus": "lebet",
+      "netral": "lebet",
+      "kasar": "jero"
+    },
+    "luar": {
+      "halus": "njawi",
+      "netral": "njawi",
+      "kasar": "njaba"
+    },
+    "atas": {
+      "halus": "nginggil",
+      "netral": "nginggil",
+      "kasar": "dhuwur"
+    },
+    "bawah": {
+      "halus": "ngandhap",
+      "netral": "ngandhap",
+      "kasar": "ngisor"
+    },
+    "depan": {
+      "halus": "ngajeng",
+      "netral": "ngajeng",
+      "kasar": "ngarep"
+    },
+    "belakang": {
+      "halus": "wingking",
+      "netral": "wingking",
+      "kasar": "mburi"
+    },
+    "tinggi": {
+      "halus": "inggil",
+      "netral": "inggil",
+      "kasar": "dhuwur"
+    },
+    "lebar": {
+      "halus": "wiyar",
+      "netral": "wiyar",
+      "kasar": "amba"
+    },
+    "luas": {
+      "halus": "wiyar",
+      "netral": "wiyar",
+      "kasar": "amba"
+    },
+    "kuat": {
+      "halus": "kiyat",
+      "netral": "kiyat",
+      "kasar": "kuwat"
+    },
+    "benar": {
+      "halus": "leres",
+      "netral": "leres",
+      "kasar": "bener"
+    },
+    "betul": {
+      "halus": "leres",
+      "netral": "leres",
+      "kasar": "bener"
+    },
+    "salah": {
+      "halus": "lepat",
+      "netral": "lepat",
+      "kasar": "salah"
+    },
+    "malu": {
+      "halus": "lingsem",
+      "netral": "lingsem",
+      "kasar": "isin"
+    },
+    "takut": {
+      "halus": "ajrih",
+      "netral": "ajrih",
+      "kasar": "wedi"
+    },
+    "senang": {
+      "halus": "bingah",
+      "netral": "bingah",
+      "kasar": "seneng"
+    },
+    "gembira": {
+      "halus": "bingah",
+      "netral": "bingah",
+      "kasar": "seneng"
+    },
+    "kenyang": {
+      "halus": "tuwuk",
+      "netral": "wareg",
+      "kasar": "wareg"
+    },
+    "capek": {
+      "halus": "sayah",
+      "netral": "sayah",
+      "kasar": "kesel"
+    },
+    "lelah": {
+      "halus": "sayah",
+      "netral": "sayah",
+      "kasar": "kesel"
+    },
+    "obat": {
+      "halus": "jampi",
+      "netral": "jampi",
+      "kasar": "obat"
+    },
+    "mimpi": {
+      "halus": "supena",
+      "netral": "ngimpi",
+      "kasar": "ngimpi",
+      "diri": "ngimpi"
+    },
+    "panggil": {
+      "halus": "nimbali",
+      "netral": "ngundang",
+      "kasar": "nyeluk",
+      "diri": "ngaturi"
+    },
+    "memanggil": {
+      "halus": "nimbali",
+      "netral": "ngundang",
+      "kasar": "nyeluk",
+      "diri": "ngaturi"
+    },
+    "tinggal": {
+      "halus": "lenggah",
+      "netral": "manggen",
+      "kasar": "manggon",
+      "diri": "manggen"
+    },
+    "temu": {
+      "halus": "pinanggih",
+      "netral": "kepanggih",
+      "kasar": "ketemu"
+    },
+    "bertemu": {
+      "halus": "pinanggih",
+      "netral": "kepanggih",
+      "kasar": "ketemu"
+    },
+    "dapat": {
+      "halus": "pikantuk",
+      "netral": "angsal",
+      "kasar": "entuk"
+    },
+    "mendapat": {
+      "halus": "pikantuk",
+      "netral": "angsal",
+      "kasar": "entuk"
+    },
+    "boleh": {
+      "halus": "kepareng",
+      "netral": "angsal",
+      "kasar": "oleh"
+    },
+    "kalau": {
+      "halus": "menawi",
+      "netral": "nek",
+      "kasar": "yen"
+    },
+    "jika": {
+      "halus": "menawi",
+      "netral": "nek",
+      "kasar": "yen"
+    },
+    "bila": {
+      "halus": "menawi",
+      "netral": "nek",
+      "kasar": "yen"
+    },
+    "atau": {
+      "halus": "utawi",
+      "netral": "utawi",
+      "kasar": "utawa"
+    },
+    "supaya": {
+      "halus": "supados",
+      "netral": "supados",
+      "kasar": "supaya"
+    },
+    "agar": {
+      "halus": "supados",
+      "netral": "supados",
+      "kasar": "supaya"
+    },
+    "hanya": {
+      "halus": "namung",
+      "netral": "namung",
+      "kasar": "mung"
+    },
+    "cuma": {
+      "halus": "namung",
+      "netral": "namung",
+      "kasar": "mung"
+    },
+    "kembali": {
+      "halus": "wangsul",
+      "netral": "wangsul",
+      "kasar": "bali"
+    },
+    "mulai": {
+      "halus": "wiwit",
+      "netral": "miwiti",
+      "kasar": "miwiti"
+    },
+    "belajar": {
+      "halus": "sinau",
+      "netral": "sinau",
+      "kasar": "sinau"
+    },
+    "hamil": {
+      "halus": "ngandhut",
+      "netral": "mbobot",
+      "kasar": "meteng",
+      "diri": "ngandhut"
+    },
+    "menikah": {
+      "halus": "krama",
+      "netral": "nikah",
+      "kasar": "rabi",
+      "diri": "nikah"
+    },
+    "kawin": {
+      "halus": "krama",
+      "netral": "nikah",
+      "kasar": "rabi",
+      "diri": "nikah"
+    },
+    "nikah": {
+      "halus": "krama",
+      "netral": "nikah",
+      "kasar": "rabi",
+      "diri": "nikah"
+    },
+    "lahir": {
+      "halus": "miyos",
+      "netral": "lair",
+      "kasar": "lair",
+      "diri": "lair"
+    },
+    "mohon": {
+      "halus": "nyuwun",
+      "netral": "nyuwun",
+      "kasar": "njaluk"
+    },
+    "malaikat": {
+      "halus": "malaekat",
+      "netral": "malaekat",
+      "kasar": "malaekat"
+    },
+    "tamu": {
+      "halus": "tamu",
+      "netral": "tamu",
+      "kasar": "dhayoh"
+    },
+    "silakan masuk": {
+      "halus": "mangga mlebet",
+      "netral": "mangga mlebet",
+      "kasar": "ayo mlebu"
+    },
+    "silakan duduk": {
+      "halus": "mangga lenggah",
+      "netral": "mangga linggih",
+      "kasar": "ayo lungguh"
+    }
   },
   "sunda": {
-    "saya": {"halus": "abdi", "netral": "kuring", "kasar": "aing"},
-    "kamu": {"halus": "anjeun", "netral": "anjeun", "kasar": "maneh"},
-    "makan": {"halus": "tuang", "netral": "dahar", "kasar": "dahar"},
-    "tidur": {"halus": "kulem", "netral": "sare", "kasar": "sare"},
-    "rumah": {"halus": "bumi", "netral": "imah", "kasar": "imah"},
-    "melihat": {"halus": "ningali", "netral": "tingali", "kasar": "tingali"},
-    "bicara": {"halus": "nyarios", "netral": "ngomong", "kasar": "ngomong"},
-    "terima kasih": {"halus": "hatur nuhun", "netral": "nuhun", "kasar": "nuhun"}
+    "saya": {
+      "halus": "abdi",
+      "netral": "kuring",
+      "kasar": "aing"
+    },
+    "aku": {
+      "halus": "abdi",
+      "netral": "kuring",
+      "kasar": "aing"
+    },
+    "kamu": {
+      "halus": "anjeun",
+      "netral": "anjeun",
+      "kasar": "maneh"
+    },
+    "anda": {
+      "halus": "anjeun",
+      "netral": "anjeun",
+      "kasar": "maneh"
+    },
+    "dia": {
+      "halus": "anjeunna",
+      "netral": "manehna",
+      "kasar": "manehna"
+    },
+    "ia": {
+      "halus": "anjeunna",
+      "netral": "manehna",
+      "kasar": "manehna"
+    },
+    "kalian": {
+      "halus": "aranjeun",
+      "netral": "maraneh",
+      "kasar": "maraneh"
+    },
+    "mereka": {
+      "halus": "aranjeunna",
+      "netral": "maranehna",
+      "kasar": "maranehna"
+    },
+    "makan": {
+      "halus": "tuang",
+      "netral": "dahar",
+      "kasar": "nyatu",
+      "diri": "neda"
+    },
+    "memakan": {
+      "halus": "tuang",
+      "netral": "dahar",
+      "kasar": "nyatu",
+      "diri": "neda"
+    },
+    "minum": {
+      "halus": "ngaleueut",
+      "netral": "nginum",
+      "kasar": "nginum"
+    },
+    "meminum": {
+      "halus": "ngaleueut",
+      "netral": "nginum",
+      "kasar": "nginum"
+    },
+    "tidur": {
+      "halus": "kulem",
+      "netral": "sare",
+      "kasar": "molor",
+      "diri": "mondok"
+    },
+    "bangun": {
+      "halus": "gugah",
+      "netral": "hudang",
+      "kasar": "hudang",
+      "diri": "hudang"
+    },
+    "mandi": {
+      "halus": "siram",
+      "netral": "mandi",
+      "kasar": "mandi",
+      "diri": "mandi"
+    },
+    "rumah": {
+      "halus": "bumi",
+      "netral": "imah",
+      "kasar": "imah",
+      "diri": "rorompok"
+    },
+    "lihat": {
+      "halus": "ningal",
+      "netral": "ningali",
+      "kasar": "nenjo",
+      "diri": "ningali"
+    },
+    "melihat": {
+      "halus": "ningal",
+      "netral": "ningali",
+      "kasar": "nenjo",
+      "diri": "ningali"
+    },
+    "dengar": {
+      "halus": "ngadangu",
+      "netral": "ngadenge",
+      "kasar": "ngadenge"
+    },
+    "mendengar": {
+      "halus": "ngadangu",
+      "netral": "ngadenge",
+      "kasar": "ngadenge"
+    },
+    "pergi": {
+      "halus": "angkat",
+      "netral": "indit",
+      "kasar": "indit",
+      "diri": "mios"
+    },
+    "berangkat": {
+      "halus": "angkat",
+      "netral": "indit",
+      "kasar": "indit",
+      "diri": "mios"
+    },
+    "datang": {
+      "halus": "sumping",
+      "netral": "datang",
+      "kasar": "datang",
+      "diri": "dongkap"
+    },
+    "tiba": {
+      "halus": "sumping",
+      "netral": "datang",
+      "kasar": "datang",
+      "diri": "dongkap"
+    },
+    "pulang": {
+      "halus": "mulih",
+      "netral": "balik",
+      "kasar": "balik",
+      "diri": "wangsul"
+    },
+    "berjalan": {
+      "halus": "mapah",
+      "netral": "leumpang",
+      "kasar": "leumpang"
+    },
+    "duduk": {
+      "halus": "linggih",
+      "netral": "diuk",
+      "kasar": "diuk",
+      "diri": "diuk"
+    },
+    "masuk": {
+      "halus": "lebet",
+      "netral": "asup",
+      "kasar": "asup"
+    },
+    "bicara": {
+      "halus": "nyarios",
+      "netral": "nyarita",
+      "kasar": "ngomong"
+    },
+    "berbicara": {
+      "halus": "nyarios",
+      "netral": "nyarita",
+      "kasar": "ngomong"
+    },
+    "berkata": {
+      "halus": "nyarios",
+      "netral": "nyarita",
+      "kasar": "ngomong"
+    },
+    "tanya": {
+      "halus": "naros",
+      "netral": "nanya",
+      "kasar": "nanya",
+      "diri": "tumaros"
+    },
+    "bertanya": {
+      "halus": "naros",
+      "netral": "nanya",
+      "kasar": "nanya",
+      "diri": "tumaros"
+    },
+    "menanyakan": {
+      "halus": "naros",
+      "netral": "nanya",
+      "kasar": "nanya",
+      "diri": "tumaros"
+    },
+    "jawab": {
+      "halus": "ngawaler",
+      "netral": "ngajawab",
+      "kasar": "ngajawab"
+    },
+    "menjawab": {
+      "halus": "ngawaler",
+      "netral": "ngajawab",
+      "kasar": "ngajawab"
+    },
+    "baca": {
+      "halus": "maos",
+      "netral": "maca",
+      "kasar": "maca",
+      "diri": "maca"
+    },
+    "membaca": {
+      "halus": "maos",
+      "netral": "maca",
+      "kasar": "maca",
+      "diri": "maca"
+    },
+    "tulis": {
+      "halus": "nyerat",
+      "netral": "nulis",
+      "kasar": "nulis"
+    },
+    "menulis": {
+      "halus": "nyerat",
+      "netral": "nulis",
+      "kasar": "nulis"
+    },
+    "beli": {
+      "halus": "ngagaleuh",
+      "netral": "meuli",
+      "kasar": "meuli",
+      "diri": "meser"
+    },
+    "membeli": {
+      "halus": "ngagaleuh",
+      "netral": "meuli",
+      "kasar": "meuli",
+      "diri": "meser"
+    },
+    "jual": {
+      "halus": "ngical",
+      "netral": "ngajual",
+      "kasar": "ngajual"
+    },
+    "menjual": {
+      "halus": "ngical",
+      "netral": "ngajual",
+      "kasar": "ngajual"
+    },
+    "bawa": {
+      "halus": "nyandak",
+      "netral": "mawa",
+      "kasar": "mawa"
+    },
+    "membawa": {
+      "halus": "nyandak",
+      "netral": "mawa",
+      "kasar": "mawa"
+    },
+    "ambil": {
+      "halus": "nyandak",
+      "netral": "nyokot",
+      "kasar": "nyokot"
+    },
+    "mengambil": {
+      "halus": "nyandak",
+      "netral": "nyokot",
+      "kasar": "nyokot"
+    },
+    "beri": {
+      "halus": "masihan",
+      "netral": "mere",
+      "kasar": "mere",
+      "diri": "nyanggakeun"
+    },
+    "memberi": {
+      "halus": "masihan",
+      "netral": "mere",
+      "kasar": "mere",
+      "diri": "nyanggakeun"
+    },
+    "minta": {
+      "halus": "nyuhunkeun",
+      "netral": "menta",
+      "kasar": "menta"
+    },
+    "meminta": {
+      "halus": "nyuhunkeun",
+      "netral": "menta",
+      "kasar": "menta"
+    },
+    "terima": {
+      "halus": "nampi",
+      "netral": "narima",
+      "kasar": "narima"
+    },
+    "menerima": {
+      "halus": "nampi",
+      "netral": "narima",
+      "kasar": "narima"
+    },
+    "buat": {
+      "halus": "ngadamel",
+      "netral": "nyieun",
+      "kasar": "nyieun"
+    },
+    "membuat": {
+      "halus": "ngadamel",
+      "netral": "nyieun",
+      "kasar": "nyieun"
+    },
+    "pakai": {
+      "halus": "nganggo",
+      "netral": "make",
+      "kasar": "make"
+    },
+    "memakai": {
+      "halus": "nganggo",
+      "netral": "make",
+      "kasar": "make"
+    },
+    "kerja": {
+      "halus": "didamel",
+      "netral": "digawe",
+      "kasar": "digawe"
+    },
+    "bekerja": {
+      "halus": "didamel",
+      "netral": "digawe",
+      "kasar": "digawe"
+    },
+    "bantu": {
+      "halus": "ngabantosan",
+      "netral": "mantuan",
+      "kasar": "mantuan"
+    },
+    "membantu": {
+      "halus": "ngabantosan",
+      "netral": "mantuan",
+      "kasar": "mantuan"
+    },
+    "menolong": {
+      "halus": "ngabantosan",
+      "netral": "mantuan",
+      "kasar": "mantuan"
+    },
+    "tunggu": {
+      "halus": "ngantosan",
+      "netral": "nungguan",
+      "kasar": "nungguan"
+    },
+    "menunggu": {
+      "halus": "ngantosan",
+      "netral": "nungguan",
+      "kasar": "nungguan"
+    },
+    "cari": {
+      "halus": "milarian",
+      "netral": "neangan",
+      "kasar": "neangan"
+    },
+    "mencari": {
+      "halus": "milarian",
+      "netral": "neangan",
+      "kasar": "neangan"
+    },
+    "temu": {
+      "halus": "patepang",
+      "netral": "papanggih",
+      "kasar": "papanggih"
+    },
+    "bertemu": {
+      "halus": "patepang",
+      "netral": "papanggih",
+      "kasar": "papanggih"
+    },
+    "tahu": {
+      "halus": "uninga",
+      "netral": "nyaho",
+      "kasar": "nyaho",
+      "diri": "terang"
+    },
+    "mengetahui": {
+      "halus": "uninga",
+      "netral": "nyaho",
+      "kasar": "nyaho",
+      "diri": "terang"
+    },
+    "ingat": {
+      "halus": "emut",
+      "netral": "inget",
+      "kasar": "inget"
+    },
+    "lupa": {
+      "halus": "hilap",
+      "netral": "poho",
+      "kasar": "poho"
+    },
+    "mau": {
+      "halus": "palay",
+      "netral": "hayang",
+      "kasar": "hayang",
+      "diri": "hoyong"
+    },
+    "ingin": {
+      "halus": "palay",
+      "netral": "hayang",
+      "kasar": "hayang",
+      "diri": "hoyong"
+    },
+    "bisa": {
+      "halus": "tiasa",
+      "netral": "bisa",
+      "kasar": "bisa"
+    },
+    "mampu": {
+      "halus": "tiasa",
+      "netral": "bisa",
+      "kasar": "bisa"
+    },
+    "harus": {
+      "halus": "kedah",
+      "netral": "kudu",
+      "kasar": "kudu"
+    },
+    "wajib": {
+      "halus": "kedah",
+      "netral": "kudu",
+      "kasar": "kudu"
+    },
+    "suka": {
+      "halus": "resep",
+      "netral": "resep",
+      "kasar": "resep"
+    },
+    "marah": {
+      "halus": "bendu",
+      "netral": "ambek",
+      "kasar": "ambek",
+      "diri": "ambek"
+    },
+    "menangis": {
+      "halus": "nangis",
+      "netral": "ceurik",
+      "kasar": "ceurik",
+      "diri": "ceurik"
+    },
+    "tertawa": {
+      "halus": "gumujeng",
+      "netral": "seuri",
+      "kasar": "seuri",
+      "diri": "seuri"
+    },
+    "ketawa": {
+      "halus": "gumujeng",
+      "netral": "seuri",
+      "kasar": "seuri",
+      "diri": "seuri"
+    },
+    "sakit": {
+      "halus": "teu damang",
+      "netral": "gering",
+      "kasar": "gering",
+      "diri": "udur"
+    },
+    "sehat": {
+      "halus": "damang",
+      "netral": "cageur",
+      "kasar": "cageur"
+    },
+    "sembuh": {
+      "halus": "damang",
+      "netral": "cageur",
+      "kasar": "cageur"
+    },
+    "mati": {
+      "halus": "pupus",
+      "netral": "maot",
+      "kasar": "paeh"
+    },
+    "ya": {
+      "halus": "muhun",
+      "netral": "enya",
+      "kasar": "heueuh"
+    },
+    "iya": {
+      "halus": "muhun",
+      "netral": "enya",
+      "kasar": "heueuh"
+    },
+    "tidak": {
+      "halus": "henteu",
+      "netral": "teu",
+      "kasar": "teu"
+    },
+    "bukan": {
+      "halus": "sanes",
+      "netral": "lain",
+      "kasar": "lain"
+    },
+    "jangan": {
+      "halus": "ulah",
+      "netral": "ulah",
+      "kasar": "ulah"
+    },
+    "sudah": {
+      "halus": "parantos",
+      "netral": "geus",
+      "kasar": "geus"
+    },
+    "telah": {
+      "halus": "parantos",
+      "netral": "geus",
+      "kasar": "geus"
+    },
+    "belum": {
+      "halus": "teu acan",
+      "netral": "acan",
+      "kasar": "can"
+    },
+    "akan": {
+      "halus": "bade",
+      "netral": "bakal",
+      "kasar": "arek"
+    },
+    "sedang": {
+      "halus": "nuju",
+      "netral": "keur",
+      "kasar": "keur"
+    },
+    "masih": {
+      "halus": "masih",
+      "netral": "masih",
+      "kasar": "masih"
+    },
+    "berapa": {
+      "halus": "sabaraha",
+      "netral": "sabaraha",
+      "kasar": "sabaraha"
+    },
+    "mengapa": {
+      "halus": "ku naon",
+      "netral": "naha",
+      "kasar": "naha"
+    },
+    "kenapa": {
+      "halus": "ku naon",
+      "netral": "naha",
+      "kasar": "naha"
+    },
+    "dari": {
+      "halus": "ti",
+      "netral": "ti",
+      "kasar": "ti"
+    },
+    "dan": {
+      "halus": "sareng",
+      "netral": "jeung",
+      "kasar": "jeung"
+    },
+    "dengan": {
+      "halus": "sareng",
+      "netral": "jeung",
+      "kasar": "jeung"
+    },
+    "atau": {
+      "halus": "atanapi",
+      "netral": "atawa",
+      "kasar": "atawa"
+    },
+    "untuk": {
+      "halus": "kanggo",
+      "netral": "keur",
+      "kasar": "keur"
+    },
+    "bagi": {
+      "halus": "kanggo",
+      "netral": "keur",
+      "kasar": "keur"
+    },
+    "karena": {
+      "halus": "margi",
+      "netral": "lantaran",
+      "kasar": "lantaran"
+    },
+    "sebab": {
+      "halus": "margi",
+      "netral": "lantaran",
+      "kasar": "lantaran"
+    },
+    "kalau": {
+      "halus": "upami",
+      "netral": "lamun",
+      "kasar": "mun"
+    },
+    "jika": {
+      "halus": "upami",
+      "netral": "lamun",
+      "kasar": "mun"
+    },
+    "bila": {
+      "halus": "upami",
+      "netral": "lamun",
+      "kasar": "mun"
+    },
+    "juga": {
+      "halus": "oge",
+      "netral": "oge",
+      "kasar": "oge"
+    },
+    "semua": {
+      "halus": "sadayana",
+      "netral": "sakabeh",
+      "kasar": "kabeh"
+    },
+    "seluruh": {
+      "halus": "sadayana",
+      "netral": "sakabeh",
+      "kasar": "kabeh"
+    },
+    "banyak": {
+      "halus": "seueur",
+      "netral": "loba",
+      "kasar": "loba"
+    },
+    "sedikit": {
+      "halus": "sakedik",
+      "netral": "saeutik",
+      "kasar": "saeutik"
+    },
+    "besar": {
+      "halus": "ageung",
+      "netral": "gede",
+      "kasar": "gede"
+    },
+    "kecil": {
+      "halus": "alit",
+      "netral": "leutik",
+      "kasar": "leutik"
+    },
+    "baru": {
+      "halus": "enggal",
+      "netral": "anyar",
+      "kasar": "anyar"
+    },
+    "lama": {
+      "halus": "lami",
+      "netral": "lila",
+      "kasar": "lila"
+    },
+    "tua": {
+      "halus": "sepuh",
+      "netral": "kolot",
+      "kasar": "kolot"
+    },
+    "bagus": {
+      "halus": "sae",
+      "netral": "alus",
+      "kasar": "alus"
+    },
+    "baik": {
+      "halus": "sae",
+      "netral": "alus",
+      "kasar": "alus"
+    },
+    "jelek": {
+      "halus": "awon",
+      "netral": "goreng",
+      "kasar": "goreng"
+    },
+    "buruk": {
+      "halus": "awon",
+      "netral": "goreng",
+      "kasar": "goreng"
+    },
+    "jauh": {
+      "halus": "tebih",
+      "netral": "jauh",
+      "kasar": "jauh"
+    },
+    "dekat": {
+      "halus": "caket",
+      "netral": "deukeut",
+      "kasar": "deukeut"
+    },
+    "cepat": {
+      "halus": "enggal",
+      "netral": "gancang",
+      "kasar": "gancang"
+    },
+    "mahal": {
+      "halus": "awis",
+      "netral": "mahal",
+      "kasar": "mahal"
+    },
+    "murah": {
+      "halus": "mirah",
+      "netral": "murah",
+      "kasar": "murah"
+    },
+    "lain": {
+      "halus": "sanes",
+      "netral": "sejen",
+      "kasar": "sejen"
+    },
+    "nasi": {
+      "halus": "sangu",
+      "netral": "sangu",
+      "kasar": "sangu"
+    },
+    "air": {
+      "halus": "cai",
+      "netral": "cai",
+      "kasar": "cai"
+    },
+    "hari": {
+      "halus": "dinten",
+      "netral": "poe",
+      "kasar": "poe"
+    },
+    "malam": {
+      "halus": "wengi",
+      "netral": "peuting",
+      "kasar": "peuting"
+    },
+    "pagi": {
+      "halus": "enjing",
+      "netral": "isuk",
+      "kasar": "isuk"
+    },
+    "siang": {
+      "halus": "siang",
+      "netral": "beurang",
+      "kasar": "beurang"
+    },
+    "sore": {
+      "halus": "sonten",
+      "netral": "sore",
+      "kasar": "sore"
+    },
+    "besok": {
+      "halus": "enjing",
+      "netral": "isukan",
+      "kasar": "isukan"
+    },
+    "nanti": {
+      "halus": "engke",
+      "netral": "engke",
+      "kasar": "engke"
+    },
+    "tadi": {
+      "halus": "tadi",
+      "netral": "tadi",
+      "kasar": "bieu"
+    },
+    "orang": {
+      "halus": "jalmi",
+      "netral": "jalma",
+      "kasar": "jelema"
+    },
+    "manusia": {
+      "halus": "jalmi",
+      "netral": "jalma",
+      "kasar": "jelema"
+    },
+    "anak": {
+      "halus": "putra",
+      "netral": "anak",
+      "kasar": "budak",
+      "diri": "anak"
+    },
+    "laki-laki": {
+      "halus": "pameget",
+      "netral": "lalaki",
+      "kasar": "lalaki"
+    },
+    "perempuan": {
+      "halus": "istri",
+      "netral": "awewe",
+      "kasar": "awewe"
+    },
+    "wanita": {
+      "halus": "istri",
+      "netral": "awewe",
+      "kasar": "awewe"
+    },
+    "suami": {
+      "halus": "caroge",
+      "netral": "salaki",
+      "kasar": "salaki",
+      "diri": "salaki"
+    },
+    "istri": {
+      "halus": "garwa",
+      "netral": "pamajikan",
+      "kasar": "pamajikan",
+      "diri": "bojo"
+    },
+    "ibu": {
+      "halus": "ibu",
+      "netral": "indung",
+      "kasar": "indung"
+    },
+    "adik": {
+      "halus": "rai",
+      "netral": "adi",
+      "kasar": "adi",
+      "diri": "adi"
+    },
+    "kakak": {
+      "halus": "raka",
+      "netral": "lanceuk",
+      "kasar": "lanceuk",
+      "diri": "lanceuk"
+    },
+    "cucu": {
+      "halus": "putu",
+      "netral": "incu",
+      "kasar": "incu",
+      "diri": "incu"
+    },
+    "teman": {
+      "halus": "rerencangan",
+      "netral": "babaturan",
+      "kasar": "batur"
+    },
+    "kawan": {
+      "halus": "rerencangan",
+      "netral": "babaturan",
+      "kasar": "batur"
+    },
+    "sahabat": {
+      "halus": "rerencangan",
+      "netral": "babaturan",
+      "kasar": "batur"
+    },
+    "nama": {
+      "halus": "jenengan",
+      "netral": "ngaran",
+      "kasar": "ngaran",
+      "diri": "nami"
+    },
+    "umur": {
+      "halus": "yuswa",
+      "netral": "umur",
+      "kasar": "umur",
+      "diri": "umur"
+    },
+    "usia": {
+      "halus": "yuswa",
+      "netral": "umur",
+      "kasar": "umur",
+      "diri": "umur"
+    },
+    "uang": {
+      "halus": "artos",
+      "netral": "duit",
+      "kasar": "duit"
+    },
+    "harga": {
+      "halus": "pangaos",
+      "netral": "harga",
+      "kasar": "harga"
+    },
+    "badan": {
+      "halus": "salira",
+      "netral": "awak",
+      "kasar": "awak",
+      "diri": "awak"
+    },
+    "tubuh": {
+      "halus": "salira",
+      "netral": "awak",
+      "kasar": "awak",
+      "diri": "awak"
+    },
+    "kepala": {
+      "halus": "mastaka",
+      "netral": "sirah",
+      "kasar": "hulu",
+      "diri": "sirah"
+    },
+    "wajah": {
+      "halus": "raray",
+      "netral": "beungeut",
+      "kasar": "beungeut",
+      "diri": "beungeut"
+    },
+    "muka": {
+      "halus": "raray",
+      "netral": "beungeut",
+      "kasar": "beungeut",
+      "diri": "beungeut"
+    },
+    "mata": {
+      "halus": "soca",
+      "netral": "panon",
+      "kasar": "panon",
+      "diri": "panon"
+    },
+    "telinga": {
+      "halus": "cepil",
+      "netral": "ceuli",
+      "kasar": "ceuli",
+      "diri": "ceuli"
+    },
+    "kuping": {
+      "halus": "cepil",
+      "netral": "ceuli",
+      "kasar": "ceuli",
+      "diri": "ceuli"
+    },
+    "hidung": {
+      "halus": "pangambung",
+      "netral": "irung",
+      "kasar": "irung",
+      "diri": "irung"
+    },
+    "mulut": {
+      "halus": "baham",
+      "netral": "sungut",
+      "kasar": "sungut",
+      "diri": "sungut"
+    },
+    "gigi": {
+      "halus": "waos",
+      "netral": "huntu",
+      "kasar": "huntu",
+      "diri": "huntu"
+    },
+    "tangan": {
+      "halus": "panangan",
+      "netral": "leungeun",
+      "kasar": "leungeun",
+      "diri": "leungeun"
+    },
+    "kaki": {
+      "halus": "sampean",
+      "netral": "suku",
+      "kasar": "suku",
+      "diri": "suku"
+    },
+    "perut": {
+      "halus": "patuangan",
+      "netral": "beuteung",
+      "kasar": "beuteung",
+      "diri": "beuteung"
+    },
+    "obat": {
+      "halus": "landong",
+      "netral": "ubar",
+      "kasar": "ubar"
+    },
+    "surat": {
+      "halus": "serat",
+      "netral": "surat",
+      "kasar": "surat"
+    },
+    "baju": {
+      "halus": "anggoan",
+      "netral": "baju",
+      "kasar": "baju"
+    },
+    "pakaian": {
+      "halus": "anggoan",
+      "netral": "baju",
+      "kasar": "baju"
+    },
+    "terima kasih": {
+      "halus": "hatur nuhun",
+      "netral": "nuhun",
+      "kasar": "nuhun"
+    },
+    "maaf": {
+      "halus": "hapunten",
+      "netral": "punten",
+      "kasar": "hampura"
+    },
+    "punya": {
+      "halus": "kagungan",
+      "netral": "boga",
+      "kasar": "boga",
+      "diri": "gaduh"
+    },
+    "mempunyai": {
+      "halus": "kagungan",
+      "netral": "boga",
+      "kasar": "boga",
+      "diri": "gaduh"
+    },
+    "memiliki": {
+      "halus": "kagungan",
+      "netral": "boga",
+      "kasar": "boga",
+      "diri": "gaduh"
+    },
+    "ada": {
+      "halus": "aya",
+      "netral": "aya",
+      "kasar": "aya"
+    },
+    "beliau": {
+      "halus": "anjeunna",
+      "netral": "anjeunna",
+      "kasar": "manehna"
+    },
+    "apakah": {
+      "halus": "naha",
+      "netral": "naha",
+      "kasar": "naha"
+    },
+    "silakan": {
+      "halus": "mangga",
+      "netral": "mangga",
+      "kasar": "pek"
+    },
+    "ayo": {
+      "halus": "mangga",
+      "netral": "hayu",
+      "kasar": "hayu"
+    },
+    "mari": {
+      "halus": "mangga",
+      "netral": "hayu",
+      "kasar": "hayu"
+    },
+    "tolong": {
+      "halus": "punten",
+      "netral": "tulung",
+      "kasar": "tulungan"
+    },
+    "sebentar": {
+      "halus": "sakedap",
+      "netral": "sakeudeung",
+      "kasar": "sakeudeung"
+    },
+    "selesai": {
+      "halus": "rengse",
+      "netral": "beres",
+      "kasar": "beres"
+    },
+    "jadi": {
+      "halus": "janten",
+      "netral": "jadi",
+      "kasar": "jadi"
+    },
+    "menjadi": {
+      "halus": "janten",
+      "netral": "jadi",
+      "kasar": "jadi"
+    },
+    "sama": {
+      "halus": "sami",
+      "netral": "sarua",
+      "kasar": "sarua"
+    },
+    "lebih": {
+      "halus": "langkung",
+      "netral": "leuwih",
+      "kasar": "leuwih"
+    },
+    "sampai": {
+      "halus": "dugi",
+      "netral": "nepi",
+      "kasar": "nepi"
+    },
+    "hingga": {
+      "halus": "dugi",
+      "netral": "nepi",
+      "kasar": "nepi"
+    },
+    "sering": {
+      "halus": "sering",
+      "netral": "mindeng",
+      "kasar": "mindeng"
+    },
+    "kerap": {
+      "halus": "sering",
+      "netral": "mindeng",
+      "kasar": "mindeng"
+    },
+    "seperti": {
+      "halus": "sapertos",
+      "netral": "saperti",
+      "kasar": "jiga"
+    },
+    "sekarang": {
+      "halus": "ayeuna",
+      "netral": "ayeuna",
+      "kasar": "ayeuna"
+    },
+    "mungkin": {
+      "halus": "panginten",
+      "netral": "meureun",
+      "kasar": "meureun"
+    },
+    "dibeli": {
+      "halus": "digaleuh",
+      "netral": "dibeuli",
+      "kasar": "dibeuli",
+      "diri": "dipeser"
+    },
+    "dimakan": {
+      "halus": "dituang",
+      "netral": "didahar",
+      "kasar": "dihakan",
+      "diri": "diteda"
+    },
+    "diambil": {
+      "halus": "dicandak",
+      "netral": "dicokot",
+      "kasar": "dicokot"
+    },
+    "dibawa": {
+      "halus": "dicandak",
+      "netral": "dibawa",
+      "kasar": "dibawa"
+    },
+    "ditulis": {
+      "halus": "diserat",
+      "netral": "ditulis",
+      "kasar": "ditulis"
+    },
+    "dibaca": {
+      "halus": "diaos",
+      "netral": "dibaca",
+      "kasar": "dibaca",
+      "diri": "dibaca"
+    },
+    "dibuat": {
+      "halus": "didamel",
+      "netral": "dijieun",
+      "kasar": "dijieun"
+    },
+    "dijual": {
+      "halus": "diical",
+      "netral": "dijual",
+      "kasar": "dijual"
+    },
+    "diberi": {
+      "halus": "dipasihan",
+      "netral": "dibere",
+      "kasar": "dibere"
+    },
+    "diminta": {
+      "halus": "disuhunkeun",
+      "netral": "dipenta",
+      "kasar": "dipenta"
+    },
+    "dilihat": {
+      "halus": "ditingal",
+      "netral": "ditingali",
+      "kasar": "ditenjo"
+    },
+    "dipakai": {
+      "halus": "dianggo",
+      "netral": "dipake",
+      "kasar": "dipake"
+    },
+    "hari ini": {
+      "halus": "dinten ieu",
+      "netral": "poe ieu",
+      "kasar": "poe ieu"
+    },
+    "apa kabar": {
+      "halus": "kumaha damang",
+      "netral": "kumaha cageur",
+      "kasar": "kumaha beja"
+    },
+    "lalu": {
+      "halus": "teras",
+      "netral": "terus",
+      "kasar": "terus"
+    },
+    "kemudian": {
+      "halus": "teras",
+      "netral": "terus",
+      "kasar": "terus"
+    },
+    "sebelum": {
+      "halus": "sateuacan",
+      "netral": "samemeh",
+      "kasar": "samemeh"
+    },
+    "sesudah": {
+      "halus": "saparantos",
+      "netral": "sanggeus",
+      "kasar": "sanggeus"
+    },
+    "setelah": {
+      "halus": "saparantos",
+      "netral": "sanggeus",
+      "kasar": "sanggeus"
+    },
+    "semoga": {
+      "halus": "mugia",
+      "netral": "muga-muga",
+      "kasar": "muga-muga"
+    },
+    "tidak tahu": {
+      "halus": "teu uninga",
+      "netral": "teu nyaho",
+      "kasar": "teu nyaho",
+      "diri": "teu terang"
+    },
+    "tidak mau": {
+      "halus": "alim",
+      "netral": "embung",
+      "kasar": "embung"
+    },
+    "tidak bisa": {
+      "halus": "teu tiasa",
+      "netral": "teu bisa",
+      "kasar": "teu bisa"
+    },
+    "tidak apa-apa": {
+      "halus": "teu sawios",
+      "netral": "teu nanaon",
+      "kasar": "teu nanaon"
+    },
+    "tidak ada": {
+      "halus": "teu aya",
+      "netral": "euweuh",
+      "kasar": "euweuh"
+    },
+    "sendiri": {
+      "halus": "nyalira",
+      "netral": "sorangan",
+      "kasar": "sorangan"
+    },
+    "orang tua": {
+      "halus": "sepuh",
+      "netral": "kolot",
+      "kasar": "kolot"
+    },
+    "anak kecil": {
+      "halus": "murangkalih",
+      "netral": "budak leutik",
+      "kasar": "budak leutik"
+    },
+    "sebentar lagi": {
+      "halus": "sakedap deui",
+      "netral": "sakeudeung deui",
+      "kasar": "sakeudeung deui"
+    },
+    "sama-sama": {
+      "halus": "sami-sami",
+      "netral": "sarua-sarua",
+      "kasar": "sarua"
+    },
+    "mau ke mana": {
+      "halus": "bade angkat ka mana",
+      "netral": "arek indit ka mana",
+      "kasar": "rek ka mana"
+    },
+    "dari mana": {
+      "halus": "ti mana",
+      "netral": "ti mana",
+      "kasar": "ti mana"
+    },
+    "siapa namamu": {
+      "halus": "saha jenengan anjeun",
+      "netral": "saha ngaran anjeun",
+      "kasar": "saha ngaran maneh"
+    },
+    "bersama": {
+      "halus": "sasarengan",
+      "netral": "babarengan",
+      "kasar": "babarengan"
+    },
+    "naik": {
+      "halus": "naek",
+      "netral": "naek",
+      "kasar": "naek"
+    },
+    "turun": {
+      "halus": "lungsur",
+      "netral": "turun",
+      "kasar": "turun"
+    },
+    "keluar": {
+      "halus": "kaluar",
+      "netral": "kaluar",
+      "kasar": "kaluar"
+    },
+    "ikut": {
+      "halus": "ngiring",
+      "netral": "milu",
+      "kasar": "milu"
+    },
+    "mengikuti": {
+      "halus": "ngiring",
+      "netral": "milu",
+      "kasar": "milu"
+    },
+    "pikir": {
+      "halus": "ngamanah",
+      "netral": "mikir",
+      "kasar": "mikir",
+      "diri": "mikir"
+    },
+    "berpikir": {
+      "halus": "ngamanah",
+      "netral": "mikir",
+      "kasar": "mikir",
+      "diri": "mikir"
+    },
+    "sulit": {
+      "halus": "sesah",
+      "netral": "hese",
+      "kasar": "hese"
+    },
+    "susah": {
+      "halus": "sesah",
+      "netral": "hese",
+      "kasar": "hese"
+    },
+    "mudah": {
+      "halus": "gampil",
+      "netral": "gampang",
+      "kasar": "gampang"
+    },
+    "gampang": {
+      "halus": "gampil",
+      "netral": "gampang",
+      "kasar": "gampang"
+    },
+    "salah": {
+      "halus": "lepat",
+      "netral": "salah",
+      "kasar": "salah"
+    },
+    "benar": {
+      "halus": "leres",
+      "netral": "bener",
+      "kasar": "bener"
+    },
+    "betul": {
+      "halus": "leres",
+      "netral": "bener",
+      "kasar": "bener"
+    },
+    "malu": {
+      "halus": "isin",
+      "netral": "era",
+      "kasar": "era"
+    },
+    "takut": {
+      "halus": "sieun",
+      "netral": "sieun",
+      "kasar": "sieun"
+    },
+    "senang": {
+      "halus": "bingah",
+      "netral": "bungah",
+      "kasar": "atoh"
+    },
+    "gembira": {
+      "halus": "bingah",
+      "netral": "bungah",
+      "kasar": "atoh"
+    },
+    "lapar": {
+      "halus": "lapar",
+      "netral": "lapar",
+      "kasar": "lapar"
+    },
+    "tinggal": {
+      "halus": "linggih",
+      "netral": "matuh",
+      "kasar": "cicing",
+      "diri": "matuh"
+    },
+    "boleh": {
+      "halus": "kenging",
+      "netral": "meunang",
+      "kasar": "meunang"
+    },
+    "dapat": {
+      "halus": "kenging",
+      "netral": "meunang",
+      "kasar": "meunang"
+    },
+    "mendapat": {
+      "halus": "kenging",
+      "netral": "meunang",
+      "kasar": "meunang"
+    },
+    "kirim": {
+      "halus": "ngintun",
+      "netral": "ngirim",
+      "kasar": "ngirim"
+    },
+    "mengirim": {
+      "halus": "ngintun",
+      "netral": "ngirim",
+      "kasar": "ngirim"
+    },
+    "panggil": {
+      "halus": "nyaur",
+      "netral": "ngageroan",
+      "kasar": "ngageroan"
+    },
+    "memanggil": {
+      "halus": "nyaur",
+      "netral": "ngageroan",
+      "kasar": "ngageroan"
+    },
+    "mulai": {
+      "halus": "ngawitan",
+      "netral": "mimiti",
+      "kasar": "mimiti"
+    },
+    "supaya": {
+      "halus": "supados",
+      "netral": "supaya",
+      "kasar": "ngarah"
+    },
+    "agar": {
+      "halus": "supados",
+      "netral": "supaya",
+      "kasar": "ngarah"
+    },
+    "yang": {
+      "halus": "anu",
+      "netral": "anu",
+      "kasar": "nu"
+    },
+    "atas": {
+      "halus": "luhur",
+      "netral": "luhur",
+      "kasar": "luhur"
+    },
+    "depan": {
+      "halus": "payun",
+      "netral": "hareup",
+      "kasar": "hareup"
+    },
+    "belakang": {
+      "halus": "pengker",
+      "netral": "tukang",
+      "kasar": "tukang"
+    },
+    "tinggi": {
+      "halus": "luhur",
+      "netral": "luhur",
+      "kasar": "jangkung"
+    },
+    "pendek": {
+      "halus": "pondok",
+      "netral": "pondok",
+      "kasar": "pondok"
+    },
+    "rusak": {
+      "halus": "awon",
+      "netral": "ruksak",
+      "kasar": "ruksak"
+    },
+    "pekerjaan": {
+      "halus": "padamelan",
+      "netral": "pagawean",
+      "kasar": "gawe"
+    },
+    "mohon": {
+      "halus": "mugi",
+      "netral": "menta",
+      "kasar": "menta"
+    },
+    "kemarin": {
+      "halus": "kamari",
+      "netral": "kamari",
+      "kasar": "kamari"
+    },
+    "dahulu": {
+      "halus": "kapungkur",
+      "netral": "baheula",
+      "kasar": "baheula"
+    },
+    "dulu": {
+      "halus": "kapungkur",
+      "netral": "baheula",
+      "kasar": "baheula"
+    },
+    "umum": {
+      "halus": "umum",
+      "netral": "umum",
+      "kasar": "umum"
+    },
+    "hamil": {
+      "halus": "kakandungan",
+      "netral": "reuneuh",
+      "kasar": "reuneuh"
+    },
+    "menikah": {
+      "halus": "nikah",
+      "netral": "kawin",
+      "kasar": "kawin"
+    },
+    "kawin": {
+      "halus": "nikah",
+      "netral": "kawin",
+      "kasar": "kawin"
+    },
+    "nikah": {
+      "halus": "nikah",
+      "netral": "kawin",
+      "kasar": "kawin"
+    },
+    "lahir": {
+      "halus": "babar",
+      "netral": "lahir",
+      "kasar": "lahir",
+      "diri": "lahir"
+    },
+    "silakan masuk": {
+      "halus": "mangga lebet",
+      "netral": "mangga asup",
+      "kasar": "pek asup"
+    },
+    "silakan duduk": {
+      "halus": "mangga linggih",
+      "netral": "mangga diuk",
+      "kasar": "pek diuk"
+    },
+    "makanan": {
+      "halus": "tuangeun",
+      "netral": "kadaharan",
+      "kasar": "hakaneun",
+      "diri": "kadaharan"
+    }
+  },
+  "bali": {
+    "saya": {
+      "halus": "titiang",
+      "netral": "tiang",
+      "kasar": "icang"
+    },
+    "aku": {
+      "halus": "titiang",
+      "netral": "tiang",
+      "kasar": "icang"
+    },
+    "kamu": {
+      "halus": "ragane",
+      "netral": "ragane",
+      "kasar": "cai"
+    },
+    "anda": {
+      "halus": "ragane",
+      "netral": "ragane",
+      "kasar": "cai"
+    },
+    "dia": {
+      "halus": "ipun",
+      "netral": "ia",
+      "kasar": "ia"
+    },
+    "ia": {
+      "halus": "ipun",
+      "netral": "ia",
+      "kasar": "ia"
+    },
+    "makan": {
+      "halus": "ngajeng",
+      "netral": "madaar",
+      "kasar": "ngamah",
+      "diri": "nunas"
+    },
+    "memakan": {
+      "halus": "ngajeng",
+      "netral": "madaar",
+      "kasar": "ngamah",
+      "diri": "nunas"
+    },
+    "minum": {
+      "halus": "nginem",
+      "netral": "nginem",
+      "kasar": "nginem"
+    },
+    "meminum": {
+      "halus": "nginem",
+      "netral": "nginem",
+      "kasar": "nginem"
+    },
+    "tidur": {
+      "halus": "sirep",
+      "netral": "pules",
+      "kasar": "pules"
+    },
+    "bangun": {
+      "halus": "metangi",
+      "netral": "bangun",
+      "kasar": "bangun"
+    },
+    "mandi": {
+      "halus": "masiram",
+      "netral": "manjus",
+      "kasar": "kayeh"
+    },
+    "lihat": {
+      "halus": "nyingakin",
+      "netral": "ningalin",
+      "kasar": "nlektek"
+    },
+    "melihat": {
+      "halus": "nyingakin",
+      "netral": "ningalin",
+      "kasar": "nlektek"
+    },
+    "pergi": {
+      "halus": "lunga",
+      "netral": "luas",
+      "kasar": "luas"
+    },
+    "berangkat": {
+      "halus": "lunga",
+      "netral": "luas",
+      "kasar": "luas"
+    },
+    "datang": {
+      "halus": "rauh",
+      "netral": "teka",
+      "kasar": "teka"
+    },
+    "tiba": {
+      "halus": "rauh",
+      "netral": "teka",
+      "kasar": "teka"
+    },
+    "pulang": {
+      "halus": "budal",
+      "netral": "mulih",
+      "kasar": "mulih"
+    },
+    "berjalan": {
+      "halus": "mamargi",
+      "netral": "majalan",
+      "kasar": "majalan"
+    },
+    "duduk": {
+      "halus": "malinggih",
+      "netral": "negak",
+      "kasar": "negak"
+    },
+    "bicara": {
+      "halus": "mabaos",
+      "netral": "ngomong",
+      "kasar": "ngomong",
+      "diri": "matur"
+    },
+    "berbicara": {
+      "halus": "mabaos",
+      "netral": "ngomong",
+      "kasar": "ngomong",
+      "diri": "matur"
+    },
+    "berkata": {
+      "halus": "mabaos",
+      "netral": "ngomong",
+      "kasar": "ngomong",
+      "diri": "matur"
+    },
+    "beli": {
+      "halus": "numbas",
+      "netral": "meli",
+      "kasar": "meli"
+    },
+    "membeli": {
+      "halus": "numbas",
+      "netral": "meli",
+      "kasar": "meli"
+    },
+    "bawa": {
+      "halus": "makta",
+      "netral": "ngaba",
+      "kasar": "ngaba"
+    },
+    "membawa": {
+      "halus": "makta",
+      "netral": "ngaba",
+      "kasar": "ngaba"
+    },
+    "ambil": {
+      "halus": "ngambil",
+      "netral": "nyemak",
+      "kasar": "nyemak"
+    },
+    "mengambil": {
+      "halus": "ngambil",
+      "netral": "nyemak",
+      "kasar": "nyemak"
+    },
+    "kerja": {
+      "halus": "makarya",
+      "netral": "magae",
+      "kasar": "magae"
+    },
+    "bekerja": {
+      "halus": "makarya",
+      "netral": "magae",
+      "kasar": "magae"
+    },
+    "tahu": {
+      "halus": "uning",
+      "netral": "nawang",
+      "kasar": "nawang"
+    },
+    "mengetahui": {
+      "halus": "uning",
+      "netral": "nawang",
+      "kasar": "nawang"
+    },
+    "bisa": {
+      "halus": "prasida",
+      "netral": "nyidang",
+      "kasar": "nyidang"
+    },
+    "mampu": {
+      "halus": "prasida",
+      "netral": "nyidang",
+      "kasar": "nyidang"
+    },
+    "mau": {
+      "halus": "kayun",
+      "netral": "dot",
+      "kasar": "dot",
+      "diri": "dot"
+    },
+    "ingin": {
+      "halus": "kayun",
+      "netral": "dot",
+      "kasar": "dot",
+      "diri": "dot"
+    },
+    "sakit": {
+      "halus": "sungkan",
+      "netral": "sakit",
+      "kasar": "gelem",
+      "diri": "sakit"
+    },
+    "mati": {
+      "halus": "seda",
+      "netral": "mati",
+      "kasar": "bangka",
+      "diri": "padem"
+    },
+    "ya": {
+      "halus": "inggih",
+      "netral": "ae",
+      "kasar": "ae"
+    },
+    "iya": {
+      "halus": "inggih",
+      "netral": "ae",
+      "kasar": "ae"
+    },
+    "tidak": {
+      "halus": "nenten",
+      "netral": "tusing",
+      "kasar": "sing"
+    },
+    "bukan": {
+      "halus": "boya",
+      "netral": "boya",
+      "kasar": "boya"
+    },
+    "jangan": {
+      "halus": "sampunang",
+      "netral": "eda",
+      "kasar": "eda"
+    },
+    "sudah": {
+      "halus": "sampun",
+      "netral": "suba",
+      "kasar": "suba"
+    },
+    "telah": {
+      "halus": "sampun",
+      "netral": "suba",
+      "kasar": "suba"
+    },
+    "belum": {
+      "halus": "durung",
+      "netral": "konden",
+      "kasar": "konden"
+    },
+    "akan": {
+      "halus": "pacang",
+      "netral": "lakar",
+      "kasar": "lakar"
+    },
+    "masih": {
+      "halus": "kantun",
+      "netral": "enu",
+      "kasar": "enu"
+    },
+    "apa": {
+      "halus": "napi",
+      "netral": "apa",
+      "kasar": "apa"
+    },
+    "siapa": {
+      "halus": "sira",
+      "netral": "nyen",
+      "kasar": "nyen"
+    },
+    "mana": {
+      "halus": "encen",
+      "netral": "encen",
+      "kasar": "encen"
+    },
+    "di mana": {
+      "halus": "ring dija",
+      "netral": "dija",
+      "kasar": "dija"
+    },
+    "bagaimana": {
+      "halus": "sapunapi",
+      "netral": "kenken",
+      "kasar": "kenken"
+    },
+    "mengapa": {
+      "halus": "napi mawinan",
+      "netral": "ngudiang",
+      "kasar": "ngudiang"
+    },
+    "kenapa": {
+      "halus": "napi mawinan",
+      "netral": "ngudiang",
+      "kasar": "ngudiang"
+    },
+    "berapa": {
+      "halus": "akuda",
+      "netral": "kuda",
+      "kasar": "kuda"
+    },
+    "ini": {
+      "halus": "puniki",
+      "netral": "ene",
+      "kasar": "ene"
+    },
+    "itu": {
+      "halus": "punika",
+      "netral": "ento",
+      "kasar": "ento"
+    },
+    "di": {
+      "halus": "ring",
+      "netral": "di",
+      "kasar": "di"
+    },
+    "dari": {
+      "halus": "saking",
+      "netral": "uli",
+      "kasar": "uli"
+    },
+    "dan": {
+      "halus": "miwah",
+      "netral": "lan",
+      "kasar": "lan"
+    },
+    "dengan": {
+      "halus": "sareng",
+      "netral": "ajak",
+      "kasar": "ajak"
+    },
+    "untuk": {
+      "halus": "anggen",
+      "netral": "anggon",
+      "kasar": "anggon"
+    },
+    "bagi": {
+      "halus": "anggen",
+      "netral": "anggon",
+      "kasar": "anggon"
+    },
+    "karena": {
+      "halus": "santukan",
+      "netral": "krana",
+      "kasar": "krana"
+    },
+    "sebab": {
+      "halus": "santukan",
+      "netral": "krana",
+      "kasar": "krana"
+    },
+    "kalau": {
+      "halus": "yening",
+      "netral": "yen",
+      "kasar": "yen"
+    },
+    "jika": {
+      "halus": "yening",
+      "netral": "yen",
+      "kasar": "yen"
+    },
+    "bila": {
+      "halus": "yening",
+      "netral": "yen",
+      "kasar": "yen"
+    },
+    "juga": {
+      "halus": "taler",
+      "netral": "masi",
+      "kasar": "masi"
+    },
+    "semua": {
+      "halus": "sami",
+      "netral": "makejang",
+      "kasar": "makejang"
+    },
+    "seluruh": {
+      "halus": "sami",
+      "netral": "makejang",
+      "kasar": "makejang"
+    },
+    "banyak": {
+      "halus": "akeh",
+      "netral": "liu",
+      "kasar": "liu"
+    },
+    "sedikit": {
+      "halus": "akidik",
+      "netral": "bedik",
+      "kasar": "bedik"
+    },
+    "sangat": {
+      "halus": "pisan",
+      "netral": "gati",
+      "kasar": "gati"
+    },
+    "sekali": {
+      "halus": "pisan",
+      "netral": "gati",
+      "kasar": "gati"
+    },
+    "besar": {
+      "halus": "ageng",
+      "netral": "gede",
+      "kasar": "gede"
+    },
+    "kecil": {
+      "halus": "alit",
+      "netral": "cenik",
+      "kasar": "cenik"
+    },
+    "bagus": {
+      "halus": "becik",
+      "netral": "luung",
+      "kasar": "luung"
+    },
+    "baik": {
+      "halus": "becik",
+      "netral": "luung",
+      "kasar": "luung"
+    },
+    "rumah": {
+      "halus": "jero",
+      "netral": "umah",
+      "kasar": "umah",
+      "diri": "umah"
+    },
+    "nasi": {
+      "halus": "ajengan",
+      "netral": "nasi",
+      "kasar": "nasi"
+    },
+    "air": {
+      "halus": "toya",
+      "netral": "yeh",
+      "kasar": "yeh"
+    },
+    "jalan": {
+      "halus": "margi",
+      "netral": "jalan",
+      "kasar": "jalan"
+    },
+    "hari": {
+      "halus": "rahina",
+      "netral": "dina",
+      "kasar": "dina"
+    },
+    "malam": {
+      "halus": "wengi",
+      "netral": "peteng",
+      "kasar": "peteng"
+    },
+    "besok": {
+      "halus": "benjang",
+      "netral": "buin mani",
+      "kasar": "buin mani"
+    },
+    "kemarin": {
+      "halus": "ibi",
+      "netral": "ibi",
+      "kasar": "ibi"
+    },
+    "sekarang": {
+      "halus": "mangkin",
+      "netral": "jani",
+      "kasar": "jani"
+    },
+    "nanti": {
+      "halus": "malih jebos",
+      "netral": "nyanan",
+      "kasar": "nyanan"
+    },
+    "orang": {
+      "halus": "jadma",
+      "netral": "jlema",
+      "kasar": "jlema"
+    },
+    "manusia": {
+      "halus": "jadma",
+      "netral": "jlema",
+      "kasar": "jlema"
+    },
+    "anak": {
+      "halus": "oka",
+      "netral": "pianak",
+      "kasar": "pianak",
+      "diri": "pianak"
+    },
+    "laki-laki": {
+      "halus": "lanang",
+      "netral": "muani",
+      "kasar": "muani"
+    },
+    "perempuan": {
+      "halus": "istri",
+      "netral": "luh",
+      "kasar": "luh"
+    },
+    "wanita": {
+      "halus": "istri",
+      "netral": "luh",
+      "kasar": "luh"
+    },
+    "ayah": {
+      "halus": "aji",
+      "netral": "bapa",
+      "kasar": "nanang"
+    },
+    "bapak": {
+      "halus": "aji",
+      "netral": "bapa",
+      "kasar": "nanang"
+    },
+    "ibu": {
+      "halus": "biang",
+      "netral": "meme",
+      "kasar": "meme"
+    },
+    "adik": {
+      "halus": "rai",
+      "netral": "adi",
+      "kasar": "adi"
+    },
+    "nama": {
+      "halus": "parab",
+      "netral": "adan",
+      "kasar": "adan",
+      "diri": "wastan"
+    },
+    "uang": {
+      "halus": "jinah",
+      "netral": "pipis",
+      "kasar": "pipis"
+    },
+    "terima kasih": {
+      "halus": "matur suksma",
+      "netral": "suksma",
+      "kasar": "suksma"
+    },
+    "maaf": {
+      "halus": "ampura",
+      "netral": "ampura",
+      "kasar": "ampura"
+    },
+    "punya": {
+      "halus": "maduwe",
+      "netral": "ngelah",
+      "kasar": "ngelah"
+    },
+    "mempunyai": {
+      "halus": "maduwe",
+      "netral": "ngelah",
+      "kasar": "ngelah"
+    },
+    "memiliki": {
+      "halus": "maduwe",
+      "netral": "ngelah",
+      "kasar": "ngelah"
+    },
+    "ada": {
+      "halus": "wenten",
+      "netral": "ada",
+      "kasar": "ada"
+    },
+    "beliau": {
+      "halus": "ida",
+      "netral": "ida",
+      "kasar": "ia"
+    },
+    "apakah": {
+      "halus": "napi",
+      "netral": "apa",
+      "kasar": "apa"
+    },
+    "silakan": {
+      "halus": "durus",
+      "netral": "durus",
+      "kasar": "nah"
+    },
+    "ayo": {
+      "halus": "ngiring",
+      "netral": "jalan",
+      "kasar": "jalan"
+    },
+    "mari": {
+      "halus": "ngiring",
+      "netral": "jalan",
+      "kasar": "jalan"
+    },
+    "sebentar": {
+      "halus": "ajebos",
+      "netral": "ajebos",
+      "kasar": "ajebos"
+    },
+    "lalu": {
+      "halus": "raris",
+      "netral": "lantas",
+      "kasar": "lantas"
+    },
+    "kemudian": {
+      "halus": "raris",
+      "netral": "lantas",
+      "kasar": "lantas"
+    },
+    "tidak tahu": {
+      "halus": "nenten uning",
+      "netral": "tusing nawang",
+      "kasar": "sing nawang"
+    },
+    "tidak mau": {
+      "halus": "nenten kayun",
+      "netral": "tusing nyak",
+      "kasar": "sing nyak"
+    },
+    "tidak bisa": {
+      "halus": "nenten prasida",
+      "netral": "tusing nyidang",
+      "kasar": "sing nyidang"
+    },
+    "tidak ada": {
+      "halus": "nenten wenten",
+      "netral": "tusing ada",
+      "kasar": "sing ada"
+    },
+    "dari mana": {
+      "halus": "saking napi",
+      "netral": "uli dija",
+      "kasar": "uli dija"
+    },
+    "mau ke mana": {
+      "halus": "jagi lunga kija",
+      "netral": "lakar luas kija",
+      "kasar": "lakar kija"
+    },
+    "apa kabar": {
+      "halus": "sapunapi gatrane",
+      "netral": "kenken kabare",
+      "kasar": "kenken kabare"
+    },
+    "hari ini": {
+      "halus": "rahina mangkin",
+      "netral": "dina jani",
+      "kasar": "jani"
+    },
+    "beri": {
+      "halus": "ngaturin",
+      "netral": "ngemaang",
+      "kasar": "maang"
+    },
+    "memberi": {
+      "halus": "ngaturin",
+      "netral": "ngemaang",
+      "kasar": "maang"
+    },
+    "minta": {
+      "halus": "nunas",
+      "netral": "ngidih",
+      "kasar": "ngidih"
+    },
+    "meminta": {
+      "halus": "nunas",
+      "netral": "ngidih",
+      "kasar": "ngidih"
+    },
+    "baca": {
+      "halus": "ngwacen",
+      "netral": "maca",
+      "kasar": "maca",
+      "diri": "maca"
+    },
+    "membaca": {
+      "halus": "ngwacen",
+      "netral": "maca",
+      "kasar": "maca",
+      "diri": "maca"
+    },
+    "tulis": {
+      "halus": "nyurat",
+      "netral": "nulis",
+      "kasar": "nulis"
+    },
+    "menulis": {
+      "halus": "nyurat",
+      "netral": "nulis",
+      "kasar": "nulis"
+    },
+    "tanya": {
+      "halus": "nakenang",
+      "netral": "matakon",
+      "kasar": "matakon"
+    },
+    "bertanya": {
+      "halus": "nakenang",
+      "netral": "matakon",
+      "kasar": "matakon"
+    },
+    "menanyakan": {
+      "halus": "nakenang",
+      "netral": "matakon",
+      "kasar": "matakon"
+    },
+    "dengar": {
+      "halus": "mireng",
+      "netral": "ningeh",
+      "kasar": "ningeh"
+    },
+    "mendengar": {
+      "halus": "mireng",
+      "netral": "ningeh",
+      "kasar": "ningeh"
+    },
+    "jual": {
+      "halus": "ngadol",
+      "netral": "ngadep",
+      "kasar": "ngadep"
+    },
+    "menjual": {
+      "halus": "ngadol",
+      "netral": "ngadep",
+      "kasar": "ngadep"
+    },
+    "tunggu": {
+      "halus": "ngantosang",
+      "netral": "nyantosang",
+      "kasar": "ngantiang"
+    },
+    "menunggu": {
+      "halus": "ngantosang",
+      "netral": "nyantosang",
+      "kasar": "ngantiang"
+    },
+    "baru": {
+      "halus": "anyar",
+      "netral": "mara",
+      "kasar": "mara"
+    },
+    "lama": {
+      "halus": "suwe",
+      "netral": "makelo",
+      "kasar": "makelo"
+    },
+    "jauh": {
+      "halus": "doh",
+      "netral": "joh",
+      "kasar": "joh"
+    },
+    "dekat": {
+      "halus": "nampek",
+      "netral": "paek",
+      "kasar": "paek"
+    },
+    "ayam": {
+      "halus": "ayam",
+      "netral": "siap",
+      "kasar": "siap"
+    },
+    "anjing": {
+      "halus": "asu",
+      "netral": "cicing",
+      "kasar": "kuluk"
+    },
+    "ikan": {
+      "halus": "ulam",
+      "netral": "be pasih",
+      "kasar": "be"
+    },
+    "telur": {
+      "halus": "taluh",
+      "netral": "taluh",
+      "kasar": "taluh"
+    },
+    "api": {
+      "halus": "geni",
+      "netral": "api",
+      "kasar": "api"
+    },
+    "tua": {
+      "halus": "lingsir",
+      "netral": "tua",
+      "kasar": "wayah"
+    },
+    "teman": {
+      "halus": "suitra",
+      "netral": "timpal",
+      "kasar": "timpal"
+    },
+    "kawan": {
+      "halus": "suitra",
+      "netral": "timpal",
+      "kasar": "timpal"
+    },
+    "sahabat": {
+      "halus": "suitra",
+      "netral": "timpal",
+      "kasar": "timpal"
+    },
+    "kepala": {
+      "halus": "prabu",
+      "netral": "sirah",
+      "kasar": "tendas",
+      "diri": "sirah"
+    },
+    "mata": {
+      "halus": "panyingakan",
+      "netral": "mata",
+      "kasar": "mata",
+      "diri": "mata"
+    },
+    "tangan": {
+      "halus": "tangan",
+      "netral": "lima",
+      "kasar": "lima"
+    },
+    "kaki": {
+      "halus": "cokor",
+      "netral": "batis",
+      "kasar": "batis",
+      "diri": "batis"
+    },
+    "gigi": {
+      "halus": "untu",
+      "netral": "gigi",
+      "kasar": "gigi",
+      "diri": "gigi"
+    },
+    "istri": {
+      "halus": "rabi",
+      "netral": "kurenan",
+      "kasar": "kurenan",
+      "diri": "kurenan"
+    },
+    "suami": {
+      "halus": "rabi",
+      "netral": "kurenan",
+      "kasar": "kurenan",
+      "diri": "kurenan"
+    },
+    "mohon": {
+      "halus": "nunas",
+      "netral": "ngidih",
+      "kasar": "ngidih"
+    },
+    "anak kecil": {
+      "halus": "alit-alit",
+      "netral": "anak cenik",
+      "kasar": "cerik"
+    },
+    "ingat": {
+      "halus": "eling",
+      "netral": "inget",
+      "kasar": "inget"
+    },
+    "lupa": {
+      "halus": "lali",
+      "netral": "engsap",
+      "kasar": "engsap"
+    },
+    "menikah": {
+      "halus": "mawiwaha",
+      "netral": "nganten",
+      "kasar": "makurenan"
+    },
+    "kawin": {
+      "halus": "mawiwaha",
+      "netral": "nganten",
+      "kasar": "makurenan"
+    },
+    "nikah": {
+      "halus": "mawiwaha",
+      "netral": "nganten",
+      "kasar": "makurenan"
+    },
+    "takut": {
+      "halus": "jejeh",
+      "netral": "takut",
+      "kasar": "takut"
+    },
+    "marah": {
+      "halus": "duka",
+      "netral": "gedeg",
+      "kasar": "pedih",
+      "diri": "gedeg"
+    },
+    "senang": {
+      "halus": "liang",
+      "netral": "liang",
+      "kasar": "liang"
+    },
+    "gembira": {
+      "halus": "liang",
+      "netral": "liang",
+      "kasar": "liang"
+    },
+    "tamu": {
+      "halus": "tamiu",
+      "netral": "tamiu",
+      "kasar": "tamiu"
+    }
   }
 }

@@ -5,13 +5,12 @@ from ...utils.dict_loader import load_dict
 class SundaDigiException(Exception):
     pass
 
-def query_sundadigi(word: str) -> Dict[str, Any]:
+def query_sundadigi(word: str, use_online: bool = False) -> Dict[str, Any]:
     """
     Queries the Sunda dictionary. Uses an offline dataset if available.
-    Falls back to Meilisearch API of SundaDigi.
+    Akses online ke API SundaDigi bersifat opt-in (use_online=True) dan tidak aktif secara default,
+    karena ketentuan akses layanan tersebut belum diverifikasi.
     """
-    import requests
-
     sunda_dict = load_dict('sunda_dict.json')
     word_lower = word.lower()
 
@@ -22,7 +21,16 @@ def query_sundadigi(word: str) -> Dict[str, Any]:
             "source": "offline_sunda_database",
             "definitions": [sunda_dict[word_lower]]
         }
-        
+
+    if not use_online:
+        return {
+            "query": word,
+            "status": "not_found",
+            "source": "offline_sunda_database"
+        }
+
+    import requests
+
     # Obfuscated Public Search Token & Endpoint
     _enc_t = "NWNjZTRmNzIzYjVkYTM4NDk4ZDA5MDdkOTZhZmNlNTQ1OWNkMzM2OWYzMTYyYmI1Zjc0YmIwMmZjMDU5MmQ2ZQ=="
     _enc_u = "aHR0cHM6Ly92cHMuc3VuZGFkaWdpLmNvbS9pbmRleGVzL2thbXVzL3NlYXJjaA=="

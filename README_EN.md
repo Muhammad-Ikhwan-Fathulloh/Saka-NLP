@@ -1,4 +1,4 @@
-# Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.3.0
+# Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.4.0
 
 [**English**](README_EN.md) | [**Bahasa Indonesia**](README.md)
 
@@ -14,7 +14,7 @@
 ---
 
 ## Table of Contents
-- [Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.3.0](#saka-indonesian-language-processing-with-prompting-and-agentic-ai-support-v030)
+- [Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.4.0](#saka-indonesian-language-processing-with-prompting-and-agentic-ai-support-v040)
   - [Table of Contents](#table-of-contents)
   - [Key Features](#key-features)
   - [Installation](#installation)
@@ -48,7 +48,7 @@
 | **Morphology Analyzer**             | Hybrid affix analysis of Indonesian and regional languages with *Morphophonemic Restructuring* to separate and understand word structure, including compound words and derived words.                     |
 | **Live KBBI**                       | Real-time extraction of word meanings from the official Indonesian Dictionary (KBBI) via web scraping to get accurate definitions.                                                                        |
 | **Hybrid Stopwords**                | Supports stopwords for various languages and dialects: Indonesian, English, Sundanese, Javanese, Balinese, Minangkabau, Batak (Toba, Karo, Mandailing), and South Jakarta slang.                          |
-| **Regional Lexicons**               | Provides validated word dictionaries for regional languages like Sundanese, Javanese, Balinese, Minangkabau, and Batak.                                                                                   |
+| **Regional Lexicons**               | Provides basic vocabulary dictionaries for regional languages like Sundanese, Javanese, Balinese, Minangkabau, and Batak.                                                                                   |
 | **Regional Script Transliteration** | Enables text conversion between Latin letters and traditional scripts of Sundanese (Ngalagena), Javanese (Nglegena), and Balinese (Wreastra).                                                             |
 | **Agentic AI**                      | Provides tools to orchestrate LLM (Large Language Model) prompts, manage multi-agent systems, and perform custom tool calling to build AI-based applications.                                             |
 | **Saka-Eval**                       | Asynchronous benchmark suite to evaluate the performance of Indonesian NLP models on tasks like sentiment analysis and Named Entity Recognition (NER).                                                    |
@@ -236,7 +236,7 @@ Saka-NLP provides deep support for various regional language families in Indones
 These three languages possess the most complete plural feature support in the Saka ecosystem:
 - **Lexicon & Specific Stopwords:** Contains internal vocabulary and sets of sentence complementary conjunctions for their respective languages.
 - **Traditional Script Transliteration:** Converts sequences of Latin text back and forth to **Ngalagena (Sundanese)**, **Nglegena (Javanese)**, and **Wreastra (Balinese)** scripts.
-- **Live Dictionary Scraper Modules:** Interactive compact APIs through `query_sundadigi()`, `query_sastra()`, and `query_basabali()` that dissect direct *backends* and extract grammar parameters from giant local digital treasury sites (SundaDigi, Sastra.org, BASAbali Wiki).
+- **Live Dictionary Scraper Modules:** Interactive compact APIs through `query_sundadigi()`, `query_sastra()`, and `query_basabali()` that dissect direct *backends* and extract grammar parameters from giant local digital treasury sites (SundaDigi, BASAbali Wiki). Online access to these sources is opt-in (`use_online=True`) and off by default.
 
 ```python
 import saka
@@ -250,9 +250,8 @@ print(saka.analyze("rahajeng")["regional_matches"])   # ['bali'] (safe/greetings
 # 2. Latin ↔ Traditional Script Transliteration
 print(saka.latin_to_aksara_sunda("sampurasun"))       # ᮞᮙ᮪ᮕᮥᮛᮞᮥᮔ᮪
 
-# 3. Actual Dictionary Meaning Scraping
-jawa_def = asyncio.run(saka.query_sastra("mangan"))
-print(jawa_def["definitions"][0])                     # 'makan; memakan ...' (eat)
+# 3. Built-in Javanese dictionary
+print(saka.query_sastra("mangan")["definitions"][0]["arti"])
 ```
 
 ### 2. Minangkabau
@@ -269,12 +268,12 @@ print(saka.analyze("bundokanduang")["root"])             # 'bundo kanduang'
 
 # Pruning regional functional words (Minang Stopwords)
 minang_teks = saka.remove_stopwords("rancak bana pado inyo", lang="minang")
-print(minang_teks)                                       # 'rancak bana'
+print(minang_teks)                                       # 'rancak'
 ```
 
 ### 3. Batak
 
-Saka-NLP now supports **Batak** across three dialects — Toba, Karo, and Mandailing — with a lexicon of **780+ words** sourced from academic grammars and KamusBatak.com.
+Saka-NLP now supports **Batak** across three dialects — Toba, Karo, and Mandailing — with a self-compiled basic lexicon. Toba coverage is the most complete; Karo and Mandailing are still limited.
 
 ```python
 import saka
@@ -289,14 +288,44 @@ sw = saka.get_stopwords("batak")
 print(f"{len(sw)} Batak function words loaded")
 
 # Dictionary lookup
-print(_BATAK_DICT["horas"]["arti"])      # 'halo, selamat (salam khas Batak Toba)'
-print(_BATAK_DICT["denggan"]["arti"])    # 'baik, bagus'
+print(_BATAK_DICT["horas"]["arti"])      # 'halo, selamat'
+print(_BATAK_DICT["denggan"]["arti"])    # 'bagus'
 ```
 
 **Sources:**
 - Nababan, P.W.J. (1981). *A Grammar of Toba-Batak* (D-37). Pacific Linguistics, ANU. [DOI:10.15144/PL-D37](https://doi.org/10.15144/PL-D37)
 - Woollams, G. (1996). *A Grammar of Karo Batak, Sumatra* (C-130). Pacific Linguistics, ANU. [DOI:10.15144/PL-C130](https://doi.org/10.15144/PL-C130)
 - [KamusBatak.Com](https://www.kamusbatak.com/) — Online Batak–Indonesian Dictionary
+
+### 4. Speech Levels: Polite, Neutral, Informal
+
+Set the speech level with the `register` parameter (`halus` = polite, `netral` = neutral, `kasar` = informal). When it is not set, Saka picks one from the text.
+
+```python
+import saka
+
+# Set explicitly
+saka.dict_translate("kamu sudah makan", "jawa", register="halus")   # 'panjenengan sampun dhahar'
+saka.dict_translate("kamu sudah makan", "jawa", register="netral")  # 'sampeyan sampun nedha'
+saka.dict_translate("kamu sudah makan", "jawa", register="kasar")   # 'kowe wis mangan'
+
+# Automatic (not set)
+saka.dict_translate("Apakah Anda sudah makan?", "sunda")  # 'Naha Anjeun parantos tuang?'
+saka.dict_translate("gue mau makan", "sunda")             # 'aing hayang nyatu'
+saka.detect_register("aku lupa, kamu ingat?")             # 'netral'
+```
+
+| Cue in the text | Automatic result |
+| --- | --- |
+| Slang (*gue*, *lu*) | `kasar` |
+| Honorific address (*Anda*, *Bapak*, *mohon*) | `halus` |
+| Casual wording (*aku*, *kamu*, *nggak*) | `netral` |
+| Slang mixed with honorifics | `netral` |
+| No cue | `halus` |
+
+In the polite register, honorific words are not used for oneself: "saya makan" becomes *kula nedha*, not *kula dhahar*. Speech-level pairs exist for Javanese, Sundanese, and Balinese; Minang and Batak are nearly identical across registers. `Agent.translate_to()` accepts the same parameter.
+
+Translation is word by word and the data has not been reviewed by native speakers.
 
 <details>
 <summary><b>Script Details (Sundanese, Javanese, Balinese)</b></summary>
@@ -363,7 +392,7 @@ saka --normalize "ngapain ke kampus klo libur"
   month     = {5},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {0.3.0},
+  version   = {0.4.0},
   doi       = {10.5281/zenodo.20092640},
   url       = {https://github.com/Muhammad-Ikhwan-Fathulloh/Saka-NLP}
 }
@@ -380,13 +409,12 @@ Saka-NLP is built on the following open research and datasets. We thank the rese
 | **Datasets**  | [Carant-AI](https://huggingface.co/datasets/carant-ai/indonesian_sentiment_dataset)                                                       | Indonesian Sentiment Dataset                                                                          |
 |               | [Kiuyha](https://huggingface.co/datasets/Kiuyha/surabaya-ner-dataset)                                                                     | Surabaya NER Dataset                                                                                  |
 |               | [IndoNLU](https://huggingface.co/datasets/indonlp/indonlu)                                                                                | Indonesian NLP Standard Benchmark                                                                     |
-|               | **Stopwords**: [Tala Dataset](https://github.com/masdevid/ID-Stopwords)                                                                   | Adopts the legendary corpus of the Tala Stopwords Dataset.                                            |
-|               | **Slang Words**: [Twitter COVID-19 Lexicon](https://github.com/evanmartua34/Twitter-COVID19-Indonesia-Sentiment-Analysis---Lexicon-Based) | Utilizes corpus from the Twitter COVID-19 Sentiment Lexicon.                                          |
-| **Lexicons**  | **SundaDigi**: [SundaDigi.com](https://sundadigi.com/)                                                                                    | Uses the digital dictionary SundaDigi for translations & references of regional Sundanese vocabulary. |
-|               | **KBBI (Kamus Besar Bahasa Indonesia)**: [KBBI Daring](https://kbbi.kemendikdasmen.go.id/)                                                | Data netted sourced directly from the credential portal of KBBI Daring Kemendikdasmen.                |
-|               | [Sastra.org](https://sastra.org)                                                                                                          | Javanese Lexicon                                                                                      |
-|               | [BASAbali Wiki](https://basabali.org)                                                                                                     | Balinese Lexicon                                                                                      |
-|               | [KamusBatak.Com](https://www.kamusbatak.com)                                                                                              | Batak Dictionary                                                                                      |
+|               | **Stopwords**: [Tala Dataset](https://github.com/masdevid/ID-Stopwords)                                                                   | Reference: Tala Stopwords. Inspiration only; content not included.                                       |
+|               | **Slang Words**: [Twitter COVID-19 Lexicon](https://github.com/evanmartua34/Twitter-COVID19-Indonesia-Sentiment-Analysis---Lexicon-Based) | Reference: Twitter COVID-19 lexicon. Inspiration only; content not included.                             |
+| **Lexicons**  | **SundaDigi**: [SundaDigi.com](https://sundadigi.com/)                                                                                    | Reference: SundaDigi digital dictionary. Inspiration only; content not included.                         |
+|               | **KBBI (Kamus Besar Bahasa Indonesia)**: [KBBI Daring](https://kbbi.kemendikdasmen.go.id/)                                                | Reference: KBBI Daring. Inspiration only; content not included.                                          |
+|               | [BASAbali Wiki](https://basabali.org)                                                                                                     | Reference: Balinese lexicon. Inspiration only; content not included.                                     |
+|               | [KamusBatak.Com](https://www.kamusbatak.com)                                                                                              | Reference: Batak dictionary. Inspiration only; content not included.                                     |
 | **Grammars**  | Nababan (1981). *A Grammar of Toba-Batak*. [DOI:10.15144/PL-D37](https://doi.org/10.15144/PL-D37)                                         | Toba Batak Grammar                                                                                    |
 |               | Woollams (1996). *A Grammar of Karo Batak*. [DOI:10.15144/PL-C130](https://doi.org/10.15144/PL-C130)                                      | Karo Batak Grammar                                                                                    |
 |               | Bird et al. (2009). *NLTK*. [nltk.org](https://www.nltk.org/)                                                                             | English Stopwords                                                                                     |
@@ -394,6 +422,10 @@ Saka-NLP is built on the following open research and datasets. We thank the rese
 | **Libraries** | [HuggingFace](https://huggingface.co)                                                                                                     | Dataset & Model Hub Ecosystem                                                                         |
 |               | [scikit-learn](https://scikit-learn.org)                                                                                                  | Evaluation Metrics                                                                                    |
 |               | [Emoji/Emot](https://pypi.org/project/emoji/)                                                                                             | Social Media Text Handling                                                                            |
+
+## Data License
+
+The bundled code and data are MIT licensed. The data is self-compiled (draft, not yet reviewed by native speakers); the sources above are inspiration only. See [DATA_LICENSES.md](DATA_LICENSES.md).
 
 ---
 

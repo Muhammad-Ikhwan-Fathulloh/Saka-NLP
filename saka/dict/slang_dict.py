@@ -2,7 +2,7 @@ import os
 import re
 from functools import lru_cache
 from typing import Dict, Optional, Set
-from ..utils.dict_loader import load_dict
+from ..utils.dict_loader import load_dict, load_word_set
 
 # Pola dikompilasi sekali (sebelumnya dikompilasi ulang untuk setiap entri kamus)
 _WORD_RE = re.compile(r'^[a-z\-]+$')
@@ -72,6 +72,7 @@ def _build_indonesian_wordset(current_dir: str) -> Set[str]:
             if clean and _WORD_RE.match(clean) and len(clean) >= 2:
                 indo_words.add(clean)
 
+    indo_words |= load_word_set('kata_dasar.txt')
     return indo_words
 
 
@@ -168,6 +169,71 @@ _PROTECTED_INDONESIAN = {
 }
 
 
+# Kata daerah yang juga kata Indonesia, nama tempat, nama orang, atau kata Inggris (mis. "bali",
+# "padang", "abang"). Tanpa konteks bahasa, kata ini tidak boleh diganti oleh normalize().
+_AMBIGUOUS_REGIONAL = frozenset("""
+abang abu ada adat adi aji aju akar aki alas alat alek ali alim alon aman amang ambo ambon ameh ami
+amis ampera ampun ana anak ang angel anggi angkang angsal ani anom anta antara anyar apik arab arga
+ari arit arta arum asa asam asi asma asta asu atma atoh awak awan ayam ayu baba babar babu bade
+bagas bagian bagus bahan bajang bajing bakal bakul bal balai balang bali balian balik balok balu
+balung banci bandar bang bangka bangkong bangsat bani banjar banyu bapa bapak bara barani barat
+bareh bari baring basa basah base basi batang batih batis batok batur bawak bayah bebek becat belah
+beling belog bena benang benar benda bendu bengi benter berang beras besi besik beta biang bias bibi
+bidang biduak bilik bini biras biru bisa biwir boga bohi boi bojo bokong bola bolong bolongan bondan
+bor boru botik buah buda budak budal buin bujang bujur buk bukit bulik bulung bulus bumi bundo
+bungah bungo buntu buruan burung buyung cacah cahya cakar cantik cape capek cara carik cau celeng
+cemeng cerik cicing cita ciut cokor congo dado dadu dagang daki dalam damel dan dang dara darat dasa
+data debata demit den denai dendang di dila dina dini doh doktor dom dongan dor dosa dot doti dua
+duda duh duka dulur dung dungo duo duri durus elang eling ema emang emban embe empuk ena enam enda
+endah ende endi enem entah erat eta gadang gado gadung gagah gajah galak galang galas gale galeng
+gampo ganda ganteng gapang gara garap garing gati gawe gaya gedang geger gelas gelem gelut gemuk
+gending geni gerah gering gesang gigi gigir gogo gondang gong goni griya gula gulai guling gulu guru
+gusti hade hae haha hajat hal halo harta hata hati hea hela hero hita hite hoda honda horas hotel
+hui hulu huta ibing ibu ida ieu iga ihur ikan ikat inang inda indah indit inem ingat ingot intan
+ipar isin ito iwak jabu jadi jaga jago jagoan jail jajan jalan jaler jam jambang jambon jampi jamu
+jan jangan jangkung jani jaran jari jatuh jawi jejaka jejeh jelema jenang jengah jera jerih jero
+jogan jolo jom jua jukung jukut juma kaba kabau kabun kaca kaci kadai kaja kakang kaki kala kalak
+kali kalih kalua kaluarga kamen kampid kampung kana kanan kanti kanyang kapak kapal karajo karam
+karang karo kasar kata kates kawa kawas kawih kawin kebon keladi kelam kelas kelir kena kenal
+kenging kera kereta ketemu kida kiri kita kode kok komal kondur kopal kota krama kuali kuda kudo
+kudu kuku kula kuluk kupu kurang kuring kuta kuya labuh lada lading lado lae lain lali lama laman
+lambok lambung lamo lampet lampu lan lancah landong lane lantang lao laos lapar lapau lapo lara
+larang las latak late latu lau lawah lawang laya layah layang layangan lebak lebet lebihan lega legi
+lek lemah lemas lembah lembu lembur lemes lemet lempeng lenga lengis lepen leres liang libur lida
+lidah lima limau limo linggih lini lintang liu lobang lobi lode lolong lombok lor lua luang luar
+luas luhur luka luncat lunga lungsur lurah maca maesa maha mai main malam malang maleh malih malik
+maling maling-maling malu mamak man manari mandar mangga mangkin mangku manis mano mantang mantu
+maos mapag mapah mapan mara marga margi martil mas mate mati matua maya med medal medan mega melak
+meme menang mendem mendung mener menta mera merah meri mesem mesti metu miak mica milik milu mina
+minggah minta mirah mireng misai misan modal mojang molor mora moro motong mua mual mudar muka mula
+mulang muni murah muruk muse musti naek nagari naha naik nali nami nanang nande nangis nantang nanti
+nari nasida nata natal nek nini nio nipi nipis nunas nusa nyama nyata obat olo ombun on opak ora
+orok orta pacah pacahan pacar padang padi paes paga pagi pai pait pakan pala paling paman pameget
+pamit pamor panas panca panda pandia pandita panes pang pangeran panto pantun panuah pao para parau
+pari pasa pasan pasir pat patang patih patuh patuih patut pawon payah payun peken peluh penari
+pengantin pengker pepes pera perak periang perut pesan pesisir pesta petang petani pilar pilih
+pinggan pinggir pintu pira pistar pitu poh polo pondok porsi poso prabu prau pring pucuk pulang
+pundi pupu pura purba pusat putra putri putu putus rabi rabuk rada raga raja raka raki rakyat rama
+rami rampes ran randa rante rap rapat rapot rare raris ras rasa rasian rata ratu raut rebo redi rega
+reged reka reman rencang resep resi rikat rimbo ring ripe risak roda roma ron rosa rote rua ruar
+rubak rukun rumpun rura sabin sade sae saha sahat saka saking sakit sakti sala salah salaki salam
+salin sama samba sambilan samo sampan sampi samping sampun sandal sanes sanga sanjo sapi sapu saput
+saro sarung sasak satu saur sawah sawi sayah sayang seda sedeng see segara seger sekar seksi sela
+selam selem sema sembe semeng semu semut senang sendok seni sepuh sera serat sere sesa sesah sesak
+setra setu sia siap siat sibuk sida sigak siko sila sima simbok simpan sing sipak sira siram sis
+siso siti situ siu soca sofa solas solo solu soma sono sore sri sua suara suka suket suko suku sulim
+suluh sumur sungkan sungu sungut supa surat surau surup susah suwe swarga tabu tadi tading taen
+tagak tahu taka talempong tali talu taluh tamba tambah tambak tanda tangga tani tantang tao tapel
+tarang tata tatu taun tawon teba tegal tegang teh teka telaga telu tembang tempo temu tenang tendas
+teng tengah teras tetani tian tiang tiba tigan tilelep timbo timpal tina tindak titi titian titip
+tobat tombak tong tonga tonggak tongkol tonya topi topong torang truna tua tuah tuan tuang tubu tuju
+tukang tulak tulang tumbuh tumit tuna tuni turun tutuk tuwuk uang uap ubi uda udang ujan ulah ulam
+ulang ular uli ulos ulu ulun umum una unang unggal uni unte untu upah urang urat urip usah utak
+utang wadah wahing wana wani wanita warga warsa warta warung wayah wedang wira wit wos wulan yang
+yatra yen
+""".split())
+
+
 def get_slang_dict() -> Dict[str, str]:
     """
     Returns a dictionary of common Indonesian slang words mapped to standard words,
@@ -190,27 +256,36 @@ def get_slang_dict() -> Dict[str, str]:
     # Build comprehensive Indonesian word set for validation
     indo_words = _build_indonesian_wordset(current_dir)
 
-    # Load regional dictionaries and integrate them
-    # Priority: minang, bali, sunda, batak first, jawa last.
-    # Do NOT overwrite existing words to prevent noisy dicts from destroying good translations.
+    # Kamus daerah hanya melengkapi slang.json, tidak pernah menimpanya
     regional_files = [
         'minang_dict.json',
         'bali_dict.json',
         'sunda_dict.json',
         'batak_dict.json',
-        'jawa_dict.json'
+        'jawa_dict.json',
     ]
 
+    candidates: Dict[str, str] = {}
+    conflicting: Set[str] = set()
     for dict_file in regional_files:
         for word, info in load_dict(dict_file).items():
-            if isinstance(info, dict) and 'arti' in info:
-                # Only protect core Indonesian words from being overwritten
-                if word.lower() in _PROTECTED_INDONESIAN:
-                    continue
-                cleaned = _clean_arti(info['arti'], indo_words)
-                # First translation wins (highest priority dict first); slang.json is never overwritten
-                if cleaned and word not in slang_dict:
-                    slang_dict[word] = cleaned
+            if not (isinstance(info, dict) and 'arti' in info):
+                continue
+            key = word.lower()
+            # Kata yang juga dikenal dalam bahasa Indonesia atau terlalu pendek tidak diganti
+            if (len(key) <= 2 or key in _PROTECTED_INDONESIAN or key in indo_words
+                    or key in _AMBIGUOUS_REGIONAL):
+                continue
+            cleaned = _clean_arti(info['arti'], indo_words)
+            if not cleaned:
+                continue
+            # Arti berbeda antarbahasa (mis. "sia") tidak bisa ditentukan tanpa konteks
+            if candidates.setdefault(key, cleaned) != cleaned:
+                conflicting.add(key)
+
+    for word, meaning in candidates.items():
+        if word not in conflicting:
+            slang_dict.setdefault(word, meaning)
 
     return slang_dict
 
