@@ -236,7 +236,7 @@ Saka-NLP memberikan dukungan mendalam untuk berbagai rumpun bahasa daerah di Ind
 Ketiga bahasa ini memiliki dukungan pural fitur paling utuh di ekosistem Saka:
 - **Leksikon & Stopwords Khusus:** Mengandung kosa-kata internal dan himpunan konjungsi pelengkap kalimat bahasa masing-masing.
 - **Transliterasi Aksara Tradisional:** Mengonversi untaian teks huruf Latin bolak-balik menuju skrip aksara **Ngalagena (Sunda)**, **Nglegena (Jawa)**, serta **Wreastra (Bali)**.
-- **Modul Scraper Kamus Berjalan:** API ringkas interaktif lewat `query_sundadigi()`, `query_sastra()`, dan `query_basabali()` yang membedah *backend* langsung dan mengekstraksi parameter tata kalimat dari situs perbendaharaan digital raksasa lokal (SundaDigi, BASAbali Wiki). Akses online ke sumber-sumber ini bersifat opt-in (`use_online=True`) dan tidak aktif secara default.
+- **Modul Scraper Kamus Berjalan:** API ringkas interaktif lewat `query_sundadigi()`, `query_sastra()`, dan `query_basabali()` yang membedah *backend* langsung dan mengekstraksi parameter tata kalimat dari situs perbendaharaan digital raksasa lokal (SundaDigi, BASAbali Wiki). Akses online bersifat opt-in (`use_online=True`) dan tidak aktif secara default; untuk SundaDigi, isi token Anda sendiri lewat `token` atau variabel lingkungan `SUNDADIGI_TOKEN`.
 
 ```python
 import saka

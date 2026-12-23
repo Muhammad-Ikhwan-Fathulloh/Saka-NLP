@@ -110,7 +110,7 @@ This benchmark dataset is curated from the following publicly available datasets
 | 🤗 **Hugging Face Datasets** | Dataset hosting, loading, and processing.                     | [huggingface.co/docs/datasets](https://huggingface.co/docs/datasets)                                                                                                                   |
 | 🤗 **Hugging Face Hub**      | Dataset repository management and upload.                     | [huggingface.co/docs/huggingface_hub](https://huggingface.co/docs/huggingface_hub)                                                                                                     |
 | **scikit-learn**            | Evaluation metrics (accuracy, F1-score).                      | [scikit-learn.org](https://scikit-learn.org)                                                                                                                                           |
-| **Saka-NLP**                | Indonesian NLP library with prompting and agentic AI support. | [GitHub](https://github.com/Muhammad-Ikhwan-Fathulloh/Saka-NLP) · [PyPI](https://pypi.org/project/saka-nlp/) · [DOI: 10.5281/zenodo.15308308](https://doi.org/10.5281/zenodo.15308308) |
+| **Saka-NLP**                | Indonesian NLP library with prompting and agentic AI support. | [GitHub](https://github.com/Muhammad-Ikhwan-Fathulloh/Saka-NLP) · [PyPI](https://pypi.org/project/saka-nlp/) · [DOI: 10.5281/zenodo.20092640](https://doi.org/10.5281/zenodo.20092640) |
 
 ## Citation
 

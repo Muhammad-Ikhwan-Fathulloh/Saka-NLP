@@ -77,3 +77,10 @@ def test_minang_compound():
     result = analyze('bundokanduang')
     assert result['root'] == 'bundo kanduang'
     assert result['regional_matches'] == ['minang']
+
+
+def test_sundadigi_online_requires_own_token(monkeypatch):
+    from saka.plugins.sunda.sundadigi_scraper import SundaDigiException, query_sundadigi
+    monkeypatch.delenv('SUNDADIGI_TOKEN', raising=False)
+    with pytest.raises(SundaDigiException, match='SUNDADIGI_TOKEN'):
+        query_sundadigi('kata-yang-tidak-ada', use_online=True)

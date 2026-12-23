@@ -236,7 +236,7 @@ Saka-NLP provides deep support for various regional language families in Indones
 These three languages possess the most complete plural feature support in the Saka ecosystem:
 - **Lexicon & Specific Stopwords:** Contains internal vocabulary and sets of sentence complementary conjunctions for their respective languages.
 - **Traditional Script Transliteration:** Converts sequences of Latin text back and forth to **Ngalagena (Sundanese)**, **Nglegena (Javanese)**, and **Wreastra (Balinese)** scripts.
-- **Live Dictionary Scraper Modules:** Interactive compact APIs through `query_sundadigi()`, `query_sastra()`, and `query_basabali()` that dissect direct *backends* and extract grammar parameters from giant local digital treasury sites (SundaDigi, BASAbali Wiki). Online access to these sources is opt-in (`use_online=True`) and off by default.
+- **Live Dictionary Scraper Modules:** Interactive compact APIs through `query_sundadigi()`, `query_sastra()`, and `query_basabali()` that dissect direct *backends* and extract grammar parameters from giant local digital treasury sites (SundaDigi, BASAbali Wiki). Online access is opt-in (`use_online=True`) and off by default; for SundaDigi, supply your own token through `token` or the `SUNDADIGI_TOKEN` environment variable.
 
 ```python
 import saka

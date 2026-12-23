@@ -41,6 +41,7 @@
 ### Data
 - Kamus Sunda, Jawa, Bali, Minang, dan Batak, slang, serta stopwords disusun sendiri dan berlisensi MIT (lihat `DATA_LICENSES.md`). Datanya masih draf dan belum ditinjau penutur asli.
 - Sumber kamus berupa tabel CSV di folder `kamus/`, dibangun dengan `python kamus/build_dict.py`.
+- Token SundaDigi tidak lagi disertakan. `query_sundadigi(..., use_online=True)` memerlukan token sendiri lewat `token` atau `SUNDADIGI_TOKEN`.
 - Daftar kata dasar Indonesia (`kata_dasar.txt`) untuk analisis morfologi.
 
 ### Perbaikan
@@ -127,17 +128,17 @@ Jika Anda menggunakan Saka-NLP dalam penelitian atau aplikasi Anda, silakan sita
 
 ### BibTeX
 ```bibtex
-@software{saka_nlp_2026_21418577,
+@software{saka_nlp_2026_20092640,
   author       = {Fathulloh, Muhammad Ikhwan},
   title        = {{Saka-NLP: Indonesian Language Processing with Prompting and Agentic AI Support}},
   month        = dec,
   year         = 2026,
   publisher    = {Zenodo},
   version      = {0.4.0},
-  doi          = {10.5281/zenodo.21418577},
-  url          = {https://doi.org/10.5281/zenodo.21418577}
+  doi          = {10.5281/zenodo.20092640},
+  url          = {https://doi.org/10.5281/zenodo.20092640}
 }
 ```
 
 ### APA
-Fathulloh, M. I. (2026). *Saka-NLP: Indonesian Language Processing with Prompting and Agentic AI Support* (Version 0.4.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21418577
+Fathulloh, M. I. (2026). *Saka-NLP: Indonesian Language Processing with Prompting and Agentic AI Support* (Version 0.4.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20092640
