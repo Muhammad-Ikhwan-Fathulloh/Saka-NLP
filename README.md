@@ -401,6 +401,8 @@ saka --normalize "ngapain ke kampus klo libur"
 - **9 Mei 2026**: terdaftar di Zenodo dengan DOI [10.5281/zenodo.20092640](https://doi.org/10.5281/zenodo.20092640).
 - **23 Desember 2026**: v0.4.0 terbit. Sejak versi ini, seluruh data kamus, slang, dan stopword Indonesia disusun sendiri oleh proyek.
 
+Perkembangan rilis beserta tanggalnya bisa dilihat di [riwayat rilis PyPI](https://pypi.org/project/saka-nlp/#history).
+
 Pembaruan v0.4.0 adalah bentuk hormat kami kepada para penyusun kamus, peneliti, dan lembaga yang merawat bahasa daerah di Indonesia. Karya mereka tetap milik mereka, dengan lisensi masing-masing. Karena itu data mereka tidak disertakan dalam paket, sedangkan nama dan tautannya tetap kami cantumkan di bawah. Untuk rujukan yang lengkap dan tepercaya, silakan kunjungi langsung sumbernya.
 
 ## Sumber & Kredit

@@ -37,6 +37,7 @@ include = ["saka*"]
 "saka.dict" = ["*.json", "*.txt"]
 
 [project.urls]
+"Release History" = "https://pypi.org/project/saka-nlp/#history"
 "Homepage" = "https://github.com/Muhammad-Ikhwan-Fathulloh/Saka-NLP"
 "Bug Tracker" = "https://github.com/Muhammad-Ikhwan-Fathulloh/Saka-NLP/issues"
 

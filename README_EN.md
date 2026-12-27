@@ -407,6 +407,8 @@ saka --normalize "ngapain ke kampus klo libur"
 - **9 May 2026**: registered on Zenodo with DOI [10.5281/zenodo.20092640](https://doi.org/10.5281/zenodo.20092640).
 - **23 December 2026**: v0.4.0 released. Since this version, all dictionary, slang, and Indonesian stopword data has been compiled by the project itself.
 
+Releases and their dates are listed in the [PyPI release history](https://pypi.org/project/saka-nlp/#history).
+
 The v0.4.0 update is our way of respecting the lexicographers, researchers, and institutions who care for Indonesia's regional languages. Their works remain theirs, under their own licenses. Their data is therefore not included in the package, while their names and links stay credited below. For complete and authoritative references, please visit the sources directly.
 
 ## Sources & Credits
