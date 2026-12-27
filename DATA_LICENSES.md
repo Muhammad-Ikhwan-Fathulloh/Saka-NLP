@@ -25,13 +25,15 @@ Tanda `/` memisahkan alternatif dan `-` berarti belum ada padanan yang diyakini.
 
 ## Inspirasi dan rujukan
 
+Saka-NLP dimulai pada 8 April 2026. Sejak v0.4.0 (23 Desember 2026), seluruh data kamus disusun sendiri, sebagai bentuk hormat kepada karya dan lisensi para sumber di bawah ini.
+
 Saka-NLP terinspirasi oleh karya berikut. Materinya tetap milik pemiliknya masing-masing dan tidak disertakan dalam paket.
 
 - [SundaDigi](https://sundadigi.com/)
 - [KBBI Daring](https://kbbi.kemendikdasmen.go.id/)
 - [KamusBatak.Com](https://www.kamusbatak.com/)
 - [BASAbali Wiki](https://basabali.org/)
-- [Sastra.org](https://www.sastra.org/)
+- [Sastra.org](https://www.sastra.org/) (Yayasan Sastra Lestari)
 - [Tala Stopwords](https://github.com/masdevid/ID-Stopwords)
 - [Twitter COVID-19 Lexicon](https://github.com/evanmartua34/Twitter-COVID19-Indonesia-Sentiment-Analysis---Lexicon-Based)
 - Nababan (1981), *A Grammar of Toba-Batak*. [DOI:10.15144/PL-D37](https://doi.org/10.15144/PL-D37)

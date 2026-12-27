@@ -1,4 +1,4 @@
-# Saka: Pemrosesan Bahasa Indonesia dengan Prompting dan Dukungan AI Agentik v0.4.0
+# Saka: Pemrosesan Bahasa Indonesia dengan Prompting dan Dukungan AI Agentik v0.4.1
 
 [**English**](README_EN.md) | [**Bahasa Indonesia**](README.md)
 
@@ -14,7 +14,7 @@
 ---
 
 ## Daftar Isi
-- [Saka: Pemrosesan Bahasa Indonesia dengan Prompting dan Dukungan AI Agentik v0.4.0](#saka-pemrosesan-bahasa-indonesia-dengan-prompting-dan-dukungan-ai-agentik-v040)
+- [Saka: Pemrosesan Bahasa Indonesia dengan Prompting dan Dukungan AI Agentik v0.4.1](#saka-pemrosesan-bahasa-indonesia-dengan-prompting-dan-dukungan-ai-agentik-v041)
   - [Daftar Isi](#daftar-isi)
   - [Fitur Utama](#fitur-utama)
   - [Instalasi](#instalasi)
@@ -33,6 +33,7 @@
   - [CLI \& Sitasi](#cli--sitasi)
     - [Penggunaan CLI](#penggunaan-cli)
     - [Sitasi](#sitasi)
+  - [Sejarah \& Penghargaan kepada Sumber](#sejarah--penghargaan-kepada-sumber)
   - [Sumber \& Kredit](#sumber--kredit)
   - [Dukungan](#dukungan)
 
@@ -386,13 +387,21 @@ saka --normalize "ngapain ke kampus klo libur"
   month = {5},
   year = {2026},
   publisher = {Zenodo},
-  version = {0.4.0},
+  version = {0.4.1},
   doi = {10.5281/zenodo.20092640},
   url = {https://github.com/Muhammad-Ikhwan-Fathulloh/Saka-NLP}
 }
 ```
 
 ---
+
+## Sejarah & Penghargaan kepada Sumber
+
+- **8 April 2026**: Saka-NLP dimulai. Commit pertama dan rilis perdana v0.1.0 di PyPI terbit pada hari yang sama.
+- **9 Mei 2026**: terdaftar di Zenodo dengan DOI [10.5281/zenodo.20092640](https://doi.org/10.5281/zenodo.20092640).
+- **23 Desember 2026**: v0.4.0 terbit. Sejak versi ini, seluruh data kamus, slang, dan stopword Indonesia disusun sendiri oleh proyek.
+
+Pembaruan v0.4.0 adalah bentuk hormat kami kepada para penyusun kamus, peneliti, dan lembaga yang merawat bahasa daerah di Indonesia. Karya mereka tetap milik mereka, dengan lisensi masing-masing. Karena itu data mereka tidak disertakan dalam paket, sedangkan nama dan tautannya tetap kami cantumkan di bawah. Untuk rujukan yang lengkap dan tepercaya, silakan kunjungi langsung sumbernya.
 
 ## Sumber & Kredit
 
@@ -409,6 +418,7 @@ Saka-NLP dibangun di atas fondasi penelitian dan dataset terbuka berikut. Kami b
 |                  | **KBBI (Kamus Besar Bahasa Indonesia)**: [KBBI Daring](https://kbbi.kemendikdasmen.go.id/)                                                | Referensi: KBBI Daring. Inspirasi saja; isi tidak disertakan.                                      |
 |                  | [BASAbali Wiki](https://basabali.org)                                                                                                     | Referensi: leksikon Bali. Inspirasi saja; isi tidak disertakan.                                    |
 |                  | [KamusBatak.Com](https://www.kamusbatak.com)                                                                                              | Referensi: kamus Batak. Inspirasi saja; isi tidak disertakan.                                      |
+|                  | [Sastra.org](https://www.sastra.org) (Yayasan Sastra Lestari)                                                                            | Referensi: sastra dan leksikon Jawa. Inspirasi saja; isi tidak disertakan.                         |
 | **Tata Bahasa**  | Nababan (1981). *A Grammar of Toba-Batak*. [DOI:10.15144/PL-D37](https://doi.org/10.15144/PL-D37)                                         | Tata Bahasa Batak Toba                                                                         |
 |                  | Woollams (1996). *A Grammar of Karo Batak*. [DOI:10.15144/PL-C130](https://doi.org/10.15144/PL-C130)                                      | Tata Bahasa Batak Karo                                                                         |
 |                  | Bird et al. (2009). *NLTK*. [nltk.org](https://www.nltk.org/)                                                                             | Stopwords Inggris                                                                              |

@@ -1,4 +1,4 @@
-# Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.4.0
+# Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.4.1
 
 [**English**](README_EN.md) | [**Bahasa Indonesia**](README.md)
 
@@ -14,7 +14,7 @@
 ---
 
 ## Table of Contents
-- [Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.4.0](#saka-indonesian-language-processing-with-prompting-and-agentic-ai-support-v040)
+- [Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.4.1](#saka-indonesian-language-processing-with-prompting-and-agentic-ai-support-v041)
   - [Table of Contents](#table-of-contents)
   - [Key Features](#key-features)
   - [Installation](#installation)
@@ -33,6 +33,7 @@
   - [CLI \& Citation](#cli--citation)
     - [CLI Usage](#cli-usage)
     - [Citation](#citation)
+  - [History \& Respect for Our Sources](#history--respect-for-our-sources)
   - [Sources \& Credits](#sources--credits)
   - [Support](#support)
 
@@ -392,13 +393,21 @@ saka --normalize "ngapain ke kampus klo libur"
   month     = {5},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {0.4.0},
+  version   = {0.4.1},
   doi       = {10.5281/zenodo.20092640},
   url       = {https://github.com/Muhammad-Ikhwan-Fathulloh/Saka-NLP}
 }
 ```
 
 ---
+
+## History & Respect for Our Sources
+
+- **8 April 2026**: Saka-NLP began. The first commit and the first PyPI release, v0.1.0, were published on the same day.
+- **9 May 2026**: registered on Zenodo with DOI [10.5281/zenodo.20092640](https://doi.org/10.5281/zenodo.20092640).
+- **23 December 2026**: v0.4.0 released. Since this version, all dictionary, slang, and Indonesian stopword data has been compiled by the project itself.
+
+The v0.4.0 update is our way of respecting the lexicographers, researchers, and institutions who care for Indonesia's regional languages. Their works remain theirs, under their own licenses. Their data is therefore not included in the package, while their names and links stay credited below. For complete and authoritative references, please visit the sources directly.
 
 ## Sources & Credits
 
@@ -415,6 +424,7 @@ Saka-NLP is built on the following open research and datasets. We thank the rese
 |               | **KBBI (Kamus Besar Bahasa Indonesia)**: [KBBI Daring](https://kbbi.kemendikdasmen.go.id/)                                                | Reference: KBBI Daring. Inspiration only; content not included.                                          |
 |               | [BASAbali Wiki](https://basabali.org)                                                                                                     | Reference: Balinese lexicon. Inspiration only; content not included.                                     |
 |               | [KamusBatak.Com](https://www.kamusbatak.com)                                                                                              | Reference: Batak dictionary. Inspiration only; content not included.                                     |
+|               | [Sastra.org](https://www.sastra.org) (Yayasan Sastra Lestari)                                                                            | Reference: Javanese literature and lexicon. Inspiration only; content not included.                     |
 | **Grammars**  | Nababan (1981). *A Grammar of Toba-Batak*. [DOI:10.15144/PL-D37](https://doi.org/10.15144/PL-D37)                                         | Toba Batak Grammar                                                                                    |
 |               | Woollams (1996). *A Grammar of Karo Batak*. [DOI:10.15144/PL-C130](https://doi.org/10.15144/PL-C130)                                      | Karo Batak Grammar                                                                                    |
 |               | Bird et al. (2009). *NLTK*. [nltk.org](https://www.nltk.org/)                                                                             | English Stopwords                                                                                     |

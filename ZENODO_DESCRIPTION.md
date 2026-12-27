@@ -1,4 +1,4 @@
-# Saka-NLP v0.4.0
+# Saka-NLP v0.4.1
 
 [![PyPI version](https://img.shields.io/pypi/v/saka-nlp.svg)](https://pypi.org/project/saka-nlp/)
 [![Documentation](https://img.shields.io/badge/docs-live-brightgreen)](http://saka-nlp.netlify.app/)
@@ -26,6 +26,14 @@
 | **Saka-Eval** | Suite benchmark asinkron untuk evaluasi model NLP Bahasa Indonesia. |
 | **Penanganan Kata Majemuk Dinamis** | Pisahkan kata majemuk Bahasa Indonesia secara otomatis. |
 | **Apify Actor** | Jalankan Saka di cloud untuk otomatisasi scraping dan pemrosesan teks. |
+
+---
+
+## Changelog v0.4.1
+
+### Dokumentasi
+- Menambahkan sejarah proyek (dimulai 8 April 2026) dan penghargaan kepada para sumber di README dan `DATA_LICENSES.md`.
+- Menambahkan Sastra.org (Yayasan Sastra Lestari) ke tabel sumber.
 
 ---
 
@@ -134,11 +142,11 @@ Jika Anda menggunakan Saka-NLP dalam penelitian atau aplikasi Anda, silakan sita
   month        = dec,
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {0.4.0},
+  version      = {0.4.1},
   doi          = {10.5281/zenodo.20092640},
   url          = {https://doi.org/10.5281/zenodo.20092640}
 }
 ```
 
 ### APA
-Fathulloh, M. I. (2026). *Saka-NLP: Indonesian Language Processing with Prompting and Agentic AI Support* (Version 0.4.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20092640
+Fathulloh, M. I. (2026). *Saka-NLP: Indonesian Language Processing with Prompting and Agentic AI Support* (Version 0.4.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20092640

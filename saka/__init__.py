@@ -1,4 +1,4 @@
-__version__ = "0.4.0"
+__version__ = "0.4.1"
 
 
 from .core.tokenizer import tokenize, async_tokenize, get_token_count
