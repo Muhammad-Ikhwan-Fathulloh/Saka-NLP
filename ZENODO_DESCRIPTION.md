@@ -49,7 +49,7 @@
 ### Data
 - Kamus Sunda, Jawa, Bali, Minang, dan Batak, slang, serta stopwords disusun sendiri dan berlisensi MIT (lihat `DATA_LICENSES.md`). Datanya masih draf dan belum ditinjau penutur asli.
 - Sumber kamus berupa tabel CSV di folder `kamus/`, dibangun dengan `python kamus/build_dict.py`.
-- Token SundaDigi tidak lagi disertakan. `query_sundadigi(..., use_online=True)` memerlukan token sendiri lewat `token` atau `SUNDADIGI_TOKEN`.
+- Pencarian kamus daring kini memerlukan token milik pengguna sendiri lewat parameter `token`.
 - Daftar kata dasar Indonesia (`kata_dasar.txt`) untuk analisis morfologi.
 
 ### Perbaikan
