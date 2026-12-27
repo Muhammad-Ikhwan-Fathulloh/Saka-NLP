@@ -1,4 +1,4 @@
-# Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.4.1
+# Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.5.0
 
 [**English**](README_EN.md) | [**Bahasa Indonesia**](README.md)
 
@@ -14,7 +14,7 @@
 ---
 
 ## Table of Contents
-- [Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.4.1](#saka-indonesian-language-processing-with-prompting-and-agentic-ai-support-v041)
+- [Saka: Indonesian Language Processing with Prompting and Agentic AI Support v0.5.0](#saka-indonesian-language-processing-with-prompting-and-agentic-ai-support-v050)
   - [Table of Contents](#table-of-contents)
   - [Key Features](#key-features)
   - [Installation](#installation)
@@ -47,7 +47,7 @@
 | **Performance Optimizations**       | LRU caching on `normalize()`, `analyze()`, and `get_stopwords()` to reduce repeated processing time and improve speed.                                                                                    |
 | **Modular Design**                  | Plug-and-play components to simplify integration with other applications or adding new features.                                                                                                          |
 | **Morphology Analyzer**             | Hybrid affix analysis of Indonesian and regional languages with *Morphophonemic Restructuring* to separate and understand word structure, including compound words and derived words.                     |
-| **Live KBBI**                       | Real-time extraction of word meanings from the official Indonesian Dictionary (KBBI) via web scraping to get accurate definitions.                                                                        |
+| **KBBI Reference**                  | Direct link to the official KBBI (Indonesian Dictionary) entry for any word, without accessing any website. Online lookup is optional (`use_online=True`).                                               |
 | **Hybrid Stopwords**                | Supports stopwords for various languages and dialects: Indonesian, English, Sundanese, Javanese, Balinese, Minangkabau, Batak (Toba, Karo, Mandailing), and South Jakarta slang.                          |
 | **Regional Lexicons**               | Provides basic vocabulary dictionaries for regional languages like Sundanese, Javanese, Balinese, Minangkabau, and Batak.                                                                                   |
 | **Regional Script Transliteration** | Enables text conversion between Latin letters and traditional scripts of Sundanese (Ngalagena), Javanese (Nglegena), and Balinese (Wreastra).                                                             |
@@ -105,9 +105,12 @@ word = "mempertanggungjawabkan"
 analysis = saka.analyze(word)
 print(analysis["root"])  # 'tanggung jawab'
 
-# Live KBBI Lookup (Real-time web scraping)
+# KBBI reference (no internet access)
 res = saka.query_kbbi("ajar")
-# {'status': 'found', 'definitions': [...]}
+print(res["url"])        # https://kbbi.kemendikdasmen.go.id/entri/ajar
+
+# Optional: online definitions from a third-party site. Follow that site's terms.
+# saka.query_kbbi("ajar", use_online=True)
 ```
 </details>
 
@@ -146,10 +149,10 @@ All reference scripts can be found in the `examples/` directory. Here is a compr
   - `morphology_advanced.py` — Advanced dissection case of the internal heuristics in Saka's affix *Analyzer*.
   - `stopwords_demo.py` — Advanced application of per-language _stopwords_ mode (including pure punctuation stripping).
   - `dict_translate_demo.py` — Executing literal word translation into custom regional language families.
-  - `kbbi_demo.py` — Guide for delegating web KBBI _scraping_ to your terminal for up-to-date definitions.
+  - `kbbi_demo.py` — Get the official KBBI entry link for a word.
 
 - **3. Regional Plugin Ecosystem**
-  - `sunda_plugin.py` — Full transliteration demo for Ngalagena script and local KBBI site fetching.
+  - `sunda_plugin.py` — Full transliteration demo for Ngalagena script and Sundanese dictionary lookup.
   - `jawa_plugin.py` — Use case for Latin transliteration to royal Nglegena alphabet script.
   - `bali_plugin.py` — Demonstration script for the Wreastra archipelago script system programmatically.
 
@@ -180,7 +183,7 @@ markdown_table = OutputFormatter.format(data, "markdown")
 
 # 2. Structured Agent & Tool Calling
 bot = Agent("Assistant", "Linguistic Expert")
-bot.add_tool(name="check_meaning", desc="Check word meaning in KBBI", func=saka.query_kbbi)
+bot.add_tool(name="check_meaning", desc="Give the official KBBI entry link", func=saka.query_kbbi)
 
 # 3. Prompt Builder (Token Optimization)
 # Build structured prompts for LLMs with text optimization options
@@ -393,7 +396,7 @@ saka --normalize "ngapain ke kampus klo libur"
   month     = {5},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {0.4.1},
+  version   = {0.5.0},
   doi       = {10.5281/zenodo.20092640},
   url       = {https://github.com/Muhammad-Ikhwan-Fathulloh/Saka-NLP}
 }

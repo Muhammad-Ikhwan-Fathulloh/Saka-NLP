@@ -1,4 +1,4 @@
-# Saka-NLP v0.4.1
+# Saka-NLP v0.5.0
 
 [![PyPI version](https://img.shields.io/pypi/v/saka-nlp.svg)](https://pypi.org/project/saka-nlp/)
 [![Documentation](https://img.shields.io/badge/docs-live-brightgreen)](http://saka-nlp.netlify.app/)
@@ -18,7 +18,7 @@
 | **Optimasi Performa** | Caching LRU pada `normalize()`, `analyze()`, dan `get_stopwords()` untuk mempercepat eksekusi berulang. |
 | **Desain Modular** | Komponen plug-and-play untuk integrasi mudah dengan aplikasi lain. |
 | **Penganalisis Morfologi** | Analisis afiks Bahasa Indonesia dan daerah dengan *Restrukturisasi Morfofonemik*. |
-| **KBBI Langsung** | Ekstraksi arti kata real-time dari kamus resmi kbbi.web.id. |
+| **Rujukan KBBI** | Tautan ke entri KBBI resmi; pencarian daring bersifat opsional. |
 | **Stopwords Hibrida** | Bahasa Indonesia, Inggris, Sunda, Jawa, Bali, Minangkabau, Batak (Toba/Karo/Mandailing), dan bahasa gaul Jakarta Selatan. |
 | **Leksikon Regional** | Kamus kata bahasa daerah yang disusun sendiri (draf, belum ditinjau penutur asli). |
 | **Transliterasi Aksara Regional** | Konversi Latin ↔ Aksara Sunda (Ngalagena), Jawa (Nglegena), Bali (Wreastra). |
@@ -26,6 +26,17 @@
 | **Saka-Eval** | Suite benchmark asinkron untuk evaluasi model NLP Bahasa Indonesia. |
 | **Penanganan Kata Majemuk Dinamis** | Pisahkan kata majemuk Bahasa Indonesia secara otomatis. |
 | **Apify Actor** | Jalankan Saka di cloud untuk otomatisasi scraping dan pemrosesan teks. |
+
+---
+
+## Changelog v0.5.0
+
+### Perubahan perilaku
+- `query_kbbi()` tidak lagi mengakses internet secara default. Fungsi ini mengembalikan `status: "offline"` dan tautan entri KBBI resmi di `url`. Untuk definisi daring dari kbbi.web.id, gunakan `use_online=True`.
+- Permintaan daring `query_kbbi()` kini memakai identitas `saka-nlp`.
+
+### Dokumentasi
+- Memperjelas bahwa `query_sastra()` hanya membaca kamus Jawa bawaan dan tidak mengakses situs mana pun.
 
 ---
 
@@ -120,12 +131,8 @@ analysis = saka.analyze("berlari-lari")
 stopwords_id = saka.get_stopwords("id")
 stopwords_batak = saka.get_stopwords("batak")
 
-# Query KBBI
-try:
-    kbbi_result = saka.query_kbbi("pilar")
-    print(kbbi_result)
-except Exception as e:
-    print(e)
+# Rujukan KBBI (tautan entri resmi, tanpa internet)
+print(saka.query_kbbi("pilar")["url"])
 ```
 
 ---
@@ -142,11 +149,11 @@ Jika Anda menggunakan Saka-NLP dalam penelitian atau aplikasi Anda, silakan sita
   month        = dec,
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {0.4.1},
+  version      = {0.5.0},
   doi          = {10.5281/zenodo.20092640},
   url          = {https://doi.org/10.5281/zenodo.20092640}
 }
 ```
 
 ### APA
-Fathulloh, M. I. (2026). *Saka-NLP: Indonesian Language Processing with Prompting and Agentic AI Support* (Version 0.4.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20092640
+Fathulloh, M. I. (2026). *Saka-NLP: Indonesian Language Processing with Prompting and Agentic AI Support* (Version 0.5.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20092640

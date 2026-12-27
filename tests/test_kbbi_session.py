@@ -18,7 +18,7 @@ class TestKBBISession(unittest.TestCase):
         mock_get.return_value = mock_response
         
         my_cookies = {"session_id": "12345"}
-        query_kbbi("belajar", cookies=my_cookies)
+        query_kbbi("belajar", cookies=my_cookies, use_online=True)
         
         # Verify that requests.get was called with the cookies
         args, kwargs = mock_get.call_args

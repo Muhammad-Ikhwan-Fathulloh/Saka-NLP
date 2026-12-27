@@ -29,20 +29,8 @@ def main():
     print("Sufiks (Akhiran):", analysis["suffixes"])
     print()
 
-    print("=== 4. KBBI Query ===")
-    kbbi_query = "belajar"
-    print(f"Mengambil definisi KBBI untuk kata '{kbbi_query}'...")
-    try:
-        kbbi_result = saka.query_kbbi(kbbi_query)
-        if kbbi_result.get("status") == "found":
-            print("Definisi ditemukan:")
-            for index, arti in enumerate(kbbi_result.get("definitions", []), 1):
-                safe_arti = arti.encode('ascii', 'ignore').decode()
-                print(f"  {index}. {safe_arti}")
-        else:
-            print("Kata tidak ditemukan di KBBI.")
-    except Exception as e:
-        print(f"Gagal mengambil definisi dari KBBI: {e}")
+    print("=== 4. Rujukan KBBI ===")
+    print("Entri KBBI resmi:", saka.query_kbbi("belajar")["url"])
     print()
 
     print("=== 5. Stopwords ===")

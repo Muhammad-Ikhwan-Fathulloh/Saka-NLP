@@ -1,22 +1,37 @@
 from typing import Dict, Any, List, Optional
+from urllib.parse import quote
+
+KBBI_RESMI = "https://kbbi.kemendikdasmen.go.id/entri/"
 
 class KBBIException(Exception):
     pass
 
-def query_kbbi(word: str, cookies: Optional[Dict[str, str]] = None) -> Dict[str, Any]:
+def query_kbbi(word: str, cookies: Optional[Dict[str, str]] = None, use_online: bool = False) -> Dict[str, Any]:
     """
-    Queries the unofficial but popular kbbi.web.id dictionary for a given word.
-    Note: Requires an active internet connection.
+    Memberi tautan ke entri KBBI resmi untuk sebuah kata, tanpa mengakses situs mana pun.
+
+    Dengan use_online=True, definisi diambil dari situs pihak ketiga kbbi.web.id.
+    Akses itu dilakukan atas nama pemanggil: patuhi ketentuan situsnya dan jangan
+    dipakai untuk pengambilan data massal. Isi KBBI bukan bagian dari lisensi MIT Saka-NLP.
+    `cookies` hanya dipakai bersama use_online=True.
     """
+    path = quote(word.strip(), safe="")
+    if not use_online:
+        return {
+            "query": word,
+            "status": "offline",
+            "source": "kbbi_link",
+            "url": KBBI_RESMI + path,
+            "definitions": []
+        }
+
     # requests & bs4 di-import saat dibutuhkan saja, agar `import saka` tidak ikut memuatnya
     import requests
     from bs4 import BeautifulSoup
 
-    url = f"https://kbbi.web.id/{word}"
-    headers = {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36'
-    }
-    
+    url = f"https://kbbi.web.id/{path}"
+    headers = {'User-Agent': 'saka-nlp'}
+
     try:
         response = requests.get(url, headers=headers, cookies=cookies, timeout=10)
         response.raise_for_status()
@@ -109,6 +124,6 @@ def query_kbbi(word: str, cookies: Optional[Dict[str, str]] = None) -> Dict[str,
     return {
         "query": word,
         "status": "found",
-        "source": f"https://kbbi.web.id/{word}",
+        "source": url,
         "definitions": final_definitions[:5]
     }
