@@ -231,13 +231,13 @@ Saka-NLP automatically splits compound words using rules defined in `compounds.j
 
 ## Regional Ecosystem
 
-Saka-NLP provides deep support for various regional language families in Indonesia through literal translation dictionary features, morphology dissection, collections of _stopwords_, web dictionary *scraping* extractors, down to ancient/traditional script transliteration.
+Saka-NLP provides deep support for various regional language families in Indonesia through literal translation dictionary features, morphology dissection, collections of _stopwords_, dictionary lookup, down to ancient/traditional script transliteration.
 
 ### 1. Sundanese, Javanese, and Balinese
 These three languages possess the most complete plural feature support in the Saka ecosystem:
 - **Lexicon & Specific Stopwords:** Contains internal vocabulary and sets of sentence complementary conjunctions for their respective languages.
 - **Traditional Script Transliteration:** Converts sequences of Latin text back and forth to **Ngalagena (Sundanese)**, **Nglegena (Javanese)**, and **Wreastra (Balinese)** scripts.
-- **Live Dictionary Scraper Modules:** Interactive compact APIs through `query_sundadigi()`, `query_sastra()`, and `query_basabali()` that dissect direct *backends* and extract grammar parameters from giant local digital treasury sites (SundaDigi, BASAbali Wiki). Online access is opt-in (`use_online=True`) and off by default; for SundaDigi, supply your own token through `token` or the `SUNDADIGI_TOKEN` environment variable.
+- **Dictionary Lookup:** `query_sastra()` reads the bundled Javanese dictionary and does not access any website. `query_sundadigi()` and `query_basabali()` also use the bundled dictionaries by default; online access to SundaDigi and BASAbali Wiki only runs if you enable it (`use_online=True`). For SundaDigi, supply your own token through `token` or the `SUNDADIGI_TOKEN` environment variable. Please follow each site's terms of use.
 
 ```python
 import saka

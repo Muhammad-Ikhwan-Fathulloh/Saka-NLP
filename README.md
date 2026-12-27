@@ -231,13 +231,13 @@ Saka-NLP memecah kata majemuk secara otomatis menggunakan aturan yang ditentukan
 
 ## Ekosistem Regional
 
-Saka-NLP memberikan dukungan mendalam untuk berbagai rumpun bahasa daerah di Indonesia melalui fitur kamus penerjemahan, pembedahan morfologi, himpunan _stopwords_, ekstraktor *scraping* kamus web, hingga transliterasi aksara purba/tradisional.
+Saka-NLP memberikan dukungan mendalam untuk berbagai rumpun bahasa daerah di Indonesia melalui fitur kamus penerjemahan, pembedahan morfologi, himpunan _stopwords_, pencarian kamus, hingga transliterasi aksara purba/tradisional.
 
 ### 1. Sunda, Jawa, dan Bali
 Ketiga bahasa ini memiliki dukungan pural fitur paling utuh di ekosistem Saka:
 - **Leksikon & Stopwords Khusus:** Mengandung kosa-kata internal dan himpunan konjungsi pelengkap kalimat bahasa masing-masing.
 - **Transliterasi Aksara Tradisional:** Mengonversi untaian teks huruf Latin bolak-balik menuju skrip aksara **Ngalagena (Sunda)**, **Nglegena (Jawa)**, serta **Wreastra (Bali)**.
-- **Modul Scraper Kamus Berjalan:** API ringkas interaktif lewat `query_sundadigi()`, `query_sastra()`, dan `query_basabali()` yang membedah *backend* langsung dan mengekstraksi parameter tata kalimat dari situs perbendaharaan digital raksasa lokal (SundaDigi, BASAbali Wiki). Akses online bersifat opt-in (`use_online=True`) dan tidak aktif secara default; untuk SundaDigi, isi token Anda sendiri lewat `token` atau variabel lingkungan `SUNDADIGI_TOKEN`.
+- **Pencarian Kamus:** `query_sastra()` membaca kamus Jawa bawaan dan tidak mengakses situs mana pun. `query_sundadigi()` dan `query_basabali()` juga memakai kamus bawaan secara default; akses daring ke SundaDigi dan BASAbali Wiki hanya berjalan jika Anda mengaktifkannya (`use_online=True`). Untuk SundaDigi, isi token Anda sendiri lewat `token` atau variabel lingkungan `SUNDADIGI_TOKEN`. Patuhi ketentuan penggunaan tiap situs.
 
 ```python
 import saka
